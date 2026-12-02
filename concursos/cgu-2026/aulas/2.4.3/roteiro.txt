@@ -1,0 +1,177 @@
+AULA. ITEM DOIS PONTO QUATRO PONTO TRÊS DO EDITAL: INFERÊNCIAS E ERROS DE RACIOCÍNIO
+
+
+ABERTURA
+
+Este é o item dois ponto quatro ponto três, inferências e erros de raciocínio. Ele tem dois subitens, cada um dividido em dois blocos: no primeiro, a relação entre associação e causalidade, e depois a seleção e a representatividade, as explicações alternativas e a incerteza; no segundo, as generalizações indevidas, a falácia ecológica e o viés de confirmação, e depois os falsos positivos e os falsos negativos. A banca costuma cobrar a diferença entre correlação e causa, os métodos de seleção de amostras e o que eles permitem generalizar, a interpretação do intervalo de confiança, a falácia ecológica em situações concretas e o efeito da baixa prevalência sobre os falsos positivos.
+
+
+BLOCO UM: ASSOCIAÇÃO E CAUSALIDADE
+
+A ideia de que correlação não é causalidade e a necessidade de um contrafactual foram apresentadas no item um ponto dois ponto cinco, e os métodos de avaliação de impacto, como os experimentos com sorteio e os grupos de comparação, no item um ponto quatro ponto três. Aqui entram o que é uma associação, as explicações possíveis para ela, os critérios que ajudam a sustentar uma relação causal e a forma como a causa aparece no achado de auditoria.
+
+Duas variáveis estão associadas quando os valores de uma tendem a variar junto com os valores da outra. A associação é positiva quando as duas sobem juntas, como o valor de um contrato e o número de aditivos. É negativa quando uma sobe e a outra desce, como a transparência de um município e o número de compras sem licitação. E tem uma força, que vai de fraca a forte, conforme a regularidade com que as duas variam juntas.
+
+A medida mais conhecida de associação entre duas variáveis numéricas é o coeficiente de correlação de Pírson, que vai de menos um a mais um. Mais um indica associação positiva perfeita, menos um indica associação negativa perfeita, e zero indica ausência de associação linear. A palavra linear é decisiva. O coeficiente mede só o quanto os pontos se aproximam de uma reta. Duas variáveis podem ter uma relação forte em forma de curva, por exemplo crescendo até um ponto e depois caindo, e ter correlação próxima de zero. Correlação zero não significa ausência de relação. E uma correlação alta pode ser produzida por poucos pontos atípicos, o que torna indispensável olhar o gráfico de dispersão, visto no item dois ponto quatro ponto dois, antes de confiar no número.
+
+Diante de uma associação, há cinco explicações possíveis, e a causalidade é só uma delas.
+
+A primeira é o acaso. Em amostras pequenas, ou quando se testam muitas relações ao mesmo tempo, algumas associações aparecem por pura coincidência. Quem cruza cem variáveis de uma base vai encontrar várias associações que desaparecem quando se olha outra amostra.
+
+A segunda é a causalidade reversa. A relação existe, mas no sentido contrário ao suposto. Órgãos com mais auditorias têm mais irregularidades. As auditorias causam irregularidades? Não: é mais provável que os órgãos com mais risco sejam escolhidos para receber mais auditorias.
+
+A terceira é a variável de confusão, também chamada de terceira variável. Um fator não observado causa as duas coisas ao mesmo tempo. Municípios com mais conselhos municipais ativos têm melhores indicadores de saúde. Pode ser que os conselhos melhorem a saúde, mas também pode ser que municípios mais ricos e mais escolarizados tenham, ao mesmo tempo, conselhos mais ativos e melhor saúde. A renda e a escolaridade são, nesse caso, variáveis de confusão.
+
+A quarta é a seleção. A associação aparece porque os casos observados foram escolhidos de um jeito que a produz. Esse ponto é o tema do próximo bloco.
+
+E a quinta é a causalidade propriamente dita: a variação de uma variável produz, de fato, a variação da outra.
+
+Um erro de raciocínio específico merece nome próprio: a falácia conhecida pela expressão latina post hoc, ergo propter hoc, que significa depois disso, logo por causa disso. É concluir que, porque um fato veio depois do outro, foi causado por ele. Um órgão implanta um programa de integridade e, no ano seguinte, as denúncias caem. A queda veio depois do programa, mas pode ter vindo de outra causa, ou pode nem ser uma queda real, como se viu no item dois ponto quatro ponto dois.
+
+Para sustentar uma relação causal fora de um experimento, a referência clássica são os critérios propostos pelo epidemiologista Austin Bradford Hill, em mil novecentos e sessenta e cinco. São nove: força da associação, consistência entre estudos e contextos, especificidade, temporalidade, gradiente, plausibilidade, coerência com o conhecimento existente, evidência experimental e analogia. O gradiente, também chamado de relação dose resposta, significa que mais exposição produz mais efeito. Desses critérios, só a temporalidade é indispensável: a causa precisa vir antes do efeito. Os demais reforçam ou enfraquecem a inferência, mas nenhum, sozinho, a prova. E a temporalidade, embora necessária, também não basta, porque vir antes é exatamente o que a falácia do post hoc toma por prova.
+
+A forma mais forte de afastar as explicações alternativas é o experimento com distribuição aleatória: sorteando quem recebe a intervenção, as variáveis de confusão, observadas ou não, tendem a se distribuir igualmente entre os grupos. Quando o experimento não é possível, os métodos quase experimentais procuram construir um grupo de comparação semelhante, como já visto. Em todos os casos, a pergunta é a mesma: o que teria acontecido sem a intervenção?
+
+Na auditoria, a causa aparece de outra forma. Segundo o Manual de Auditoria Operacional do Tribunal de Contas da União, o achado tem quatro atributos: critério, condição, causa e efeito. A causa é a razão da diferença entre a condição encontrada e o critério, e é a base das recomendações, porque recomendar sem atacar a causa só corrige o sintoma. O manual afirma que a identificação das causas requer evidências e análises robustas, sugere ferramentas como o diagrama de causa e efeito e a técnica dos cinco porquês, e orienta validar as causas apontadas em entrevistas com os gestores. Também lembra que a causa pode estar fora do controle do auditado, caso em que a recomendação pode ser dirigida a outro órgão. A causa de um achado é, portanto, uma inferência causal como qualquer outra, e está sujeita às mesmas armadilhas: confundir coincidência com causa, ignorar a terceira variável e parar na primeira explicação plausível.
+
+
+BLOCO DOIS: SELEÇÃO, REPRESENTATIVIDADE, EXPLICAÇÕES ALTERNATIVAS E INCERTEZA
+
+A autosseleção nas consultas e o fato de que volume de participação não é representatividade foram vistos no item dois ponto dois ponto quatro, e a margem de erro das fontes estatísticas, no dois ponto quatro ponto um. Aqui entram os conceitos de amostragem, os métodos de seleção e o que cada um permite concluir, os principais vieses de seleção, a lista de explicações alternativas que toda conclusão deve enfrentar e a forma de expressar a incerteza.
+
+A base normativa mais usada para amostragem em auditoria no Brasil é a Norma Brasileira de Contabilidade técnica de auditoria quinhentos e trinta, a NBCTA quinhentos e trinta, aprovada pelo Conselho Federal de Contabilidade em dois mil e nove e equivalente à norma internacional correspondente. Ela foi escrita para a auditoria de demonstrações contábeis, mas os seus conceitos são usados como referência em toda auditoria. A norma define amostragem em auditoria como a aplicação de procedimentos em menos de cem por cento dos itens de uma população, de maneira que todas as unidades de amostragem tenham a mesma chance de serem selecionadas, para proporcionar base razoável para concluir sobre toda a população. População é o conjunto completo de dados do qual a amostra é selecionada e sobre o qual se deseja concluir. E unidade de amostragem é cada um dos itens individuais que constituem a população, que podem ser documentos, lançamentos ou unidades monetárias.
+
+A norma distingue amostragem estatística e não estatística. A amostragem estatística tem duas características: seleção aleatória dos itens e uso da teoria das probabilidades para avaliar os resultados, incluindo a mensuração do risco de amostragem. A abordagem que não tenha essas duas características é não estatística. A diferença prática é que só a amostragem estatística permite dizer, com um grau de confiança calculado, quanto a conclusão pode estar errada.
+
+Os métodos de seleção descritos no apêndice quatro da norma são cinco. A seleção aleatória, feita com geradores de números aleatórios. A seleção sistemática, em que se divide a população pelo tamanho da amostra para obter um intervalo, como de cinquenta em cinquenta, e se escolhe um ponto de partida; a norma alerta que é preciso verificar se a população não está organizada de modo que o intervalo coincida com algum padrão, como pagamentos que se repetem a cada cinquenta registros. A amostragem de unidade monetária, em que cada real da população é uma unidade, de modo que itens de maior valor têm mais chance de serem escolhidos. A seleção ao acaso, em que o auditor escolhe sem técnica estruturada, mas evitando tendências conscientes, como pular itens difíceis de localizar ou pegar sempre os primeiros de uma página; a norma diz que ela não é apropriada quando se usa amostragem estatística. E a seleção de bloco, que escolhe itens contíguos, como todos os pagamentos de um mês; a norma afirma que ela raramente é apropriada para obter inferências válidas sobre toda a população, porque itens em sequência tendem a se parecer entre si e a diferir dos demais.
+
+Também há a estratificação, que divide a população em subpopulações com características semelhantes, geralmente por faixa de valor, e seleciona amostras de cada uma. Ela reduz a variação dentro de cada grupo e garante que os itens grandes não fiquem de fora.
+
+Uma distinção muito cobrada vem da NBCTA quinhentos, sobre evidência de auditoria. O auditor pode escolher itens específicos, como os de maior valor, os mais suspeitos ou os incomuns, com base em julgamento. É um meio eficiente de obter evidência, mas a norma diz expressamente que esse exame seletivo de itens específicos não constitui amostragem em auditoria, e que os seus resultados não podem ser projetados para a população inteira. Se o auditor examinou os vinte maiores contratos e achou irregularidade em dez, ele pode afirmar que metade dos vinte maiores contratos tem irregularidade. Não pode afirmar que metade dos contratos do órgão tem irregularidade.
+
+O Manual de Auditoria Operacional segue a mesma lógica: quando o objetivo inclui generalizar os achados para o universo, as soluções usuais são o tratamento estatístico e o estudo de caso representativo, e pesquisas baseadas em amostragem estatística permitem generalizar para toda a população. Entre as evidências que o manual considera fracas estão as obtidas de amostras não representativas e as relacionadas a ocorrência isolada.
+
+A representatividade depende do método de seleção, e não do tamanho da amostra. Uma amostra grande escolhida de forma enviesada continua enviesada; aumentar o tamanho só torna o erro mais preciso. Os vieses de seleção mais comuns têm nome. A autosseleção, quando os casos se oferecem para participar, como em pesquisas abertas na internet, que atraem os mais insatisfeitos ou os mais engajados. O viés de não resposta, quando quem não responde difere de quem responde, como beneficiários que mudaram de endereço e não recebem o questionário. O viés de cobertura, quando o cadastro usado para sortear não inclui parte da população, como pesquisar usuários de um serviço só entre os que têm conta no portal digital. O viés de sobrevivência, quando só se observam os casos que sobreviveram a um processo, como avaliar um programa de crédito apenas pelas empresas que ainda existem, esquecendo as que fecharam. E a amostra de conveniência, escolhida pela facilidade de acesso, como fiscalizar apenas os municípios próximos à capital.
+
+A seleção por suspeita merece destaque. Quando a auditoria escolhe os casos por indício de problema, ela encontra mais problemas, e isso é bom para a fiscalização, mas é ruim para a estimativa: a taxa de irregularidade encontrada não vale para o conjunto. Os dois objetivos, encontrar problemas e medir a sua frequência, exigem desenhos diferentes.
+
+O segundo tema do bloco são as explicações alternativas. Antes de atribuir um resultado a uma causa, é preciso afastar as outras explicações. Uma lista mínima ajuda. O acaso: a diferença está dentro do que a variação aleatória produziria? A tendência anterior: o indicador já vinha melhorando antes da intervenção? Os eventos simultâneos: outra coisa mudou no mesmo período, como uma lei, um sistema, uma crise ou um orçamento? A mudança na medição: a definição, o sistema ou o canal de registro mudaram? A seleção: os casos observados são diferentes dos demais por algum motivo? A causalidade reversa: o suposto efeito pode ter provocado a suposta causa? E a regressão à média.
+
+A regressão à média é a explicação alternativa mais esquecida. Quando uma medida tem componente aleatório, os casos que apresentaram valores extremos numa medição tendem a apresentar valores menos extremos na seguinte, mesmo sem nenhuma intervenção. Isso acontece porque parte do resultado extremo era sorte ou azar, que não se repete. A consequência é traiçoeira: quando uma política é aplicada justamente às unidades com os piores resultados, elas tendem a melhorar no ano seguinte de qualquer jeito, e a melhora é atribuída à política.
+
+Exemplo prático. Um ministério escolhe as cem escolas com as piores notas numa avaliação para receber um programa de reforço. No ano seguinte, as notas dessas escolas sobem bastante, e o relatório de gestão atribui a melhora ao programa. Um auditor questiona a conclusão. As escolas foram escolhidas por estarem no extremo inferior, e parte desse resultado podia decorrer de fatores passageiros, como uma turma atípica ou um dia ruim de prova. Elas tenderiam a melhorar sem o programa. Para separar o efeito do programa da regressão à média, seria preciso comparar com escolas de notas semelhantes que não receberam o reforço, ou sortear, entre as escolas elegíveis, quais o receberiam primeiro.
+
+O terceiro tema é a incerteza. Toda conclusão a partir de amostra tem uma margem de erro, e comunicá-la faz parte da conclusão. A NBCTA quinhentos e trinta define o risco de amostragem como o risco de que a conclusão baseada em amostra pudesse ser diferente se toda a população fosse submetida ao mesmo procedimento. E define o risco não resultante da amostragem como o risco de chegar a uma conclusão errada por qualquer outra razão, como usar procedimentos inadequados, interpretar mal a evidência ou não reconhecer uma distorção. Aumentar a amostra reduz o primeiro, mas não o segundo: um teste mal feito em mil itens continua mal feito.
+
+A margem de erro costuma ser expressa como um intervalo de confiança. Se uma pesquisa estima que vinte por cento dos beneficiários não receberam o serviço, com intervalo de confiança de noventa e cinco por cento entre dezessete e vinte e três por cento, isso significa que o método usado produz intervalos que contêm o valor verdadeiro em noventa e cinco de cada cem aplicações. Não significa que noventa e cinco por cento dos beneficiários estão no intervalo, nem que há noventa e cinco por cento de chance de o valor estar exatamente no ponto estimado.
+
+Três propriedades da margem de erro são cobráveis. Ela diminui com o tamanho da amostra, mas devagar: para reduzi-la à metade, é preciso multiplicar a amostra por quatro, porque a margem depende da raiz quadrada do tamanho. Para populações grandes, ela depende muito pouco do tamanho da população: uma amostra aleatória de mil pessoas tem margem semelhante numa cidade grande ou no país inteiro. E ela só mede o erro aleatório da amostragem, e não os vieses de seleção, de medição ou de não resposta, que podem ser muito maiores.
+
+Por fim, significância estatística não é relevância prática. Uma diferença estatisticamente significativa é aquela que dificilmente seria produzida apenas pelo acaso. Com amostras muito grandes, diferenças minúsculas e sem importância se tornam significativas; com amostras pequenas, diferenças grandes e importantes podem não ser. A pergunta sobre o tamanho do efeito e a sua importância para a política é separada da pergunta sobre o acaso.
+
+
+BLOCO TRÊS: GENERALIZAÇÕES INDEVIDAS, FALÁCIA ECOLÓGICA E VIÉS DE CONFIRMAÇÃO
+
+A falácia ecológica foi definida no item um ponto dois ponto cinco, com o exemplo da renda média de um estado, e o viés de confirmação foi apresentado no item um ponto três ponto dois como ameaça à imparcialidade do auditor. Aqui entram as formas de generalização indevida, a falácia ecológica e o erro inverso, o paradoxo de Simpson e os mecanismos pelos quais o viés de confirmação opera e é contido.
+
+Generalizar é estender uma conclusão de um conjunto observado para um conjunto maior ou diferente. A generalização é legítima quando o observado representa aquilo para o qual se generaliza. Ela é indevida em pelo menos cinco situações.
+
+A primeira é a generalização a partir de amostra não representativa, já vista no bloco anterior.
+
+A segunda é a generalização a partir de casos isolados, também chamada de evidência anedótica. Um caso marcante, como uma fraude de grande repercussão, vira a imagem de todo um programa. O caso pode ser verdadeiro e grave, mas não diz com que frequência aquilo acontece.
+
+A terceira é a generalização apressada, com poucos casos. Três municípios visitados com o mesmo problema não autorizam afirmar que o problema é nacional.
+
+A quarta é a generalização entre contextos. Um resultado obtido em um lugar, um período ou um público pode não se repetir em outro. Em metodologia, a capacidade de um resultado valer fora das condições em que foi obtido se chama validade externa. Um programa que funcionou num estado com boa estrutura administrativa pode não funcionar num estado sem ela. O Manual de Auditoria Operacional pede que, ao escolher a estratégia metodológica, se apontem as limitações, inclusive quanto às possibilidades de generalização dos resultados.
+
+E a quinta é a generalização entre níveis de análise, que é a falácia ecológica e o seu inverso.
+
+A falácia ecológica é tirar conclusões sobre indivíduos a partir de dados agregados de grupos ou territórios. O nome vem de um artigo clássico do sociólogo William Robinson, de mil novecentos e cinquenta, que mostrou que a correlação entre duas variáveis calculada para estados podia ser muito diferente, e até de sinal oposto, da correlação calculada para as pessoas. Na prática do controle, o erro aparece assim: os municípios com maior proporção de cargos comissionados têm mais irregularidades em convênios; logo, os servidores comissionados cometem mais irregularidades. A conclusão não decorre dos dados. A associação pode existir no nível dos municípios por outras razões, como a capacidade administrativa, sem que cada comissionado tenha qualquer relação com as irregularidades. Para falar de pessoas, é preciso dado sobre pessoas.
+
+O erro inverso, às vezes chamado de falácia individualista ou atomística, é tirar conclusões sobre o grupo a partir de dados de indivíduos. Se cada servidor entrevistado se diz satisfeito com o próprio trabalho, não se segue que a organização funcione bem, porque o desempenho coletivo depende da coordenação entre as partes. Um termo próximo é a falácia de composição: supor que o que vale para cada parte vale para o todo.
+
+Um caso especial da relação entre níveis é o paradoxo de Simpson: uma associação que aparece em cada subgrupo pode desaparecer ou se inverter quando os subgrupos são juntados. Imagine duas equipes de auditoria. Em processos simples, a equipe A conclui no prazo com mais frequência que a equipe B. Em processos complexos, a equipe A também conclui no prazo com mais frequência. Mas, no total, a equipe B tem taxa maior de conclusão no prazo. Isso acontece porque a equipe A recebeu a maior parte dos processos complexos, que atrasam mais, e a equipe B recebeu sobretudo os simples. A composição diferente dos grupos inverte o resultado agregado. A lição é que comparações agregadas entre grupos com composições diferentes podem enganar, e que a desagregação, vista no item um ponto dois ponto cinco, não é só um detalhe: pode mudar a conclusão.
+
+O viés de confirmação é a tendência de buscar, interpretar e lembrar as informações de maneira que confirmem o que já se acredita. Ele opera em três momentos. Na busca, quando se procuram apenas as evidências que sustentam a hipótese inicial e não as que poderiam derrubá-la. Na interpretação, quando evidências ambíguas são lidas a favor da hipótese, e evidências contrárias são tratadas como exceção ou erro. E na memória, quando os casos que confirmam são lembrados com mais facilidade que os que contrariam. O viés não depende de má-fé nem de interesse pessoal: é um mecanismo cognitivo comum, que afeta também profissionais experientes e honestos.
+
+No trabalho de controle, ele aparece de formas reconhecíveis. O auditor parte de uma denúncia e procura apenas o que a confirma. A equipe define cedo a causa do problema e passa a ler tudo como prova dela. A explicação do gestor é descartada sem análise. Os casos regulares encontrados são considerados irrelevantes, e só os irregulares entram no relatório. E a seleção dos dados é feita depois de saber o que se quer mostrar, escolhendo o período, o recorte ou o indicador que favorece a conclusão.
+
+Os mecanismos de contenção são conhecidos. Formular hipóteses alternativas por escrito antes da coleta. Definir os critérios e o método antes de ver os resultados. Buscar ativamente a evidência que poderia refutar a hipótese, e não só a que a confirma. Registrar também os casos que não confirmam. Submeter o trabalho a revisão por quem não participou dele. Usar a triangulação com diferentes pesquisadores, que o Manual de Auditoria Operacional recomenda justamente para evitar vieses na coleta. E ouvir o auditado de forma genuína: o manual, ao tratar da objetividade do relatório, diz que a seleção dos fatos não deve ser enviesada, que fatos relevantes não devem ser excluídos nem pequenas falhas exageradas, e que as explicações, principalmente do auditado, devem ser buscadas e analisadas criticamente.
+
+
+BLOCO QUATRO: FALSOS POSITIVOS E FALSOS NEGATIVOS
+
+Os falsos positivos e negativos de ferramentas de análise de código e de testes de segurança foram vistos nos itens três ponto quatro ponto um e três ponto quatro ponto dois. Aqui entram a lógica geral desses erros em qualquer classificação, as medidas que os quantificam, o efeito da baixa prevalência, a relação com o risco de amostragem e os cuidados no uso de alertas automatizados no controle.
+
+Toda vez que se classifica um caso como positivo ou negativo, irregular ou regular, suspeito ou não suspeito, há quatro resultados possíveis. Verdadeiro positivo: o caso foi apontado e de fato é irregular. Verdadeiro negativo: o caso não foi apontado e de fato é regular. Falso positivo: o caso foi apontado, mas é regular; é o alarme falso. Falso negativo: o caso não foi apontado, mas é irregular; é a omissão. Os quatro juntos formam o que se chama de matriz de confusão.
+
+Na estatística, os dois erros têm nomes técnicos. Erro do tipo um é rejeitar uma hipótese verdadeira, o que corresponde ao falso positivo, como concluir que há irregularidade quando não há. Erro do tipo dois é deixar de rejeitar uma hipótese falsa, o que corresponde ao falso negativo, como concluir que está tudo certo quando não está.
+
+Três medidas resumem o desempenho de um classificador, seja ele uma trilha de auditoria, um modelo de risco ou um exame. A sensibilidade é a proporção dos casos irregulares que foram apontados: verdadeiros positivos divididos por todos os casos de fato irregulares. Ela responde quanto do problema o filtro consegue pegar. A especificidade é a proporção dos casos regulares que não foram apontados: verdadeiros negativos divididos por todos os casos de fato regulares. Ela responde quanto o filtro poupa quem está correto. E a precisão, também chamada de valor preditivo positivo, é a proporção dos casos apontados que são de fato irregulares: verdadeiros positivos divididos por todos os apontados. Ela responde qual a chance de um alerta ser verdadeiro.
+
+Existe um conflito entre sensibilidade e especificidade. Quase todo filtro depende de um limite: a partir de que valor, de que pontuação ou de que combinação de sinais o caso é apontado. Baixar o limite aumenta a sensibilidade, porque mais casos irregulares são pegos, mas aumenta também os falsos positivos. Subir o limite reduz os falsos positivos, mas deixa passar mais casos irregulares. Não há limite que elimine os dois erros ao mesmo tempo; a escolha depende do custo de cada um.
+
+O efeito mais contraintuitivo é o da baixa prevalência, conhecido como falácia da taxa de base. Quando o problema é raro, até um filtro muito bom gera mais alarmes falsos do que verdadeiros. Imagine dez mil pagamentos, dos quais um por cento, ou seja, cem, são de fato indevidos. Uma trilha com sensibilidade de noventa por cento aponta noventa desses cem. Com especificidade de noventa e cinco por cento, ela também aponta cinco por cento dos nove mil e novecentos pagamentos regulares, ou seja, quatrocentos e noventa e cinco. No total, são quinhentos e oitenta e cinco alertas, dos quais só noventa são verdadeiros. A precisão é de pouco mais de quinze por cento: cerca de seis em cada sete alertas são falsos. O filtro é bom; o problema é raro. A consequência prática é que a precisão de um alerta depende não só da qualidade do filtro, mas da frequência do problema na população examinada. O mesmo filtro aplicado a uma população de alto risco, onde o problema é mais comum, terá precisão muito maior.
+
+Os dois erros têm custos diferentes, e ambos são reais. O falso positivo impõe ônus a quem está correto: suspensão indevida de benefício, bloqueio de pagamento a fornecedor regular, abertura de apuração contra servidor inocente, dano à reputação, além do retrabalho da equipe que precisa analisar o alerta. O excesso de falsos positivos também produz desgaste: as equipes passam a desconfiar dos alertas e a ignorá-los, inclusive os verdadeiros. O falso negativo deixa o dano acontecer e, pior, cria falsa segurança: a ausência de alerta é lida como regularidade.
+
+A NBCTA quinhentos e trinta traduz essa lógica para a amostragem. Ela diz que o risco de amostragem pode levar a dois tipos de conclusão errônea. O primeiro é considerar os controles mais eficazes do que realmente são, ou não identificar uma distorção relevante que existe, o que equivale ao falso negativo; a norma diz que esse erro afeta a eficácia da auditoria e pode levar a uma opinião inapropriada. O segundo é considerar os controles menos eficazes do que são, ou identificar uma distorção que não existe, o que equivale ao falso positivo; a norma diz que esse erro afeta a eficiência da auditoria, porque normalmente leva a trabalho adicional para demonstrar que a conclusão inicial estava errada. A norma também trata da anomalia: a distorção ou o desvio comprovadamente não representativo da população. Ela afirma que considerar um desvio como anomalia só ocorre em circunstâncias extremamente raras, e exige alto grau de certeza, obtido por procedimentos adicionais, de que ele não afeta o restante da população. Chamar um problema de caso isolado sem essa demonstração é uma forma de produzir falso negativo.
+
+No controle baseado em dados, a regra que decorre disso tudo é que o alerta é indício, e não achado. Um cruzamento que aponta pagamento a pessoa falecida pode estar certo, mas também pode refletir homônimo, erro de digitação no número do cadastro, data de óbito registrada errada ou pagamento de resíduo legítimo a herdeiros. O alerta indica onde olhar; a conclusão exige verificação de cada caso, ou de uma amostra que permita estimar a precisão do filtro. E a ausência de alerta não atesta regularidade, porque os filtros só pegam o que foram desenhados para pegar.
+
+Quando os alertas viram decisões automatizadas sobre pessoas, a Lei Geral de Proteção de Dados Pessoais, a Lei treze mil setecentos e nove, de dois mil e dezoito, estabelece garantias. O artigo vinte assegura ao titular o direito de solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem os seus interesses, incluídas as que definem o seu perfil pessoal, profissional, de consumo e de crédito ou aspectos da sua personalidade. A redação original exigia que a revisão fosse feita por pessoa natural; essa exigência foi retirada pela Medida Provisória oitocentos e sessenta e nove, de dois mil e dezoito, e a Lei treze mil oitocentos e cinquenta e três, de dois mil e dezenove, manteve a retirada, com o veto de um parágrafo que ela própria incluía. O parágrafo primeiro obriga o controlador a fornecer, sempre que solicitadas, informações claras e adequadas sobre os critérios e os procedimentos usados na decisão automatizada, observados os segredos comercial e industrial. E o parágrafo segundo prevê que, se o controlador não oferecer essas informações por causa desses segredos, a Autoridade Nacional de Proteção de Dados poderá realizar auditoria para verificar aspectos discriminatórios no tratamento automatizado.
+
+Esse último ponto lembra que os falsos positivos podem não se distribuir igualmente. Um filtro pode errar mais contra certos grupos, por exemplo porque os dados de pessoas de determinada região ou com nomes mais comuns têm mais inconsistências cadastrais. Nesse caso, mesmo com boa precisão média, o ônus dos alarmes falsos recai desproporcionalmente sobre esses grupos. Avaliar um filtro exige olhar os erros por grupo, e não só no total.
+
+Exemplo prático. Uma equipe de auditoria cruza a folha de pagamento de um benefício com a base de óbitos e obtém dois mil alertas de pagamento a pessoas falecidas. O gestor propõe suspender todos os pagamentos de imediato. A equipe sorteia cem alertas e verifica cada um: sessenta são pagamentos indevidos confirmados, vinte e cinco são homônimos ou erros de cadastro, e quinze são pagamentos legítimos de valores devidos antes do óbito. A precisão estimada do filtro é de sessenta por cento. A suspensão automática atingiria centenas de pessoas vivas ou credores legítimos. A recomendação é tratar os alertas como indícios, priorizar a verificação pelos casos de maior valor e maior pontuação de risco, aprimorar o cruzamento com mais campos de identificação e assegurar ao titular meio de contestação e revisão. A equipe também registra que o cruzamento não pega óbitos não registrados na base, o que significa que há falsos negativos de tamanho desconhecido.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. Para que uma associação entre duas variáveis seja interpretada como causal, é necessário que a suposta causa preceda o efeito, embora essa condição, isoladamente, não seja suficiente para demonstrar a causalidade.
+
+Gabarito: certo. A temporalidade é o único critério indispensável de Bradford Hill, mas não basta sozinha.
+
+Item dois. Se o coeficiente de correlação de Pírson entre duas variáveis é igual a zero, conclui-se que não há nenhuma relação entre elas.
+
+Gabarito: errado. O coeficiente mede apenas associação linear; pode haver relação de outra forma.
+
+Item três. Pesquisa de satisfação divulgada na página de um órgão e respondida por cinquenta mil usuários, por adesão voluntária, tem representatividade assegurada pelo grande número de respostas.
+
+Gabarito: errado. A representatividade depende do método de seleção, e a adesão voluntária produz autosseleção.
+
+Item quatro. O exame seletivo de itens específicos de uma população, como os de maior valor, pode ser meio eficiente de obter evidência, mas não constitui amostragem em auditoria, e seus resultados não podem ser projetados para a população inteira.
+
+Gabarito: certo. É o que estabelece a NBCTA quinhentos.
+
+Item cinco. Unidades selecionadas para uma intervenção por terem apresentado os piores resultados em uma medição tendem a apresentar resultados melhores na medição seguinte, ainda que a intervenção não tenha efeito.
+
+Gabarito: certo. É a regressão à média, que exige grupo de comparação para ser separada do efeito da intervenção.
+
+Item seis. Um intervalo de confiança de noventa e cinco por cento para a proporção de beneficiários irregulares indica que noventa e cinco por cento dos beneficiários da população têm situação compreendida no intervalo.
+
+Gabarito: errado. O nível de confiança se refere ao método: intervalos construídos assim contêm o valor verdadeiro em noventa e cinco por cento das aplicações.
+
+Item sete. Constatado que os municípios com maior proporção de servidores comissionados apresentam mais irregularidades em convênios, é válido concluir que cada servidor comissionado tem maior propensão a cometer irregularidades do que um servidor efetivo.
+
+Gabarito: errado. É a falácia ecológica: associação entre agregados não autoriza conclusão sobre indivíduos.
+
+Item oito. É possível que uma associação observada em cada um dos subgrupos de uma população desapareça ou se inverta quando os dados dos subgrupos são agregados.
+
+Gabarito: certo. É o paradoxo de Simpson, decorrente de diferenças de composição entre os grupos.
+
+Item nove. O viés de confirmação só compromete a análise de auditores que tenham interesse pessoal no resultado, razão pela qual a declaração de ausência de conflito de interesses é suficiente para afastá-lo.
+
+Gabarito: errado. É um mecanismo cognitivo que afeta também profissionais sem interesse, e exige contenção metodológica.
+
+Item dez. Quando o problema investigado é raro na população, uma trilha de auditoria com alta sensibilidade e alta especificidade pode, ainda assim, gerar mais falsos positivos do que verdadeiros positivos.
+
+Gabarito: certo. Com baixa prevalência, os poucos erros sobre a grande massa de casos regulares superam os acertos sobre os poucos casos irregulares.
+
+Item onze. Segundo a NBCTA quinhentos e trinta, a conclusão errônea de que os controles são mais eficazes do que realmente são afeta a eficiência da auditoria, por exigir trabalho adicional.
+
+Gabarito: errado. Esse erro afeta a eficácia da auditoria; o que afeta a eficiência é considerar os controles menos eficazes do que são.
+
+Item doze. Nos termos da Lei Geral de Proteção de Dados Pessoais, o controlador deve fornecer, sempre que solicitadas, informações claras e adequadas sobre os critérios e os procedimentos utilizados para a decisão automatizada, observados os segredos comercial e industrial.
+
+Gabarito: certo. É o parágrafo primeiro do artigo vinte da lei.

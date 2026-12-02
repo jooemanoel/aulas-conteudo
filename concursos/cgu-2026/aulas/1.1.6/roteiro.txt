@@ -1,0 +1,284 @@
+AULA. ITEM UM PONTO UM PONTO SEIS DO EDITAL: CORRUPÇÃO COMO FENÔMENO POLÍTICO E SOCIAL
+
+
+ABERTURA
+
+Este é o item um ponto um ponto seis, corrupção como fenômeno político e social. Ele tem dois subitens, organizados aqui em três blocos: o conceito de corrupção e as suas dimensões; corrupção, falha de gestão, conflito de interesses e ilícitos específicos; e clientelismo, patronagem, nepotismo e captura. A banca costuma descrever uma situação e pedir o enquadramento entre esses conceitos, com base na Lei de Conflito de Interesses, na Lei de Improbidade Administrativa, na Lei Anticorrupção, no Código Penal e na súmula vinculante do Supremo sobre nepotismo.
+
+
+BLOCO UM: O CONCEITO DE CORRUPÇÃO E AS SUAS DIMENSÕES
+
+Comecemos pela definição.
+
+A definição mais difundida no mundo é a da Transparência Internacional: corrupção é o abuso do poder confiado para ganho privado. É praticamente a expressão que o edital usa: abuso do poder confiado.
+
+Vamos decompor, porque cada palavra tem consequência.
+
+Primeiro elemento: poder confiado. Alguém recebeu um poder que não é seu, para exercê-lo em nome de outros. O servidor exerce um poder confiado pela lei e pela sociedade. O político exerce um poder confiado pelos eleitores. O gerente de uma empresa exerce um poder confiado pelos acionistas. É por isso que a palavra confiado é tão importante: a corrupção é, antes de tudo, uma traição dessa confiança.
+
+Segundo elemento: abuso. O poder é usado para uma finalidade diferente daquela para a qual foi confiado. Repare a ligação com o desvio de finalidade, que estudamos na aula sobre ordem constitucional.
+
+Terceiro elemento: ganho privado, ou benefício particular, como diz o edital. O poder é usado para favorecer interesses particulares, e não o interesse público.
+
+Daí saem três observações que a banca adora.
+
+Primeira observação: o benefício não precisa ser do próprio agente. Pode ser de um parente, de um amigo, de uma empresa, de um partido, de um grupo. O que define a corrupção é que o benefício é particular, isto é, não é o interesse público, ainda que não vá para o bolso de quem praticou o ato. Item que diga que só há corrupção quando o próprio agente obtém vantagem pessoal está errado.
+
+Segunda observação: o benefício não precisa ser dinheiro. Pode ser um cargo, um voto, uma informação privilegiada, um favor, um contrato, uma promoção, um tratamento preferencial. E a corrupção não exige, necessariamente, um prejuízo financeiro imediato e mensurável ao erário. Um servidor que recebe um presente para acelerar um processo que seria aprovado de qualquer forma praticou um ato de corrupção, mesmo que o Estado não tenha perdido dinheiro naquele caso. O dano está na quebra da impessoalidade e da confiança.
+
+Terceira observação: a Transparência Internacional usa uma definição ampla, que inclui também a corrupção entre particulares, como o pagamento de propina a um gerente de compras de uma empresa privada. Para o seu concurso, o foco é a corrupção que envolve o poder público, mas não estranhe se a banca mencionar que o conceito, em sentido amplo, alcança relações privadas.
+
+Agora, a segunda expressão do edital: apropriação de decisões públicas em benefício particular.
+
+Essa formulação é mais rica do que parece. A corrupção não é só desviar dinheiro. É também fazer com que uma decisão que deveria ser tomada em nome de todos passe a servir a alguns. Quem decide quem recebe uma licença, quem ganha uma licitação, como será escrita uma regra, qual região recebe um investimento, está exercendo poder público. Quando essa decisão é apropriada por um interesse particular, há corrupção no sentido amplo, mesmo que todas as formalidades tenham sido cumpridas.
+
+Essa ideia vai ser decisiva quando chegarmos ao conceito de captura, no bloco três.
+
+Um ponto de prova importante: não existe, no direito brasileiro, uma definição jurídica geral e única de corrupção. A palavra corrupção aparece em sentido técnico estrito no Código Penal, como nome de crimes específicos, a corrupção passiva e a corrupção ativa. Mas, no sentido amplo, sociológico e político, que é o do edital, corrupção abrange muitas condutas que, no direito, têm outros nomes: peculato, concussão, fraude em licitação, improbidade administrativa, atos lesivos à administração praticados por empresas. Guarde essa diferença entre o sentido amplo e o sentido penal estrito, porque ela volta no bloco dois.
+
+Agora, uma fórmula clássica que ajuda a entender por que a corrupção é um fenômeno institucional, e não só moral. O economista Robert Klitgaard propôs, de forma didática, que a corrupção tende a crescer onde há monopólio, mais discricionariedade, menos responsabilização. Corrupção igual a monopólio, mais discricionariedade, menos prestação de contas.
+
+Monopólio: quando só um agente pode conceder aquilo de que o cidadão ou a empresa precisa.
+
+Discricionariedade: quando esse agente tem ampla margem para decidir.
+
+Prestação de contas: quando a decisão não é transparente, não precisa ser justificada e dificilmente é revista.
+
+Repare como isso conversa com as aulas anteriores. Discricionariedade não é um mal em si, como vimos ao estudar a burocracia de nível de rua. Mas discricionariedade sem transparência e sem controle cria oportunidade. É por isso que respostas à corrupção costumam combinar regras claras, concorrência, transparência e controle. O próximo item do edital desenvolve esses mecanismos.
+
+Por que o edital diz fenômeno político e social?
+
+Porque a corrupção não se explica só pela desonestidade de indivíduos. Ela depende de oportunidades, de incentivos, de normas sociais e do grau de tolerância de uma organização ou de uma sociedade. A literatura distingue a corrupção individual ou esporádica, que é a exceção em um sistema que funciona, da corrupção sistêmica, em que a prática corrupta se torna a regra informal, esperada e até necessária para conseguir as coisas. Na corrupção sistêmica, quem se recusa a participar é que fica em desvantagem.
+
+Uma nota histórica, que pode aparecer em questões interpretativas. Na sociologia brasileira, a corrupção costuma ser associada ao patrimonialismo, que você conheceu na primeira aula, ao estudar Weber. No patrimonialismo, quem governa trata o Estado como extensão do seu patrimônio pessoal, e a fronteira entre o público e o privado é fraca. Raymundo Faoro, na obra Os Donos do Poder, interpretou a formação do Estado brasileiro por essa chave. A burocracia racional-legal, com concurso, impessoalidade e separação entre cargo e pessoa, é, nesse sentido, uma resposta ao patrimonialismo. Mas cuidado com a generalização: o patrimonialismo é uma chave de leitura histórica, e não um destino. Item que afirme que a corrupção no Brasil se explica exclusivamente por herança cultural, sendo inútil qualquer reforma institucional, está errado.
+
+Agora, as classificações.
+
+A Transparência Internacional classifica a corrupção, conforme o volume de recursos e o nível em que ocorre, em grande, pequena e política.
+
+A grande corrupção envolve atos praticados nos níveis mais altos do governo, que distorcem políticas ou o funcionamento central do Estado, permitindo que dirigentes se beneficiem às custas do público. Envolve, em geral, grandes valores e consequências graves.
+
+A pequena corrupção é a do dia a dia, no contato entre servidores de nível médio ou baixo e os cidadãos que buscam serviços básicos: a propina para liberar um documento, para evitar uma multa, para furar uma fila.
+
+A corrupção política, na definição da Transparência Internacional, é a manipulação de políticas, instituições e regras de procedimento na alocação de recursos e no financiamento, por parte de quem toma decisões políticas, que abusa da sua posição para manter poder, status e riqueza.
+
+E o edital usa uma classificação um pouco diferente, em três dimensões: política, administrativa e público-privada. Vamos a cada uma.
+
+A dimensão política envolve quem exerce mandato ou funções de direção política, e os processos de acesso e manutenção do poder. Exemplos: compra de votos; uso da máquina pública em campanhas; financiamento ilegal de campanhas, inclusive o caixa dois; troca de apoio parlamentar por vantagens indevidas; venda de emendas ou de votos em projetos de lei. O que a caracteriza é que o bem apropriado é, muitas vezes, o próprio processo democrático: o voto, a representação, a formulação das leis. Por isso ela atinge diretamente a legitimidade, que estudamos nas primeiras aulas.
+
+Cuidado com a pegadinha da aula sobre presidencialismo de coalizão. Negociar apoio político, formar coalizões e compartilhar o governo com partidos aliados é parte normal da democracia. Isso não é corrupção. A corrupção política começa quando o apoio é trocado por vantagens indevidas, como propina, desvio de recursos ou favorecimento ilícito.
+
+A dimensão administrativa, também chamada de burocrática, ocorre na aplicação das regras e na execução das políticas, no interior da administração. Exemplos: propina para obter uma licença ou evitar uma fiscalização; desvio de recursos de um programa; fraude em pagamentos; direcionamento de uma contratação; venda de informações. É o campo em que a CGU mais atua no dia a dia, por meio da auditoria e da correição.
+
+A dimensão público-privada envolve a relação entre o Estado e agentes privados, sobretudo empresas. Exemplos: pagamento de propina por empresas a agentes públicos para obter contratos; cartéis em licitações com a participação de servidores; superfaturamento combinado; fraudes em concessões; e a influência indevida de empresas sobre decisões e regulações. Aqui, a corrupção tem dois lados: o agente público que abusa do poder e o agente privado que oferece, paga ou se beneficia.
+
+Uma consequência institucional importante dessa dimensão: o Brasil tem uma lei específica para responsabilizar as empresas, a Lei Anticorrupção, de dois mil e treze. Ela prevê a responsabilização objetiva, nas esferas administrativa e civil, das pessoas jurídicas pela prática de atos contra a administração pública, nacional ou estrangeira. Objetiva quer dizer que não é preciso provar a culpa ou o dolo da empresa. Basta provar o ato lesivo praticado no seu interesse ou benefício. O edital volta a essa lei nos itens de responsabilização e de integridade privada, inclusive com o acordo de leniência. Por ora, guarde a ideia: a corrupção tem um lado privado, e o sistema jurídico também responde a ele.
+
+
+BLOCO DOIS: CORRUPÇÃO, FALHA DE GESTÃO, CONFLITO DE INTERESSES E ILÍCITOS ESPECÍFICOS
+
+Este é o bloco mais importante para a sua prova e para a sua futura atuação. Vamos a cada distinção.
+
+Primeira distinção: corrupção e falha de gestão.
+
+Falha de gestão é um erro, uma deficiência ou uma impropriedade na administração dos recursos e dos processos, sem a intenção de favorecer interesses particulares. Exemplos: um planejamento mal feito, uma estimativa de custo errada, um controle mal desenhado, um atraso por falta de pessoal, um contrato mal fiscalizado por falta de capacitação, uma interpretação equivocada de uma norma complexa.
+
+O que separa a falha de gestão da corrupção são dois elementos que estudamos no bloco um: a intenção de abusar do poder e o benefício particular. Na corrupção, há desvio deliberado de finalidade em favor de alguém. Na falha de gestão, não.
+
+Atenção a três consequências práticas.
+
+Primeira: o resultado pode ser o mesmo. Um contrato superfaturado pode resultar de um conluio, que é corrupção, ou de uma pesquisa de preços mal feita, que é falha de gestão. O prejuízo ao erário é igual. O que muda é a natureza do fato e, portanto, a resposta adequada. Item que diga que todo prejuízo ao erário caracteriza corrupção está errado.
+
+Segunda: falha de gestão não significa ausência de consequência. Uma falha pode exigir correção, recomendações de melhoria, ressarcimento e, em casos de erro grosseiro, responsabilização do agente. A Lei de Introdução às Normas do Direito Brasileiro, que vimos na aula passada, diz que o agente responde pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro. Ou seja, nem todo erro gera responsabilização pessoal, mas o erro grosseiro gera.
+
+Terceira: a reforma da Lei de Improbidade Administrativa, em dois mil e vinte e um, deixou essa distinção muito mais nítida. A improbidade passou a exigir dolo, isto é, a vontade livre e consciente de alcançar o resultado ilícito. A modalidade culposa foi eliminada. E a lei passou a dizer expressamente que o mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade. Também não configura improbidade a ação ou omissão decorrente de divergência interpretativa da lei, baseada em jurisprudência, ainda que não pacificada. Em resumo: a ilegalidade, por si só, não é improbidade. É preciso a intenção desonesta.
+
+Para o auditor, a lição é de método. Uma falha, mesmo grave, não autoriza a conclusão de que houve corrupção. Indícios precisam ser aprofundados antes de qualquer afirmação, e as conclusões devem ser proporcionais às evidências. O edital volta a isso ao falar em distinção entre indício, falha de gestão, irregularidade e responsabilidade.
+
+Mas atenção ao outro lado da moeda. Falhas de gestão reiteradas, controles frágeis e desorganização criam oportunidades para a corrupção, e às vezes a aparência de falha é usada para encobrir um desvio deliberado. Uma pesquisa de preços sistematicamente mal feita, sempre favorecendo o mesmo fornecedor, pode ser sinal de algo mais. Por isso, falha de gestão não é sinônimo de inocência automática. A pergunta correta não é qual é o rótulo mais conveniente, mas o que as evidências permitem afirmar.
+
+Segunda distinção: corrupção e conflito de interesses.
+
+A Lei de Conflito de Interesses, de dois mil e treze, define conflito de interesses como a situação gerada pelo confronto entre interesses públicos e privados, que possa comprometer o interesse coletivo ou influenciar, de maneira imprópria, o desempenho da função pública.
+
+Repare nas palavras. É uma situação. E o verbo é possa comprometer. O conflito de interesses é uma situação de risco: uma condição em que o interesse privado do agente pode influenciar o seu julgamento profissional.
+
+Daí a diferença fundamental. O conflito de interesses é o risco. A corrupção é o abuso efetivo. O conflito de interesses é a situação em que o agente pode ser tentado a colocar o interesse privado à frente do público. A corrupção é quando ele efetivamente faz isso.
+
+E uma regra da lei, muito cobrada: a configuração do conflito de interesses independe da existência de lesão ao patrimônio público e do recebimento de qualquer vantagem ou ganho pelo agente ou por terceiro. Ou seja, não é preciso haver dano nem vantagem para que haja conflito de interesses. Basta a situação.
+
+Um exemplo. Uma servidora é designada para analisar um pedido de uma empresa da qual o seu irmão é sócio. Ainda que ela decida de forma totalmente correta e imparcial, a situação é de conflito de interesses, e o caminho certo é ela comunicar e se afastar da análise. Se, além disso, ela favorecer a empresa em troca de alguma vantagem, aí haverá corrupção.
+
+A lógica do conflito de interesses é, portanto, preventiva. A lei diz que o ocupante de cargo ou emprego no Poder Executivo federal deve agir de modo a prevenir ou a impedir possível conflito de interesses e a resguardar informação privilegiada. As medidas típicas são: identificar a situação, declarar, abster-se de atuar e, em caso de dúvida, consultar o órgão competente. A CGU e a Comissão de Ética Pública atuam justamente nessas consultas. O edital aprofunda isso no item de ética pública, que trata dos artigos da Lei de Conflito de Interesses.
+
+Mais dois detalhes.
+
+A lei também define informação privilegiada: aquela que diz respeito a assuntos sigilosos ou aquela relevante ao processo de decisão no âmbito do Poder Executivo federal que tenha repercussão econômica ou financeira e que não seja de amplo conhecimento público. Usar ou divulgar informação privilegiada em proveito próprio ou de terceiro é uma das situações que configuram conflito de interesses.
+
+E a simples interação entre o público e o privado não configura, por si só, conflito de interesses. Servidores podem dar aula, ter vida privada, ter parentes que trabalham em empresas. O que importa é se, no caso concreto, há confronto de interesses capaz de comprometer o interesse coletivo ou influenciar indevidamente o desempenho da função.
+
+Terceira distinção: corrupção e ilícitos específicos.
+
+Já vimos que corrupção, no sentido amplo do edital, é um conceito sociológico e político, que abrange muitas condutas. Os ilícitos específicos são as figuras jurídicas, com nomes e elementos definidos em lei, nas quais essas condutas se enquadram. Eles existem em várias esferas, independentes entre si.
+
+Na esfera penal, o Código Penal traz os crimes contra a administração pública. Os principais, em uma frase cada, com os verbos que distinguem uns dos outros.
+
+Peculato: o funcionário apropria-se de dinheiro, valor ou bem de que tem a posse em razão do cargo, ou o desvia em proveito próprio ou alheio.
+
+Concussão: o funcionário exige, para si ou para outrem, vantagem indevida, em razão da função.
+
+Corrupção passiva: o funcionário solicita ou recebe vantagem indevida, ou aceita promessa de tal vantagem, em razão da função.
+
+Corrupção ativa: o particular oferece ou promete vantagem indevida a funcionário, para determiná-lo a praticar, omitir ou retardar ato de ofício.
+
+Prevaricação: o funcionário retarda ou deixa de praticar ato de ofício, ou o pratica contra a lei, para satisfazer interesse ou sentimento pessoal. Repare: aqui não há vantagem paga por terceiro.
+
+Advocacia administrativa: o funcionário patrocina, direta ou indiretamente, interesse privado perante a administração, valendo-se dessa qualidade.
+
+Tráfico de influência: alguém solicita ou obtém vantagem a pretexto de influir em ato praticado por funcionário público.
+
+Os pares que a banca mais troca: concussão e corrupção passiva. Na concussão, o verbo é exigir: há imposição, quase uma intimidação. Na corrupção passiva, os verbos são solicitar, receber ou aceitar promessa. E corrupção passiva e ativa: a passiva é do funcionário; a ativa é do particular que oferece ou promete. Um detalhe útil: a corrupção passiva se consuma com a simples solicitação, mesmo que a vantagem não seja recebida.
+
+Há ainda crimes de licitação, que hoje estão no próprio Código Penal, como a frustração do caráter competitivo da licitação, e a lavagem de dinheiro, que trata de ocultar a origem ilícita dos recursos.
+
+Na esfera cível, a Lei de Improbidade Administrativa define três categorias de atos: os que importam enriquecimento ilícito, os que causam lesão ao erário e os que atentam contra os princípios da administração pública. Como vimos, todos exigem dolo após a reforma. E as consequências, você já conhece da aula sobre ordem constitucional: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, entre outras previstas na lei. Lembre que a improbidade não tem natureza penal.
+
+Na esfera administrativa, há as infrações disciplinares dos servidores, como as previstas no estatuto dos servidores federais, apuradas em processo disciplinar, e os atos lesivos das empresas, previstos na Lei Anticorrupção, apurados em processo administrativo de responsabilização.
+
+E há a esfera eleitoral, com ilícitos como a captação ilícita de sufrágio, popularmente conhecida como compra de votos, e o abuso de poder econômico e político nas eleições.
+
+A ideia central: um mesmo fato pode gerar responsabilização em várias esferas ao mesmo tempo, porque elas são independentes. Um servidor que recebe propina pode responder por corrupção passiva, na esfera penal; por improbidade, na esfera cível; e por infração disciplinar, na esfera administrativa. E a empresa que pagou pode responder pela Lei Anticorrupção. Item que diga que a condenação em uma esfera impede a apuração nas demais está errado, como regra.
+
+
+BLOCO TRÊS: CLIENTELISMO, PATRONAGEM, NEPOTISMO E CAPTURA
+
+O edital pede relações e diferenças. Então vamos ver cada conceito, depois o que eles têm em comum e o que os separa.
+
+O que eles têm em comum é que todos são formas de particularismo: em vez de critérios universais e impessoais, o acesso a recursos, cargos ou decisões públicas é determinado por relações pessoais, lealdades ou interesses de grupos. O cientista político Edson Nunes, na obra A Gramática Política do Brasil, descreveu quatro gramáticas que convivem nas relações entre Estado e sociedade no país: o clientelismo, o corporativismo, o insulamento burocrático e o universalismo de procedimentos. O universalismo de procedimentos, baseado em regras impessoais iguais para todos, é o oposto do clientelismo. Guarde esse par.
+
+Clientelismo.
+
+Clientelismo é uma relação de troca, pessoal e assimétrica, entre um patrono, que controla o acesso a recursos, e um cliente, que precisa deles. O patrono oferece bens, serviços, empregos ou favores. O cliente oferece, em troca, apoio político, sobretudo o voto, e lealdade.
+
+As características que a banca cobra: é uma relação diádica, isto é, entre duas partes; é assimétrica, porque o patrono tem mais poder; é pessoal; envolve troca; e é baseada em lealdade, e não em direitos.
+
+O exemplo típico: o político que consegue uma vaga em hospital, uma cesta básica ou uma obra no bairro e espera, em troca, os votos da comunidade. O que torna isso clientelismo é que o acesso a algo que deveria ser direito de todos passa a depender da relação pessoal com o político e do apoio a ele.
+
+Por isso o clientelismo corrói a cidadania: transforma direitos em favores. O cidadão deixa de ser titular de um direito e passa a ser devedor de um favor.
+
+Patronagem.
+
+Patronagem é o uso de cargos e empregos públicos como recurso político: a distribuição de nomeações a apoiadores, aliados e membros do grupo político, como forma de recompensar lealdade, sustentar coalizões ou controlar a máquina pública.
+
+A diferença em relação ao clientelismo é sutil, e por isso cai em prova. No clientelismo, o foco é a troca com o eleitorado, o cliente, por bens e serviços. Na patronagem, o foco é o cargo público, distribuído a quem faz parte da rede política. O clientelismo olha para fora do Estado, para a base eleitoral. A patronagem olha para dentro do Estado, para a ocupação dos cargos. Na prática, os dois se combinam: o político distribui cargos a cabos eleitorais, que por sua vez mantêm relações de clientela com os eleitores.
+
+O ponto mais cobrado sobre patronagem: ela nem sempre é ilegal. Nas democracias, é legítimo que o governo eleito nomeie pessoas da sua confiança para cargos de direção política, para que possa executar o programa que venceu a eleição. A Constituição prevê os cargos em comissão de livre nomeação e exoneração, destinados à direção, chefia e assessoramento. E a formação de coalizões, que estudamos na aula de democracia, envolve compartilhar cargos com partidos aliados.
+
+A patronagem se torna problemática, e pode chegar à corrupção, quando: os cargos são distribuídos sem critério de competência, para pessoas sem qualificação; quando são usados para áreas que deveriam ser técnicas e estáveis; quando o número de nomeações políticas é excessivo e enfraquece a burocracia profissional; ou quando o cargo é entregue como instrumento para desviar recursos em favor do grupo político. O antídoto é o que vimos ao estudar a burocracia: o concurso público, a profissionalização, a definição de requisitos técnicos para cargos de confiança.
+
+Nepotismo.
+
+Nepotismo é o favorecimento de parentes no acesso a cargos, funções ou benefícios públicos, em razão do parentesco, e não do mérito.
+
+No Brasil, a regra central é uma súmula vinculante do Supremo Tribunal Federal, que você já conheceu na aula sobre princípios. Ela diz que a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal.
+
+Os pontos de prova. Até o terceiro grau, inclusive: alcança, por exemplo, pais, filhos, avós, netos, irmãos, tios e sobrinhos, além de parentes por afinidade, como sogro e cunhado. Alcança o chamado nepotismo cruzado, ou designações recíprocas, em que duas autoridades nomeiam, cada uma, o parente da outra para disfarçar a prática. E a vedação decorre diretamente dos princípios da impessoalidade e da moralidade, sem necessidade de lei específica.
+
+Um detalhe de jurisprudência que costuma ser cobrado: o Supremo tem entendido que, em regra, a súmula não alcança a nomeação para cargos de natureza política, como os de ministro ou secretário de Estado ou de Município, salvo quando houver fraude ou evidente falta de qualificação para o cargo. Se o item pedir o entendimento do Supremo, considere essa ressalva.
+
+E a reforma de dois mil e vinte e um da Lei de Improbidade incluiu expressamente a prática de nepotismo entre os atos de improbidade que atentam contra os princípios da administração.
+
+Relação com os outros conceitos. O nepotismo é uma forma específica de favorecimento pessoal, baseada no parentesco. Ele pode servir à patronagem, quando parentes são usados como peças da rede política, mas não depende dela: pode existir nepotismo sem nenhum objetivo político, apenas para beneficiar a família. E distingue-se do clientelismo porque não envolve, necessariamente, a troca de apoio político.
+
+Captura.
+
+Captura é a situação em que decisões, políticas ou órgãos públicos passam a servir, de forma sistemática, aos interesses de grupos particulares, em vez do interesse público. É a forma mais clara daquilo que o edital chamou de apropriação de decisões públicas em benefício particular.
+
+A teoria da captura foi formalizada pelo economista George Stigler, da Escola de Chicago, em mil novecentos e setenta e um, no estudo sobre a teoria da regulação econômica. Stigler argumentou que a regulação tende a ser buscada e moldada pelos próprios setores regulados, que acabam usando o poder do Estado em seu favor. Daí a expressão captura regulatória: a agência criada para regular um setor passa a defender os interesses do setor que deveria regular.
+
+Repare a ligação com Mancur Olson, que vimos na primeira aula. Grupos pequenos, com interesses concentrados, se organizam com mais facilidade do que grupos grandes, com interesses difusos. Um setor econômico com muito a ganhar com uma regra se mobiliza muito mais do que milhões de consumidores que perdem um pouco cada um.
+
+Os mecanismos da captura são variados, e esse é o ponto mais cobrado: a captura nem sempre envolve propina. Ela pode ocorrer por meios formalmente lícitos. Alguns mecanismos.
+
+Assimetria de informação: o órgão público depende das informações técnicas fornecidas pelo próprio setor regulado.
+
+Porta giratória: o trânsito de pessoas entre os cargos públicos e as empresas reguladas, em ambas as direções, que pode criar lealdades e expectativas de emprego futuro. A Lei de Conflito de Interesses enfrenta parte desse problema com as regras de quarentena, que impedem certas atividades após a saída do cargo.
+
+Captura cognitiva: o regulador passa a enxergar o mundo pela perspectiva do setor regulado, por convivência e afinidade de formação, sem nenhuma troca ilícita.
+
+Financiamento político e lobby desproporcional: o acesso privilegiado de alguns grupos a quem decide.
+
+E, nas formas mais graves, a corrupção propriamente dita, com pagamento de vantagens.
+
+A literatura internacional fala também em captura do Estado, de forma mais ampla: quando empresas ou grupos moldam as próprias leis, regulações e políticas em seu favor, influenciando legisladores e altos dirigentes.
+
+A diferença entre captura e corrupção administrativa é muito importante. A corrupção administrativa típica atua na aplicação das regras: paga-se para obter uma exceção, para não ser fiscalizado, para vencer uma licitação. A captura atua na formulação das regras: o grupo consegue que a própria regra seja escrita a seu favor. Por isso, a captura pode ser mais difícil de detectar. Quando a regra já foi capturada, quem a aplica corretamente está, sem saber, executando um favorecimento.
+
+E a captura não ocorre só em agências reguladoras. Pode ocorrer em qualquer órgão que tome decisões relevantes para grupos com interesses concentrados: na política tributária, na concessão de benefícios fiscais, nas compras públicas, no orçamento, no Legislativo.
+
+Uma advertência que conecta com o próximo item do edital. Nem toda influência de grupos de interesse é captura. Em uma democracia plural, é legítimo que empresas, sindicatos e associações defendam os seus interesses perante o Estado, apresentem argumentos e informações. Essa é a representação legítima de interesses. A captura começa quando a influência é indevida: opaca, desproporcional, baseada em vantagens ou capaz de afastar a decisão do interesse público de forma sistemática. O item um ponto um ponto sete trata exatamente dessa distinção.
+
+Para fechar o bloco, um quadro mental das relações e diferenças.
+
+Clientelismo: troca pessoal e assimétrica de bens e favores públicos por apoio político. Foco no eleitor ou cliente.
+
+Patronagem: distribuição de cargos públicos como recurso político. Foco nos cargos. Pode ser legítima, nos limites da lei.
+
+Nepotismo: favorecimento por parentesco. Foco na família. Vedado pela súmula vinculante e configurado como improbidade.
+
+Captura: apropriação sistemática de decisões e políticas por grupos de interesse. Foco nas regras e nas políticas. Pode ocorrer sem ilícito formal.
+
+O que une todos: o abandono de critérios universais e impessoais em favor de lealdades e interesses particulares. O que os distingue: o que é distribuído, a quem e em troca de quê.
+
+E a relação com a corrupção: todos podem ser formas, veículos ou portas de entrada para a corrupção, mas nenhum deles é, por definição, idêntico à corrupção em todos os casos. Por isso o edital fala em relações e diferenças.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. Na concepção de corrupção como abuso do poder confiado para ganho privado, o benefício obtido não precisa destinar-se ao próprio agente que pratica o ato, podendo favorecer terceiros, como familiares, empresas ou grupos políticos.
+
+Gabarito: certo. O que caracteriza a corrupção é o uso do poder confiado em favor de interesse particular, e não do interesse público. O beneficiário pode ser o próprio agente ou terceiros.
+
+Item dois. Para que determinada conduta seja caracterizada como corrupção, é indispensável a ocorrência de transferência de recursos financeiros ao agente público e de prejuízo econômico mensurável ao erário.
+
+Gabarito: errado. A vantagem pode ser um cargo, um favor, uma informação ou um voto, e o dano pode estar na quebra da impessoalidade e da confiança, sem prejuízo financeiro imediato.
+
+Item três. O pagamento de vantagem indevida a um fiscal para que deixe de lavrar auto de infração constitui exemplo típico da dimensão política da corrupção, ao passo que a compra de votos em período eleitoral exemplifica a sua dimensão administrativa.
+
+Gabarito: errado. As dimensões estão trocadas. Propina a fiscal, na aplicação de regras, é corrupção administrativa. Compra de votos, que atinge o processo de acesso ao poder, é corrupção política.
+
+Item quatro. Um servidor, por falta de capacitação, calculou de forma equivocada o valor estimado de uma contratação, o que resultou em pagamento acima do preço de mercado, sem que houvesse qualquer intenção de favorecer o contratado. Nessa situação, o fato caracteriza falha de gestão, e não corrupção, o que não impede a adoção de medidas corretivas.
+
+Gabarito: certo. Sem intenção de favorecer interesse particular, não há corrupção, ainda que haja prejuízo. A falha pode exigir correção, recomendações e, se configurado erro grosseiro, responsabilização. E, após a reforma de dois mil e vinte e um, a improbidade exige dolo.
+
+Item cinco. Nos termos da Lei de Conflito de Interesses, somente se configura conflito de interesses quando houver efetiva lesão ao patrimônio público ou recebimento de vantagem pelo agente público ou por terceiro.
+
+Gabarito: errado. A lei define conflito de interesses como situação que possa comprometer o interesse coletivo ou influenciar indevidamente a função pública, e a sua configuração independe de lesão ao patrimônio público ou do recebimento de vantagem. É uma situação de risco, a ser prevenida.
+
+Item seis. Uma servidora foi designada para analisar pedido apresentado por empresa da qual o seu irmão é sócio. Ainda que ela venha a decidir de forma tecnicamente correta, a situação caracteriza potencial conflito de interesses, recomendando-se que ela comunique o fato e se abstenha de atuar no caso.
+
+Gabarito: certo. O conflito de interesses é a situação de risco, e não depende do resultado da decisão. A resposta adequada é preventiva: declarar e abster-se. Se houvesse favorecimento em troca de vantagem, haveria corrupção.
+
+Item sete. O funcionário público que, em razão da função, exige de particular vantagem indevida para emitir um alvará pratica o crime de corrupção passiva.
+
+Gabarito: errado. O verbo exigir caracteriza a concussão. A corrupção passiva tem os verbos solicitar, receber ou aceitar promessa. Essa troca de verbos é uma das pegadinhas mais comuns em crimes contra a administração pública.
+
+Item oito. O clientelismo caracteriza-se por relações pessoais e assimétricas de troca de bens, serviços ou favores por apoio político, ao passo que a patronagem diz respeito à distribuição de cargos e empregos públicos como recurso político.
+
+Gabarito: certo. No clientelismo, o foco é a troca com o cliente, em geral o eleitor. Na patronagem, o foco é a ocupação dos cargos por membros da rede política. Na prática, as duas costumam se combinar.
+
+Item nove. A nomeação, pelo prefeito, de seu sobrinho para cargo em comissão de assessoramento na prefeitura viola a Constituição Federal, conforme entendimento do Supremo Tribunal Federal, independentemente da edição de lei específica que proíba o nepotismo.
+
+Gabarito: certo. O sobrinho é parente colateral de terceiro grau, alcançado pela súmula vinculante sobre nepotismo, e a vedação decorre diretamente dos princípios da impessoalidade e da moralidade. A ressalva jurisprudencial para cargos de natureza política, como secretário municipal, não se aplica a cargo de assessoramento.
+
+Item dez. Por representar desvio da impessoalidade, a patronagem configura, em qualquer hipótese, prática ilícita, de modo que toda nomeação de aliado político para cargo em comissão caracteriza corrupção.
+
+Gabarito: errado. A nomeação de pessoas de confiança para cargos de direção política é prevista na Constituição e é parte normal do funcionamento democrático. A patronagem se torna problemática quando ignora critérios de competência, invade áreas técnicas ou serve ao desvio de recursos.
+
+Item onze. A captura de órgãos ou políticas públicas por interesses particulares pressupõe, necessariamente, o pagamento de propina aos agentes públicos responsáveis pelas decisões.
+
+Gabarito: errado. A captura pode ocorrer por meios formalmente lícitos, como assimetria de informação, porta giratória, captura cognitiva e acesso desproporcional a quem decide. A propina é apenas uma das formas possíveis.
+
+Item doze. Diferentemente da corrupção administrativa, que se manifesta tipicamente na aplicação de regras a casos concretos, a captura pode incidir sobre a própria formulação de normas e políticas, de modo que agentes que aplicam corretamente uma regra capturada podem, sem o saber, executar favorecimento a determinado grupo.
+
+Gabarito: certo. A captura atua sobre o conteúdo das regras e das decisões, e não apenas sobre a sua aplicação. Por isso, pode ser mais difícil de detectar e ocorrer sem nenhum ilícito na ponta.

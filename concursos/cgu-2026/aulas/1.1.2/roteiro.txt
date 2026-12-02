@@ -1,0 +1,281 @@
+AULA. ITEM UM PONTO UM PONTO DOIS DO EDITAL: DEMOCRACIA E REPRESENTAÇÃO
+
+
+ABERTURA
+
+Este é o item um ponto um ponto dois, democracia e representação. Ele tem um único subitem, organizado aqui em quatro blocos: representação e participação; responsabilização democrática; relações entre Executivo, Legislativo e Judiciário; e governabilidade e controles recíprocos. A banca costuma cobrar o funcionamento das relações entre os Poderes, as competências, os prazos e os quóruns da Constituição, e os conceitos de autores como Hanna Pitkin, Bernard Manin, Guillermo O'Donnell e Sérgio Abranches.
+
+
+BLOCO UM: REPRESENTAÇÃO E PARTICIPAÇÃO
+
+Comecemos pelos modelos de democracia.
+
+Democracia direta é aquela em que o povo decide pessoalmente, sem intermediários. A referência histórica é a Atenas antiga.
+
+Democracia representativa, ou indireta, é aquela em que o povo elege representantes que decidem em seu nome.
+
+Democracia semidireta, ou participativa, combina as duas coisas: a regra é a representação, mas existem instrumentos de participação direta do povo.
+
+O Brasil adota esse terceiro modelo. O parágrafo único do artigo primeiro da Constituição diz que o povo exerce o poder por meio de representantes eleitos ou diretamente. Primeira pegadinha, já conhecida da aula anterior: dizer que o Brasil adota democracia puramente representativa, ou que o poder é exercido exclusivamente por meio de representantes. Errado.
+
+Dois outros conceitos de teoria democrática podem aparecer.
+
+A concepção procedimental ou minimalista, associada a Joseph Schumpeter, define a democracia como um método: um arranjo institucional em que os líderes adquirem o poder de decidir por meio da competição pelo voto do povo. Para Schumpeter, o papel do povo é escolher quem governa, e não governar.
+
+A concepção deliberativa, associada a Jürgen Habermas, sustenta que a legitimidade das decisões vem também do debate público, da troca de argumentos entre cidadãos livres e iguais, e não apenas da contagem de votos.
+
+Agora, a representação.
+
+A autora de referência é Hanna Pitkin, com a obra O Conceito de Representação. Ela identifica quatro visões.
+
+A representação formalista olha para as regras: como o representante é autorizado a agir, pela eleição, e como ele presta contas depois. Autorização e prestação de contas.
+
+A representação descritiva olha para a semelhança: o representante representa porque se parece com os representados. O parlamento seria um espelho da sociedade, em gênero, raça, região, profissão.
+
+A representação simbólica olha para o significado: o representante representa porque simboliza o grupo, como uma bandeira simboliza um país.
+
+A representação substantiva olha para a ação: representar é agir no interesse dos representados, de maneira responsiva a eles.
+
+Para a prova, o par mais útil é descritiva e substantiva. Descritiva é ser parecido com. Substantiva é agir em favor de. Um parlamento pode ter boa representação descritiva e baixa representação substantiva, e vice-versa. O debate sobre cotas e sobre sub-representação de mulheres e de pessoas negras nos parlamentos é um debate sobre representação descritiva, com a expectativa de que ela melhore também a substantiva.
+
+Segundo ponto clássico: mandato imperativo e mandato livre.
+
+No mandato imperativo, o representante é um delegado. Ele está vinculado às instruções de quem o elegeu e pode ter o mandato revogado se descumpri-las.
+
+No mandato livre, também chamado de representativo, o representante é um fiduciário. Ele representa o povo como um todo, e não apenas os seus eleitores, e decide segundo o seu próprio julgamento. A defesa clássica dessa ideia é de Edmund Burke, no discurso aos eleitores de Bristol: o representante deve aos eleitores não só o seu trabalho, mas o seu julgamento.
+
+No Brasil, prevalece o mandato livre. Não existe, na Constituição Federal, a revogação de mandato pelos eleitores, o chamado recall. O eleitor avalia o representante na eleição seguinte.
+
+Um complemento: o mandato livre em relação ao eleitor convive com o papel dos partidos. A filiação partidária é condição de elegibilidade, e o Supremo Tribunal Federal entende que, nos cargos eleitos pelo sistema proporcional, a troca de partido sem justa causa pode levar à perda do mandato, o que não se aplica aos cargos majoritários.
+
+Terceiro ponto: os sistemas eleitorais, porque eles definem como os votos viram cadeiras.
+
+Sistema majoritário: ganha quem tem mais votos. É usado para Presidente da República, governadores, prefeitos e senadores. Para Presidente, exige-se a maioria absoluta dos votos válidos, com segundo turno se ninguém a alcançar. Para senador, basta a maioria simples, em turno único.
+
+Sistema proporcional: as cadeiras são distribuídas em proporção aos votos recebidos pelos partidos. É usado para deputados federais, deputados estaduais e vereadores.
+
+A Constituição diz, no artigo quarenta e cinco, que a Câmara dos Deputados compõe-se de representantes do povo, eleitos pelo sistema proporcional. E, no artigo quarenta e seis, que o Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos pelo princípio majoritário. Cada Estado e o Distrito Federal elegem três senadores, com mandato de oito anos, e a representação é renovada de quatro em quatro anos, alternadamente, por um terço e dois terços. Na Câmara, nenhum Estado tem menos de oito nem mais de setenta deputados.
+
+Esses pisos e tetos na Câmara fazem com que o voto de eleitores de Estados diferentes tenha pesos diferentes na composição da Casa. É um exemplo de tensão entre representação da população e equilíbrio federativo, tema que pode aparecer em uma questão interpretativa.
+
+Agora, a participação.
+
+O artigo quatorze da Constituição diz que a soberania popular é exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos termos da lei, mediante plebiscito, referendo e iniciativa popular.
+
+Sobre o voto: o alistamento e o voto são obrigatórios para os maiores de dezoito anos e facultativos para os analfabetos, para os maiores de setenta anos e para quem tem entre dezesseis e dezoito anos. Atenção a uma pegadinha fina. A cláusula pétrea do artigo sessenta protege o voto direto, secreto, universal e periódico. A obrigatoriedade do voto não está nessa lista. Item que afirme que o voto obrigatório é cláusula pétrea está errado.
+
+Sobre plebiscito e referendo. Os dois são consultas ao povo sobre matéria de grande relevância. A diferença está no momento.
+
+O plebiscito é anterior ao ato. O povo é consultado antes, e aprova ou rejeita o que lhe foi submetido.
+
+O referendo é posterior ao ato. O ato legislativo ou administrativo já existe, e o povo o ratifica ou rejeita.
+
+Para fixar: plebiscito, prévio. Os dois começam com a letra pê. Referendo, ratifica. Os dois começam com a letra erre.
+
+E quem decide fazer a consulta? O artigo quarenta e nove, inciso quinze, diz que é da competência exclusiva do Congresso Nacional autorizar referendo e convocar plebiscito. A banca gosta de inverter os verbos, ou de atribuir essa competência ao Presidente da República ou à Justiça Eleitoral. Guarde: autorizar referendo, convocar plebiscito, e quem faz isso é o Congresso.
+
+Sobre a iniciativa popular. É a possibilidade de os próprios cidadãos apresentarem um projeto de lei. No plano federal, o artigo sessenta e um, parágrafo segundo, exige três coisas: o projeto deve ser subscrito por, no mínimo, um por cento do eleitorado nacional; esse eleitorado deve estar distribuído por pelo menos cinco Estados; e deve haver não menos de três décimos por cento dos eleitores de cada um deles. O projeto é apresentado à Câmara dos Deputados.
+
+Memorize a sequência: um, cinco, zero vírgula três. Um por cento, cinco Estados, três décimos por cento. E a Casa: Câmara dos Deputados.
+
+Mas a participação não se esgota no artigo quatorze. A Constituição e as leis preveem muitos outros canais, e são eles que mais interessam à CGU. Conselhos de políticas públicas, como os de saúde e de assistência social. Conferências. Audiências e consultas públicas. Orçamento participativo. Ouvidorias. A participação do usuário na administração pública, prevista no parágrafo terceiro do artigo trinta e sete. A ação popular. O direito de petição e o direito de acesso à informação. E um dispositivo que vale ouro para o seu concurso: o parágrafo segundo do artigo setenta e quatro diz que qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União.
+
+Três ideias para questões interpretativas sobre participação.
+
+Primeira: participação e representação são complementares, e não concorrentes. Os instrumentos participativos não substituem o parlamento. Eles enriquecem e controlam a representação.
+
+Segunda: participar não é o mesmo que decidir. Há instâncias deliberativas, que decidem, e instâncias consultivas, que opinam. Uma consulta pública não vincula o gestor ao resultado, mas ele deve considerar as contribuições e motivar a sua decisão.
+
+Terceira: a participação tem barreiras e pode ser desigual. Quem tem mais tempo, informação, recursos e acesso digital participa mais. Uma audiência pública com pouca gente ou dominada por um único grupo organizado não representa necessariamente a população afetada. O edital volta a isso no item sobre participação social, quando fala em representatividade e barreiras à participação. Item que trate qualquer mecanismo participativo como automaticamente representativo da sociedade merece desconfiança.
+
+
+BLOCO DOIS: RESPONSABILIZAÇÃO DEMOCRÁTICA
+
+Responsabilização democrática é a expressão que o edital usa para o que a literatura chama de accountability. Não há tradução perfeita. A ideia reúne três coisas: o dever de quem exerce poder público de prestar contas, a possibilidade de ser cobrado por isso e a possibilidade de sofrer consequências.
+
+O autor mais citado para a estrutura do conceito é Andreas Schedler. Para ele, a accountability tem duas dimensões.
+
+A primeira ele chama de answerability, que podemos traduzir como dever de resposta. Ela tem dois componentes: informar, isto é, dizer o que foi feito, e justificar, isto é, explicar por que foi feito.
+
+A segunda ele chama de enforcement, que podemos traduzir como capacidade de impor consequências: sancionar quem violou os seus deveres, ou premiar quem cumpriu.
+
+Informação, justificação e sanção. Guarde essa tríade.
+
+Daí saem duas pegadinhas importantes.
+
+Agora, a classificação mais cobrada, de Guillermo O'Donnell: accountability vertical e accountability horizontal.
+
+A accountability vertical é a que a sociedade exerce sobre o Estado. É uma relação entre desiguais, de fora para dentro: os cidadãos controlam os governantes. O mecanismo principal é a eleição, pela qual o eleitor premia ou pune. Mas O'Donnell inclui também as reivindicações sociais e a atuação da imprensa.
+
+A accountability horizontal é a que o próprio Estado exerce sobre si mesmo. É uma relação entre órgãos estatais: existem agências do Estado com poder legal, disposição e capacidade para supervisionar, controlar e, se for o caso, sancionar ou encaminhar para sanção as ações e omissões de outros agentes e órgãos do Estado. Aqui estão os controles recíprocos entre os Poderes, o Ministério Público, os tribunais de contas e os órgãos de controle interno.
+
+Onde está a CGU nesse mapa? Na accountability horizontal. Ela é um órgão do Estado que fiscaliza outros órgãos e agentes do Estado. E, dentro da classificação tradicional do controle, ela é controle interno, porque integra o próprio Poder Executivo federal. O Tribunal de Contas da União auxilia o Congresso Nacional no controle externo.
+
+Há ainda um terceiro tipo, formulado por Enrique Peruzzotti e Catalina Smulovitz: a accountability social, ou societal. É o controle exercido de forma contínua, e não só nas eleições, por associações, movimentos, organizações da sociedade civil e pela imprensa, que expõem irregularidades, colocam temas na agenda e acionam os órgãos de controle. Parte da literatura a trata como uma forma de accountability vertical não eleitoral.
+
+E os tipos se alimentam. Quando um cidadão faz uma denúncia à ouvidoria e a CGU abre uma auditoria, o controle social acionou o controle horizontal. Quando a CGU publica um relatório e a imprensa e o eleitor o utilizam, o controle horizontal alimentou o vertical. Essa integração é uma das ideias centrais do edital, e é a razão pela qual transparência, ouvidoria e auditoria estão no mesmo órgão.
+
+Outro conceito de O'Donnell que pode aparecer: democracia delegativa. É a democracia em que há eleições, portanto accountability vertical, mas os controles horizontais são fracos. O presidente eleito se vê como autorizado a governar como achar melhor, tratando parlamento, tribunais e órgãos de controle como obstáculos. Guarde a fórmula: democracia delegativa é vertical forte e horizontal fraca.
+
+Por fim, três palavras parecidas que a banca pode misturar.
+
+Responsividade é a disposição do governo de atender às preferências e necessidades dos cidadãos.
+
+Responsabilidade é o dever de agir conforme as obrigações do cargo.
+
+Responsabilização é o processo de prestar contas e responder pelas consequências.
+
+Um governo pode ser responsivo sem ser responsabilizável, por exemplo, quando atende a demandas populares, mas não presta contas de como gasta. E o contrário também.
+
+
+BLOCO TRÊS: RELAÇÕES ENTRE EXECUTIVO, LEGISLATIVO E JUDICIÁRIO
+
+O ponto de partida é o artigo segundo da Constituição: são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. E a separação dos Poderes é cláusula pétrea, pelo artigo sessenta, parágrafo quarto.
+
+Duas palavras merecem atenção: independentes e harmônicos. Independência significa que nenhum Poder é subordinado a outro e que cada um se organiza e exerce as suas competências sem depender da vontade dos demais. Harmonia significa colaboração e controle recíproco. As duas coisas ao mesmo tempo.
+
+A base teórica vem de Montesquieu, em O Espírito das Leis. A ideia central: quem tem poder tende a abusar dele, e por isso é preciso que o poder freie o poder. Os Federalistas americanos, em especial James Madison, desenvolveram o sistema de freios e contrapesos, em que cada Poder tem meios de limitar os outros.
+
+Função típica do Legislativo: legislar e fiscalizar. Guarde bem: fiscalizar também é função típica do Legislativo, ao lado de legislar. Funções atípicas: administrar os seus serviços e julgar, como no julgamento do Presidente por crime de responsabilidade.
+
+Função típica do Executivo: administrar. Funções atípicas: legislar, quando edita medida provisória, e julgar, no âmbito dos processos administrativos.
+
+Função típica do Judiciário: julgar. Funções atípicas: administrar os seus serviços e editar normas, como os regimentos internos.
+
+Agora, o coração do bloco: o catálogo dos controles recíprocos. Vou organizar por quem controla quem.
+
+Controles do Executivo sobre o Legislativo.
+
+O veto. Se o Presidente considerar um projeto de lei inconstitucional ou contrário ao interesse público, pode vetá-lo, total ou parcialmente, no prazo de quinze dias úteis. Quando o fundamento é a inconstitucionalidade, fala-se em veto jurídico. Quando é a contrariedade ao interesse público, em veto político. O silêncio do Presidente nesse prazo importa sanção. O veto parcial deve abranger o texto integral de artigo, parágrafo, inciso ou alínea. Não pode recair sobre palavras isoladas.
+
+A iniciativa de leis, inclusive a iniciativa privativa em certas matérias, e o pedido de urgência para projetos de sua iniciativa.
+
+A medida provisória. Em caso de relevância e urgência, o Presidente pode adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso. Elas perdem a eficácia se não forem convertidas em lei em sessenta dias, prorrogáveis uma única vez por igual período. E há matérias vedadas, como direito penal, direito processual penal e civil, direito eleitoral, nacionalidade, cidadania, e matéria reservada a lei complementar.
+
+Controles do Legislativo sobre o Executivo.
+
+A apreciação do veto. O veto é apreciado em sessão conjunta e só pode ser rejeitado pelo voto da maioria absoluta dos deputados e dos senadores. Portanto, o veto no Brasil é relativo, superável. Pegadinha: dizer que o veto é absoluto, ou que a derrubada exige dois terços ou três quintos. É maioria absoluta.
+
+A apreciação das medidas provisórias, que podem ser rejeitadas ou alteradas.
+
+A sustação de atos. Compete exclusivamente ao Congresso sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa. Atenção aos limites: são atos normativos, e não qualquer ato. E só quando exorbitam. O Congresso não pode sustar um decreto apenas por discordar politicamente do seu conteúdo, se ele estiver dentro do poder regulamentar.
+
+O julgamento das contas. Compete ao Congresso julgar anualmente as contas prestadas pelo Presidente da República. O Tribunal de Contas da União apenas aprecia essas contas, mediante parecer prévio, elaborado em sessenta dias. Já as contas dos demais administradores e responsáveis por recursos públicos federais são julgadas pelo próprio TCU. Essa é uma das pegadinhas mais repetidas em concursos de controle: dizer que o TCU julga as contas do Presidente. Errado. O TCU aprecia e emite parecer prévio. Quem julga é o Congresso.
+
+A fiscalização e o controle. Compete ao Congresso fiscalizar e controlar, diretamente ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta. As Casas e as suas comissões podem convocar Ministros de Estado para prestar informações pessoalmente, e a ausência sem justificação adequada importa crime de responsabilidade.
+
+As comissões parlamentares de inquérito. Segundo o parágrafo terceiro do artigo cinquenta e oito, elas têm poderes de investigação próprios das autoridades judiciais, são criadas mediante requerimento de um terço dos membros, para apuração de fato determinado e por prazo certo, e as suas conclusões, se for o caso, são encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
+
+A aprovação de nomeações. O Senado aprova previamente a escolha de diversas autoridades indicadas pelo Presidente, como ministros de tribunais superiores, o Procurador-Geral da República e diretores do Banco Central.
+
+O impeachment. Nos crimes de responsabilidade, a Câmara dos Deputados autoriza a instauração do processo contra o Presidente, por dois terços dos seus membros, e o Senado Federal processa e julga. O julgamento no Senado é presidido pelo Presidente do Supremo Tribunal Federal, a condenação exige dois terços dos votos, e a consequência é a perda do cargo, com inabilitação, por oito anos, para o exercício de função pública. Nas infrações penais comuns, a Câmara também autoriza por dois terços, mas quem julga é o Supremo Tribunal Federal.
+
+E o orçamento. É o Legislativo que aprova as leis orçamentárias propostas pelo Executivo.
+
+Controles que envolvem o Judiciário.
+
+Do Judiciário sobre os outros dois: o controle de constitucionalidade das leis e dos atos normativos; o controle de legalidade dos atos administrativos, com base no princípio de que a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito; e o julgamento de autoridades.
+
+Sobre o controle judicial dos atos administrativos, uma observação que conversa com o seu futuro trabalho. O Judiciário controla a legalidade em sentido amplo, o que inclui a razoabilidade e a proporcionalidade, mas, em regra, não substitui o administrador na avaliação de conveniência e oportunidade, o chamado mérito administrativo.
+
+A súmula vinculante. O Supremo pode aprová-la por decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional. Ela tem efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal. Pegadinha: dizer que a súmula vinculante vincula o Poder Legislativo na sua função de legislar. Não vincula. O Legislativo pode editar nova lei sobre o tema.
+
+Dos outros Poderes sobre o Judiciário: os ministros do Supremo são nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado. Temos aí dois Poderes participando da composição do terceiro. O Senado processa e julga os ministros do Supremo nos crimes de responsabilidade. O Presidente pode conceder indulto. E o Legislativo pode alterar a lei ou a própria Constituição em reação a uma interpretação judicial, respeitadas as cláusulas pétreas.
+
+Uma observação sobre emendas à Constituição, que também é ponto de controle. A proposta de emenda é aprovada em dois turnos, em cada Casa, por três quintos dos votos, e é promulgada pelas Mesas da Câmara e do Senado. Não há sanção nem veto presidencial em emenda constitucional. Pegadinha frequente: dizer que o Presidente sanciona ou veta emendas.
+
+Para fechar o bloco, dois conceitos de ciência política.
+
+Judicialização da política é o fenômeno pelo qual questões de grande repercussão política e social passam a ser decididas pelo Judiciário, e não pelas instâncias políticas tradicionais. No Brasil, ela decorre, em boa medida, do próprio desenho da Constituição, que é abrangente e oferece muitos instrumentos de acesso ao Supremo.
+
+Ativismo judicial é outra coisa. É uma postura, um modo mais expansivo de interpretar a Constituição, pelo qual o Judiciário amplia o seu espaço de atuação sobre os outros Poderes. A distinção, difundida por Luís Roberto Barroso, é esta: a judicialização é um fato, uma circunstância do modelo institucional. O ativismo é uma atitude, uma escolha do intérprete. O oposto do ativismo é a autocontenção judicial. Item que trate os dois termos como sinônimos está errado.
+
+
+BLOCO QUATRO: GOVERNABILIDADE E CONTROLES RECÍPROCOS
+
+O edital junta, de propósito, duas ideias que puxam em direções diferentes. Governabilidade é a capacidade de decidir e governar. Controles recíprocos são os limites a essa capacidade. O que a banca quer é que você entenda a tensão e o equilíbrio entre as duas.
+
+Primeiro, o conceito de governabilidade, e o par que mais cai em prova: governabilidade e governança.
+
+Governabilidade é a capacidade política de governar. Diz respeito às condições de exercício do poder: a legitimidade do governo, o apoio que ele tem na sociedade e no parlamento, a sua capacidade de formar maiorias e de mediar interesses. É uma dimensão política.
+
+Governança, na formulação de Bresser-Pereira, muito usada em concursos, é a capacidade financeira e administrativa, em sentido amplo, de o governo implementar as políticas que decidiu. É uma dimensão de gestão, de transformar decisão em resultado.
+
+Um governo pode ter governabilidade sem governança: tem apoio político e maioria no Congresso, mas não consegue executar por falta de recursos ou de capacidade administrativa. E pode ter governança sem governabilidade: tem máquina eficiente, mas não consegue aprovar a sua agenda.
+
+Para fixar: governabilidade é poder para governar, apoio, legitimidade. Governança é capacidade para implementar, gestão, recursos.
+
+A pegadinha clássica é a troca das definições. O item define corretamente uma capacidade e dá a ela o nome da outra.
+
+Uma nota de origem. O termo governabilidade ganhou força nos anos setenta, com o debate sobre a crise das democracias. Autores como Samuel Huntington argumentaram que o excesso de demandas da sociedade sobre o Estado poderia sobrecarregar os governos. A leitura atual é mais equilibrada: governabilidade democrática não é governar sem contestação. É conseguir decidir e implementar dentro das regras, com legitimidade.
+
+Segundo, como a governabilidade se constrói no Brasil: o presidencialismo de coalizão.
+
+A expressão é do cientista político Sérgio Abranches, em artigo de mil novecentos e oitenta e oito. O diagnóstico: o Brasil combina presidencialismo, federalismo, representação proporcional e multipartidarismo. Com muitos partidos no Congresso, dificilmente o partido do Presidente tem maioria sozinho. Para governar, o Presidente precisa montar uma coalizão com vários partidos, dividindo com eles espaço no governo e na agenda.
+
+Repare: o Presidente é eleito diretamente e não depende do Congresso para permanecer no cargo, o que é típico do presidencialismo. Mas, para aprovar leis, precisa de uma base multipartidária, o que lembra a lógica dos governos de coalizão do parlamentarismo. Daí o nome.
+
+Quais são os recursos do Presidente para formar e manter a coalizão e para conduzir a agenda? A distribuição de ministérios e cargos. A execução do orçamento. E os seus poderes legislativos: a medida provisória, a iniciativa privativa em certas matérias e o pedido de urgência. Os estudos de Argelina Figueiredo e Fernando Limongi mostraram que esses poderes de agenda, somados à força dos líderes partidários dentro do Congresso, permitiram ao Executivo brasileiro aprovar grande parte das suas propostas, ao contrário do que previam os diagnósticos mais pessimistas.
+
+Terceiro, a tensão com os controles recíprocos.
+
+Quanto mais atores precisam concordar para que uma decisão seja tomada, mais difícil é mudar a situação existente. A ciência política chama esses atores de atores com poder de veto. Muitos pontos de veto dão estabilidade e protegem contra abusos e contra decisões precipitadas. Mas, em excesso, podem levar à paralisia decisória.
+
+No outro extremo, um governo com poucos freios decide rápido, mas com mais risco de abuso, de erro e de captura. É o cenário da democracia delegativa, que vimos no bloco dois.
+
+A mensagem que a banca espera, coerente com o espírito do edital, é a seguinte. Controles recíprocos não são o oposto da governabilidade democrática. São parte dela. Um governo controlado é um governo cujas decisões tendem a ser mais legítimas, mais bem fundamentadas e mais estáveis. Ao mesmo tempo, o controle tem custos e limites: não deve substituir a decisão política legítima, nem paralisar a gestão. O próprio edital volta a esse equilíbrio quando fala em tensões entre eficiência, equidade e garantias e em avaliação dos efeitos não pretendidos das respostas à corrupção.
+
+Para o órgão de controle, isso se traduz em uma postura. O controle interno apoia a gestão, previne e detecta problemas e contribui para a melhoria. Mas não governa. A escolha das prioridades cabe a quem tem mandato para isso.
+
+Item que diga que os mecanismos de controle recíproco são incompatíveis com a governabilidade está errado. Item que diga que a governabilidade autoriza o Executivo a se sobrepor aos demais Poderes também está errado. E item que apresente os dois como dimensões em tensão, a serem equilibradas, tende a estar certo.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. O plebiscito é convocado com anterioridade ao ato legislativo ou administrativo, cabendo ao povo aprovar ou rejeitar o que lhe tenha sido submetido, ao passo que o referendo é posterior ao ato, cabendo ao povo ratificá-lo ou rejeitá-lo; em ambos os casos, a decisão de realizar a consulta, no plano federal, compete ao Congresso Nacional.
+
+Gabarito: certo. Plebiscito é prévio, referendo ratifica. E é da competência exclusiva do Congresso Nacional autorizar referendo e convocar plebiscito, conforme o artigo quarenta e nove, inciso quinze.
+
+Item dois. A iniciativa popular de lei federal é exercida pela apresentação, ao Senado Federal, de projeto subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído por pelo menos cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles.
+
+Gabarito: errado. Os três números estão corretos, mas o projeto é apresentado à Câmara dos Deputados, e não ao Senado. É o típico item em que quase tudo está certo e um único detalhe o invalida.
+
+Item três. No modelo de representação política adotado no Brasil, o parlamentar está juridicamente vinculado às instruções recebidas de seus eleitores, os quais podem, na forma prevista na Constituição Federal, revogar o mandato daquele que as descumprir.
+
+Gabarito: errado. O item descreve o mandato imperativo com revogação popular, o recall. No Brasil, vigora o mandato livre ou representativo, e a Constituição Federal não prevê a revogação de mandato pelos eleitores.
+
+Item quatro. Nos termos da Constituição Federal, a Câmara dos Deputados compõe-se de representantes do povo, eleitos pelo sistema proporcional, e o Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário.
+
+Gabarito: certo. É o texto dos artigos quarenta e cinco e quarenta e seis. A inversão desses elementos, tanto de quem é representado quanto do sistema eleitoral, é pegadinha recorrente.
+
+Item cinco. Na classificação de Guillermo O'Donnell, denomina-se accountability horizontal o controle exercido pelos eleitores sobre os governantes por meio do voto, e accountability vertical o controle exercido por órgãos estatais sobre outros órgãos e agentes do Estado.
+
+Gabarito: errado. Os conceitos estão invertidos. Vertical é o controle da sociedade sobre o Estado, sobretudo pelo voto. Horizontal é o controle entre órgãos do próprio Estado.
+
+Item seis. A atuação de um órgão de controle interno do Poder Executivo que, no exercício de competência legal, audita a aplicação de recursos por um ministério e recomenda a correção das falhas identificadas constitui exemplo de accountability horizontal.
+
+Gabarito: certo. Trata-se de um órgão estatal, com competência legal, supervisionando outro órgão estatal. É accountability horizontal, ainda que, na classificação do direito administrativo, seja controle interno.
+
+Item sete. A responsabilização democrática realiza-se plenamente com a divulgação ativa de informações sobre os atos de governo, sendo dispensáveis, para a sua caracterização, a justificação das decisões e a possibilidade de imposição de consequências aos agentes públicos.
+
+Gabarito: errado. A transparência é condição necessária, mas não suficiente. Na formulação de Schedler, a responsabilização envolve informação, justificação e possibilidade de sanção.
+
+Item oito. O veto presidencial a projeto de lei pode fundamentar-se na inconstitucionalidade do projeto ou na sua contrariedade ao interesse público e pode ser rejeitado pelo Congresso Nacional, pelo voto da maioria absoluta dos deputados e dos senadores, o que evidencia o seu caráter relativo.
+
+Gabarito: certo. Veto jurídico e veto político, ambos superáveis por maioria absoluta dos deputados e dos senadores, em sessão conjunta. É um exemplo de controle do Executivo sobre o Legislativo seguido de controle do Legislativo sobre o Executivo.
+
+Item nove. Como manifestação do sistema de freios e contrapesos, compete ao Tribunal de Contas da União julgar anualmente as contas prestadas pelo Presidente da República, cabendo ao Congresso Nacional emitir parecer prévio sobre elas.
+
+Gabarito: errado. Está invertido. O TCU aprecia as contas do Presidente mediante parecer prévio. Quem julga é o Congresso Nacional. O TCU julga as contas dos demais administradores e responsáveis por recursos públicos.
+
+Item dez. Um decreto do Presidente da República, a pretexto de regulamentar determinada lei, cria obrigação nela não prevista. Nessa situação, o Congresso Nacional pode sustar o ato, por se tratar de ato normativo do Poder Executivo que exorbita do poder regulamentar, o que constitui exemplo de controle recíproco entre os Poderes.
+
+Gabarito: certo. É a competência do artigo quarenta e nove, inciso cinco. Lembre os limites: vale para atos normativos e apenas quando exorbitam do poder regulamentar ou dos limites da delegação legislativa.
+
+Item onze. Um governo dispõe de ampla maioria no Congresso Nacional e de elevado apoio popular, mas não consegue implementar as políticas aprovadas por falta de recursos financeiros e de capacidade administrativa. Nessa situação, o problema enfrentado é de governabilidade, e não de governança.
+
+Gabarito: errado. Apoio político e maioria parlamentar indicam que há governabilidade. O que falta é capacidade financeira e administrativa de implementar, ou seja, governança. O item trocou os conceitos.
+
+Item doze. A expressão presidencialismo de coalizão designa o arranjo em que o Presidente da República, eleito diretamente em um sistema multipartidário, necessita compor alianças com diversos partidos para formar maioria no Legislativo e viabilizar a sua agenda de governo.
+
+Gabarito: certo. É o conceito de Sérgio Abranches. O sistema continua sendo presidencialista, e a formação de coalizões é o modo como a governabilidade se constrói em um Congresso fragmentado.

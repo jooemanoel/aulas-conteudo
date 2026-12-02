@@ -1,0 +1,469 @@
+AULA. ITEM TRÊS PONTO DOIS PONTO DOIS DO EDITAL: APIs E IDENTIDADE
+
+
+ABERTURA
+
+Este é o item três ponto dois ponto dois, APIs e identidade. Ele tem oito subitens, tratados aqui em oito blocos: desenho, contratos e versionamento de APIs REST; autenticação e autorização; OAuth dois ponto zero e OpenID Connect; uso, validação e proteção de tokens; controle de acesso e segregação de funções; configuração do Spring Security; proteção de endpoints e métodos; e identificação e correção de permissões excessivas e falhas de controle de acesso. A banca costuma explorar a diferença entre autenticação e autorização, os papéis e fluxos do OAuth, a validação de tokens e as falhas de autorização em nível de objeto.
+
+
+BLOCO UM: DESENHO, CONTRATOS E VERSIONAMENTO DE APIs REST
+
+As restrições do estilo REST, a semântica dos métodos, os códigos de status e o formato padronizado de erros foram vistos no item três ponto dois ponto um. Aqui entram as convenções de desenho, o contrato e o versionamento.
+
+Desenho.
+
+Os endereços identificam recursos, e os recursos são substantivos, normalmente no plural: barra processos, e barra processos barra o identificador, para um processo específico. A ação é dada pelo método, e não pelo endereço. Endereços como barra buscar processo ou barra excluir processo misturam ação e recurso e são considerados má prática.
+
+Recursos subordinados aparecem na hierarquia do endereço: barra processos, o identificador, barra documentos. A hierarquia deve ser rasa; mais de dois ou três níveis costuma indicar que o recurso merece um endereço próprio.
+
+Quando uma operação não se encaixa em criar, ler, alterar e excluir, como arquivar um processo, há duas saídas. Modelar a ação como um recurso, por exemplo, criando um arquivamento com POST em barra processos, o identificador, barra arquivamento. Ou alterar o estado do recurso, com PATCH no campo de situação.
+
+Filtros, ordenação e paginação vão nos parâmetros de consulta, depois do ponto de interrogação, e não no caminho.
+
+A paginação tem duas formas principais. Por deslocamento, com número da página e tamanho: simples, mas fica lenta em páginas muito distantes, porque o banco precisa percorrer e descartar todos os registros anteriores, e pode repetir ou pular itens se houver inclusões durante a navegação. Por cursor: a resposta traz uma marca do último item, e a próxima página começa depois dele. É estável e eficiente em grandes volumes, mas não permite saltar para uma página qualquer.
+
+A negociação de conteúdo usa dois cabeçalhos. O cabeçalho accept diz o formato que o cliente aceita receber. O cabeçalho content-type diz o formato do que está sendo enviado. Se o servidor não consegue produzir o formato pedido, responde quatrocentos e seis, não aceitável. Se não aceita o formato enviado, responde quatrocentos e quinze, tipo de mídia não suportado.
+
+E a limitação de taxa protege a API contra abuso e sobrecarga. Quando o cliente passa do limite, a resposta é quatrocentos e vinte e nove, requisições demais, com o cabeçalho Retry-After indicando quando tentar de novo.
+
+Contrato.
+
+O contrato de uma API descreve recursos, operações, parâmetros, formatos de entrada e saída, códigos de resposta e regras de segurança. O padrão mais usado é a especificação OpenAPI, antes chamada Swagger, escrita em JSON ou YAML. Ela permite gerar documentação navegável, código de clientes e servidores e testes.
+
+Há duas abordagens. Contrato primeiro: o contrato é escrito e acordado antes da implementação, e as equipes de cliente e servidor trabalham em paralelo. Código primeiro: o contrato é gerado a partir do código, como faz a biblioteca Spring doc no Spring Boot. A primeira favorece o acordo entre equipes; a segunda, a velocidade, com o risco de o contrato virar consequência acidental da implementação.
+
+E os testes de contrato orientados ao consumidor: cada consumidor registra as expectativas que tem sobre a API, e o fornecedor executa essas expectativas como testes antes de cada entrega. Assim, uma mudança que quebraria um consumidor é descoberta no fornecedor, antes da produção.
+
+Versionamento.
+
+A compatibilidade entre versões e o processo de descontinuação foram vistos no item três ponto um ponto cinco. A regra principal: só se cria uma nova versão quando há mudança incompatível. Mudanças compatíveis entram na versão atual.
+
+As estratégias de versionamento são quatro.
+
+No caminho do endereço, como barra vê um barra processos. É a mais simples e visível, funciona bem com cache e com ferramentas, mas muda o endereço do recurso a cada versão.
+
+Em parâmetro de consulta, como ponto de interrogação versão igual a dois.
+
+Em cabeçalho personalizado da requisição.
+
+E no tipo de mídia, dentro do cabeçalho accept, em que o cliente pede uma representação específica, numa versão específica. É a mais alinhada ao REST, porque o recurso mantém o mesmo endereço e só a representação muda, mas é a menos visível e a mais difícil de testar no navegador.
+
+Nenhuma é obrigatória. O importante é escolher uma e aplicá-la de forma consistente. A versão quatro do Spring Boot, sobre o Spring Framework sete, passou a oferecer suporte nativo a versionamento de APIs nos mapeamentos dos controladores, com qualquer uma dessas estratégias.
+
+Para avisar a descontinuação, o cabeçalho Sunset, da RFC oito mil quinhentos e noventa e quatro, informa a data em que o recurso deixará de responder.
+
+
+BLOCO DOIS: AUTENTICAÇÃO E AUTORIZAÇÃO
+
+Três conceitos em sequência.
+
+Identificação é declarar quem se é: informar o nome de usuário ou o CPF.
+
+Autenticação é comprovar essa identidade: apresentar a senha, o código do aplicativo, o certificado digital.
+
+Autorização é decidir o que a identidade autenticada pode fazer: ler este processo, aprovar aquele pagamento.
+
+A autorização pressupõe a autenticação, mas são decisões diferentes, feitas em momentos diferentes. Autenticar uma vez não autoriza tudo.
+
+Fatores de autenticação.
+
+Os fatores são agrupados em categorias. Algo que se sabe, como senha ou resposta a uma pergunta. Algo que se tem, como o celular com aplicativo gerador de códigos, uma chave física ou um certificado digital em dispositivo. E algo que se é, como impressão digital ou reconhecimento facial.
+
+Autenticação multifator exige fatores de categorias diferentes. Senha e pergunta secreta são dois fatores da mesma categoria: não é multifator. Senha e código do aplicativo no celular, sim.
+
+E código enviado por mensagem de texto é um segundo fator mais fraco que o aplicativo gerador ou a chave física, por causa de ataques de troca fraudulenta do chip do celular.
+
+Senhas.
+
+Senhas nunca são guardadas em texto puro nem com criptografia reversível. Guarda-se o resultado de uma função de dispersão, o hash, calculado com um sal, que é um valor aleatório diferente para cada usuário. O sal impede que senhas iguais gerem o mesmo resultado e inviabiliza tabelas pré-calculadas.
+
+E a função precisa ser lenta de propósito, com custo ajustável: bcrypt, scrypt, Argon dois ou PBKDF2. Funções de dispersão rápidas, como MD5 e SHA-1, ou mesmo SHA dois, servem para verificar integridade de arquivos, não para senhas, porque permitem testar bilhões de tentativas por segundo.
+
+O guia de identidade digital do instituto norte-americano de padrões, o NIST, recomenda priorizar o comprimento da senha; permitir todos os caracteres, inclusive espaços; não impor regras arbitrárias de composição, como exigir símbolo e maiúscula; não forçar troca periódica sem indício de comprometimento; e verificar a senha nova contra listas de senhas vazadas ou óbvias. A revisão concluída em dois mil e vinte e cinco elevou o mínimo para quinze caracteres quando a senha é o único fator.
+
+Contra tentativas repetidas, limita-se a taxa de tentativas por conta e por origem. E a mensagem de erro deve ser genérica, como usuário ou senha inválidos, para não revelar quais usuários existem.
+
+Mecanismos de autenticação em APIs.
+
+A autenticação básica do HTTP envia usuário e senha codificados em base sessenta e quatro em cada requisição. Base sessenta e quatro é codificação, não criptografia: qualquer um decodifica. Só é aceitável sobre conexão cifrada, e mesmo assim expõe a senha a cada chamada.
+
+A chave de API identifica a aplicação cliente, não o usuário. Serve para controle de uso e cotas, não para autenticação de pessoas.
+
+A sessão com cookie: depois do login, o servidor guarda a sessão e entrega ao navegador um identificador. É com estado no servidor.
+
+O token de portador, em inglês Bearer: o cliente envia um token no cabeçalho de autorização, e quem o porta é atendido. É o modelo mais comum em APIs, tratado nos blocos três e quatro.
+
+E a autenticação mútua com certificados, em que cliente e servidor apresentam certificados um ao outro, comum entre sistemas.
+
+No governo federal.
+
+A conta gov.br tem níveis de confiabilidade, bronze, prata e ouro, conforme a forma de validação da identidade, como cadastro básico, validação bancária ou biometria, e certificado digital. Cada serviço exige o nível compatível com seu risco.
+
+E a Lei catorze mil e sessenta e três, de dois mil e vinte, classifica as assinaturas eletrônicas em três tipos: simples, que identifica o signatário; avançada, que usa meios que vinculam a assinatura ao signatário de modo único e detectam alterações posteriores; e qualificada, que usa certificado digital da Infraestrutura de Chaves Públicas Brasileira. A qualificada é a de maior nível de confiança.
+
+
+BLOCO TRÊS: OAUTH DOIS PONTO ZERO E OPENID CONNECT
+
+O OAuth dois ponto zero, definido na RFC seis mil setecentos e quarenta e nove, é um protocolo de autorização delegada. Ele permite que um usuário autorize uma aplicação a acessar recursos em seu nome, sem entregar a ela a sua senha.
+
+Os papéis são quatro.
+
+O dono do recurso: normalmente o usuário, que concede o acesso.
+
+O cliente: a aplicação que quer acessar o recurso em nome do usuário.
+
+O servidor de autorização: autentica o usuário, obtém o consentimento e emite os tokens.
+
+E o servidor de recursos: a API que guarda os recursos e aceita os tokens de acesso.
+
+O token de acesso é a credencial que o cliente apresenta ao servidor de recursos. O token de atualização, em inglês refresh token, serve para obter um novo token de acesso quando o atual expira, sem pedir login de novo. O token de atualização vai só ao servidor de autorização, nunca ao servidor de recursos.
+
+Os escopos indicam o que o cliente pode fazer em nome do usuário, como ler processos. Escopo é limite da delegação ao cliente, e não o conjunto de papéis do usuário. O acesso efetivo é a interseção: o que o usuário pode fazer e o que ele delegou ao cliente.
+
+Clientes podem ser confidenciais, capazes de guardar um segredo com segurança, como uma aplicação no servidor, ou públicos, incapazes de guardá-lo, como uma aplicação no navegador ou no celular, cujo código o usuário pode inspecionar.
+
+Os fluxos, chamados de concessões.
+
+Código de autorização: o usuário é redirecionado ao servidor de autorização, faz login e consente; volta ao cliente com um código de uso único e curta duração; o cliente troca o código por tokens em uma chamada direta ao servidor de autorização. O token não passa pelo navegador na troca. É o fluxo recomendado para aplicações com usuário.
+
+Esse fluxo é usado com a extensão PKCE, da RFC sete mil seiscentos e trinta e seis. O cliente gera um segredo aleatório, envia no início apenas um resumo dele e, na troca do código, apresenta o segredo original. Quem interceptar o código não consegue trocá-lo, porque não tem o segredo. Foi criada para clientes públicos, e hoje é recomendada para todos os clientes.
+
+Credenciais do cliente: o próprio cliente se autentica com suas credenciais e recebe um token. Não há usuário envolvido. É o fluxo para comunicação entre sistemas, como um processamento em lote que consulta outra API.
+
+Código de dispositivo: para aparelhos sem navegador ou com teclado limitado. O aparelho mostra um código, e o usuário o confirma em outro dispositivo.
+
+Dois fluxos antigos estão desaconselhados. O implícito, que devolvia o token de acesso direto no endereço de retorno, expondo-o no navegador e no histórico. E o de credenciais de senha do dono do recurso, em que o usuário entregava a senha ao cliente, o que contraria o propósito do protocolo. A RFC nove mil e setecentos, de janeiro de dois mil e vinte e cinco, com as melhores práticas atuais de segurança do OAuth, recomenda não usá-los.
+
+A mesma referência exige comparação exata do endereço de retorno registrado, para que um atacante não desvie o código para um endereço seu. E o parâmetro state, um valor aleatório que o cliente envia e confere na volta, protege contra falsificação de requisição no retorno, papel que o PKCE também cumpre.
+
+OAuth não é autenticação.
+
+O token de acesso diz que o cliente pode acessar um recurso. Ele não diz ao cliente quem é o usuário, nem quando ele fez login. Usar o OAuth puro como login gera falhas: um token emitido para outra aplicação pode ser aceito como prova de identidade.
+
+Para isso existe o OpenID Connect, uma camada de identidade construída sobre o OAuth dois ponto zero. O cliente pede o escopo openid, e o servidor, chamado aqui de provedor de identidade, devolve, além do token de acesso, um token de identidade.
+
+O token de identidade é um JWT, formato visto no próximo bloco, com informações chamadas de reivindicações, como o emissor, o identificador do usuário, a audiência, que é o cliente a que o token se destina, o momento da emissão, a expiração e o nonce, valor que o cliente enviou para ligar o token àquela tentativa de login e impedir sua reutilização.
+
+O provedor oferece ainda um endpoint de informações do usuário e um documento de descoberta, em um endereço padronizado, com os endereços e as chaves públicas do provedor.
+
+O token de identidade é para o cliente saber quem fez login. Ele não deve ser enviado a APIs como token de acesso.
+
+O OpenID Connect viabiliza o login único e a identidade federada: o usuário se autentica uma vez em um provedor confiável, e várias aplicações aceitam essa autenticação. O login do gov.br funciona dessa forma para os serviços públicos.
+
+E para aplicações de página única, a recomendação atual é o padrão de servidor dedicado à interface, o backend for frontend: os tokens ficam no servidor, e o navegador recebe apenas um cookie de sessão protegido, inacessível a scripts, o que se liga ao que foi visto no item três ponto um ponto quatro.
+
+
+BLOCO QUATRO: USO, VALIDAÇÃO E PROTEÇÃO DE TOKENS
+
+O formato mais comum de token é o JWT, o token web em JSON, da RFC sete mil quinhentos e dezenove.
+
+Ele tem três partes separadas por pontos: o cabeçalho, que indica o tipo e o algoritmo; o conteúdo, com as reivindicações; e a assinatura. Cabeçalho e conteúdo são apenas codificados em base sessenta e quatro, numa variante própria para endereços.
+
+O ponto mais cobrado: o JWT assinado não é cifrado. Qualquer pessoa que tenha o token lê o seu conteúdo. A assinatura garante integridade e origem, não sigilo. Por isso não se coloca no JWT informação sigilosa, como dados pessoais desnecessários. Quando o sigilo é necessário, usa-se a variante cifrada.
+
+A assinatura pode ser simétrica, com uma chave secreta compartilhada, como no algoritmo HS256, ou assimétrica, com chave privada para assinar e chave pública para verificar, como no RS256 ou no ES256. Na assimétrica, só o emissor assina, e qualquer servidor de recursos pode verificar com a chave pública, publicada pelo emissor em um endereço com o conjunto de chaves. Cada chave tem um identificador, o que permite trocar as chaves periodicamente sem interromper a validação.
+
+Validação.
+
+O servidor de recursos deve validar, no mínimo:
+
+A assinatura, com a chave do emissor confiável e com o algoritmo esperado, definido pelo servidor, e não pelo que o token diz. Duas falhas conhecidas vêm daí: aceitar o algoritmo nenhum, que dispensa assinatura, e a confusão de algoritmos, em que o atacante troca o algoritmo assimétrico pelo simétrico e assina o token usando a chave pública, que é conhecida, como se fosse segredo.
+
+O emissor: o token foi emitido pelo servidor de autorização em que se confia.
+
+A audiência: o token foi emitido para esta API. Um token válido emitido para outra API não deve ser aceito aqui.
+
+E a validade no tempo: expiração e, se houver, o momento a partir do qual o token vale, com pequena tolerância para diferenças de relógio.
+
+Só depois vêm os escopos e as permissões.
+
+Autocontido ou opaco.
+
+O JWT é autocontido: o servidor de recursos valida localmente, sem consultar ninguém. É rápido, mas tem uma limitação: não pode ser revogado antes de expirar, porque ninguém é consultado. Se o usuário for desligado, o token continua valendo até a expiração.
+
+O token opaco é só uma referência sem significado para quem o lê. O servidor de recursos consulta o servidor de autorização a cada uso, pelo endpoint de introspecção, da RFC sete mil seiscentos e sessenta e dois. Permite revogação imediata, ao custo de uma chamada a mais.
+
+A combinação usual é token de acesso de vida curta, de minutos, com token de atualização de vida mais longa. Limita-se a janela de uso de um token roubado sem obrigar o usuário a fazer login a toda hora. E o token de atualização deve ser rotacionado: a cada uso, um novo é emitido e o antigo é invalidado. Se um token antigo for apresentado de novo, é sinal de roubo, e toda a cadeia é revogada.
+
+Proteção.
+
+O token de portador vale para quem o tiver. Por isso:
+
+Trafega só em conexão cifrada.
+
+Nunca vai no endereço, como parâmetro de consulta, porque endereços ficam em históricos, registros de servidores e no cabeçalho que informa a página de origem.
+
+Nunca aparece em registros de aplicação. Registrar o cabeçalho de autorização inteiro é vazamento de credencial.
+
+E não é repassado adiante sem critério. Uma API que recebe o token do usuário e o reenvia a outra API amplia o alcance de um eventual vazamento. A troca de tokens, da RFC oito mil seiscentos e noventa e três, permite obter um token novo, com audiência e escopo restritos, para a chamada seguinte.
+
+Há também tokens vinculados ao remetente, que só funcionam para quem prova possuir uma chave: por certificado de cliente, na autenticação mútua, ou pelo mecanismo DPoP, da RFC nove mil quatrocentos e quarenta e nove, em que o cliente assina cada requisição. Um token roubado, sozinho, não serve.
+
+
+BLOCO CINCO: CONTROLE DE ACESSO E SEGREGAÇÃO DE FUNÇÕES NAS APLICAÇÕES
+
+Modelos de controle de acesso.
+
+Controle discricionário: o dono do recurso decide quem tem acesso a ele, como no compartilhamento de uma pasta.
+
+Controle obrigatório: uma política central, baseada em rótulos de classificação do recurso e de habilitação do usuário, decide. Nem o dono pode conceder acesso fora da política. É o modelo de ambientes com informação classificada.
+
+Controle baseado em papéis, pela sigla RBAC: as permissões são atribuídas a papéis, como auditor e supervisor, e os usuários recebem papéis. Simplifica a gestão, porque se muda o papel, e não cada usuário. O modelo de referência do NIST prevê três níveis: o básico; o hierárquico, em que um papel herda as permissões de outro; e o com restrições, que inclui a segregação de funções.
+
+Controle baseado em atributos, pela sigla ABAC: a decisão considera atributos do usuário, como lotação e cargo, do recurso, como unidade responsável e grau de sigilo, da ação e do ambiente, como horário e rede de origem. Permite regras finas, como o auditor só acessa processos da sua coordenação, em horário de expediente, que o controle por papéis sozinho não expressa sem multiplicar papéis.
+
+E controle baseado em relacionamentos: a decisão depende da relação entre o usuário e o recurso, como ser o responsável designado para aquele processo.
+
+Os modelos se combinam. O mais comum é usar papéis para a permissão funcional e atributos ou relacionamentos para restringir os objetos alcançados.
+
+Princípios.
+
+Os princípios clássicos de Saltzer e Schroeder, de mil novecentos e setenta e cinco, continuam a base. Os mais cobrados são estes.
+
+Menor privilégio: cada usuário, serviço e processo tem só as permissões necessárias à sua função, e só pelo tempo necessário.
+
+Padrões seguros, ou negação por padrão: na ausência de regra que permita, o acesso é negado.
+
+Mediação completa: todo acesso a todo recurso é verificado, a cada vez. Não basta verificar na entrada e confiar depois.
+
+E separação de privilégios: operações críticas exigem mais de uma condição ou mais de uma pessoa.
+
+Segregação de funções.
+
+Segregação de funções é distribuir as etapas de uma operação crítica entre pessoas diferentes, para que ninguém controle sozinho todo o ciclo e possa cometer e ocultar um erro ou uma fraude. Cadastrar um fornecedor, atestar a entrega e autorizar o pagamento não devem estar nas mãos da mesma pessoa.
+
+Na legislação, a Lei catorze mil cento e trinta e três, de dois mil e vinte e um, a Lei de Licitações e Contratos, lista a segregação de funções entre os princípios do artigo quinto. E o artigo sétimo, parágrafo primeiro, veda a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação.
+
+Nas aplicações, a segregação é implementada de duas formas.
+
+Estática: os papéis conflitantes não podem ser atribuídos ao mesmo usuário. Quem tem o papel de cadastrador não pode receber o de aprovador.
+
+Dinâmica: o usuário pode ter os dois papéis, mas não pode exercê-los sobre a mesma operação. Quem cadastrou aquele pagamento não pode aprová-lo, ainda que aprove outros. É mais flexível, e exige que a aplicação registre quem fez cada etapa e confira na etapa seguinte.
+
+Uma regra de segregação só no manual não protege nada. Se o sistema permite, ela será violada, por erro ou por intenção.
+
+Gestão do ciclo de acesso.
+
+Os acessos acompanham o ciclo do servidor: entrada, movimentação e saída. O problema típico é a movimentação. O servidor muda de unidade, recebe os acessos novos e mantém os antigos. Com o tempo, acumula privilégios incompatíveis. Por isso há a revisão periódica de acessos, também chamada de recertificação, em que os gestores confirmam ou retiram os acessos da sua equipe, e a revogação imediata na saída.
+
+Contas de emergência, com privilégios amplos para situações excepcionais, devem ter uso registrado, justificado e revisado depois.
+
+
+BLOCO SEIS: SPRING SECURITY: CONFIGURAÇÃO E AVALIAÇÃO DE MECANISMOS DE AUTENTICAÇÃO E AUTORIZAÇÃO
+
+A variável local de thread que guarda o usuário autenticado foi citada no item três ponto um ponto três. Aqui entra a arquitetura do Spring Security.
+
+O Spring Security atua por filtros, antes de a requisição chegar aos controladores. Um filtro do contêiner web, o delegating filter proxy, entrega a requisição ao filter chain proxy, do Spring, que escolhe a cadeia de filtros de segurança, a Security filter chain, adequada ao endereço. Pode haver mais de uma cadeia, por exemplo, uma para a API e outra para as telas, cada uma com suas regras.
+
+Dentro da cadeia, cada filtro tem uma função: tratar o login, ler o token, proteger contra falsificação de requisição, decidir a autorização. A ordem importa.
+
+O resultado da autenticação é um objeto de autenticação, que contém a identidade e as autoridades, ou seja, as permissões concedidas. Ele fica no contexto de segurança, acessado pelo Security context holder.
+
+A autenticação por usuário e senha passa pelo AuthenticationManager, cuja implementação padrão delega a uma lista de provedores de autenticação. O provedor mais comum busca o usuário por meio de um UserDetails Service e compara a senha usando um password encoder.
+
+O codificador de senhas padrão é delegante: grava, antes do resultado da dispersão, um prefixo entre chaves com o nome do algoritmo, como bcrypt. Assim, a aplicação pode trocar de algoritmo e continuar validando as senhas antigas, gravadas com o algoritmo anterior.
+
+Configuração.
+
+Desde a versão seis do Spring Security, a configuração é feita declarando um bean do tipo Security filter chain, montado com o objeto HTTP Security e a sintaxe de expressões lambda. A antiga classe base de configuração, a web Security configurer adapter, foi descontinuada na versão cinco ponto sete e removida na seis. Também na seis, o método Authorize requests foi substituído por Authorize HTTP requests, e os antigos métodos de correspondência de endereços deram lugar ao request matchers.
+
+O comportamento padrão do Spring Boot: basta incluir o starter de segurança para que todos os endpoints passem a exigir autenticação. Sem configuração, ele cria um usuário chamado user, com senha aleatória exibida no registro da inicialização, e habilita login por formulário e autenticação básica. É seguro por padrão, e cabe ao desenvolvedor liberar o que for público.
+
+A proteção contra falsificação de requisição entre sítios vem habilitada por padrão. Esse ataque explora o fato de o navegador enviar cookies automaticamente: uma página maliciosa faz o navegador do usuário autenticado enviar uma requisição ao sistema. Em APIs sem estado, que autenticam por token no cabeçalho, sem cookies, a proteção pode ser desabilitada. Se a autenticação usa cookie de sessão, ela deve permanecer.
+
+Para APIs com token, configura-se a política de criação de sessão como sem estado, para que o servidor não crie sessão, e a aplicação como servidor de recursos do OAuth dois, com o starter correspondente. Basta informar o endereço do emissor: o Spring busca o documento de descoberta, obtém as chaves públicas e valida assinatura, emissor e validade de cada JWT. A audiência deve ser configurada para ser validada também.
+
+Autoridades e papéis.
+
+Na conversão padrão do JWT, cada escopo vira uma autoridade com o prefixo scope sublinhado. Já os papéis usam o prefixo role sublinhado. A expressão has role, com o papel auditor, verifica a autoridade role sublinhado auditor; o prefixo é acrescentado automaticamente. A expressão has authority verifica o nome exato. Usar has role com o prefixo já incluído, ou has authority sem ele, é erro comum que faz a regra nunca ser satisfeita.
+
+Avaliação dos mecanismos.
+
+Dois tratadores definem as respostas de falha. O ponto de entrada de autenticação responde quando falta autenticação, normalmente com quatrocentos e um. O tratador de acesso negado responde quando o usuário autenticado não tem permissão, com quatrocentos e três.
+
+Para testar, o módulo de testes do Spring Security permite simular um usuário com papéis definidos, com a anotação @WithMockUser, e simular requisições com token nos testes de controladores. Os testes de segurança devem incluir os casos negativos: usuário sem papel recebe quatrocentos e três; requisição sem token recebe quatrocentos e um; token expirado ou de outra audiência é rejeitado.
+
+
+BLOCO SETE: PROTEÇÃO DE ENDPOINTS E MÉTODOS
+
+Regras por endereço.
+
+As regras de autorização por endereço são avaliadas na ordem em que são declaradas, e a primeira que corresponder à requisição é aplicada. Por isso as regras específicas vêm antes das gerais. Se a primeira regra liberar tudo que começa com barra API, uma regra posterior que restrinja barra API barra administração nunca será alcançada.
+
+A última regra deve cobrir o resto: any request autenticado, ou, melhor ainda, deny all, que nega o que não foi previsto. É a negação por padrão do bloco cinco.
+
+As regras podem considerar o método HTTP. Liberar a leitura com GET e esquecer que o mesmo endereço aceita DELETE é uma falha frequente.
+
+Para endereços públicos, usa-se permit all dentro da cadeia. Existe também a opção de fazer a cadeia ignorar completamente alguns endereços; ela desliga todos os filtros, inclusive os cabeçalhos de segurança, e é desaconselhada para qualquer coisa além de arquivos estáticos.
+
+E os endpoints do Actuator, vistos no item três ponto dois ponto um, entram nas mesmas regras: só a saúde pode ser pública; os demais exigem um papel administrativo.
+
+Segurança em métodos.
+
+A proteção por endereço é grossa: sabe qual endereço foi chamado, mas não sabe de qual objeto se trata. A segurança em métodos complementa, na camada de serviço.
+
+Ela é habilitada com @EnableMethodSecurity, que substituiu a antiga anotação de segurança global de métodos. As anotações principais são estas.
+
+@PreAuthorize: avalia uma expressão antes de executar o método. Pode verificar papéis e também usar os parâmetros do método e o usuário autenticado, como permitir a alteração só se o usuário for o responsável pelo processo informado.
+
+@PostAuthorize: avalia depois da execução, com acesso ao objeto retornado. Útil quando a decisão depende do conteúdo, como só devolver o processo se a unidade dele for a do usuário. O método é executado de qualquer jeito, então não deve ter efeitos colaterais que não possam acontecer para quem será negado.
+
+@PreFilter e @PostFilter filtram coleções de entrada ou de saída, retirando os itens que o usuário não pode ver. Para grandes volumes, filtrar na consulta ao banco é muito mais eficiente que trazer tudo e filtrar depois.
+
+E as anotações @Secured e @RolesAllowed, mais simples, verificam só papéis e precisam ser habilitadas explicitamente.
+
+Como a segurança em métodos funciona por proxy, valem as limitações vistas no item três ponto um ponto três: a chamada de um método da própria classe não passa pelo proxy e não é verificada, e métodos privados não são interceptados.
+
+Camadas de proteção.
+
+A combinação recomendada é a defesa em profundidade: regras por endereço, como primeira barreira; segurança em métodos nos serviços, para regras de papel e de objeto; e filtros nas consultas, para que o usuário só receba os registros que pode ver. Esconder um botão na interface não é proteção: a interface melhora a experiência, mas a decisão é sempre do servidor.
+
+
+BLOCO OITO: IDENTIFICAÇÃO E CORREÇÃO DE PERMISSÕES EXCESSIVAS E FALHAS DE CONTROLE DE ACESSO
+
+Quebra de controle de acesso é a primeira categoria da lista dos dez riscos mais críticos de aplicações web do projeto aberto de segurança de aplicações, o OWASP, na edição de dois mil e vinte e um, e se manteve em primeiro lugar na revisão de dois mil e vinte e cinco.
+
+A lista específica para APIs, de dois mil e vinte e três, traz três categorias de autorização entre as cinco primeiras.
+
+Autorização quebrada em nível de objeto, a primeira: o usuário acessa objetos que não são seus trocando o identificador na requisição. Também é chamada de referência direta e insegura a objeto, pela sigla IDOR. O usuário consulta barra processos barra cento e vinte e três, que é seu, troca para cento e vinte e quatro e recebe o processo de outra unidade. O endpoint exige autenticação, mas não verifica se aquele objeto pertence ao usuário.
+
+Autorização quebrada em nível de propriedade de objeto, a terceira: o usuário lê ou altera campos que não deveria. Junta a exposição excessiva de dados, quando a resposta traz campos internos, e a atribuição em massa, vista no item três ponto dois ponto um, quando o cliente altera campos como o perfil de acesso.
+
+Autorização quebrada em nível de função, a quinta: o usuário comum chama funções administrativas, como um endpoint de exclusão ou de gestão de usuários, porque a verificação de papel não foi feita ali.
+
+Duas direções de escalada. Escalada horizontal: acessar dados de outro usuário do mesmo nível, como no exemplo do processo. Escalada vertical: obter funções de um nível superior, como um usuário comum executando ações de administrador.
+
+Causas recorrentes.
+
+Verificar só a autenticação e esquecer a autorização do objeto.
+
+Confiar em dados enviados pelo cliente para decidir permissão: um parâmetro perfil igual a administrador, um campo escondido no formulário ou o papel lido de um cookie não assinado.
+
+Proteger a interface e esquecer o endpoint.
+
+Proteger o GET e esquecer o PUT e o DELETE do mesmo recurso.
+
+Regras por endereço em ordem errada, ou sem a negação final.
+
+E acreditar que identificadores difíceis de adivinhar, como os UUIDs, resolvem. Eles dificultam a enumeração, mas não substituem a verificação: identificadores vazam em registros, em links compartilhados e em outras respostas.
+
+Permissões excessivas.
+
+Permissão excessiva é qualquer permissão além do necessário, mesmo que nunca tenha sido usada de forma indevida. Exemplos típicos: a aplicação conecta ao banco com um usuário administrador, que pode apagar tabelas, quando só precisaria ler e gravar algumas; uma conta de serviço na nuvem com permissão total sobre todos os recursos; um cliente OAuth com escopos amplos que não usa; papéis genéricos, como acesso total, distribuídos por conveniência; e servidores que mudaram de unidade e mantêm os acessos antigos.
+
+O efeito é aumentar o raio de impacto. Se a aplicação for comprometida por injeção de consulta, o estrago é limitado ao que o usuário do banco pode fazer.
+
+Como identificar.
+
+Matriz de acesso: uma tabela com papéis em uma dimensão e funções e objetos na outra, revisada pelos gestores do negócio, e não só pela equipe técnica. A matriz é o requisito, e o código é conferido contra ela.
+
+Testes automatizados de autorização, para cada papel e cada endpoint, incluindo os casos negativos: o usuário da unidade A tenta acessar o processo da unidade B e deve ser recusado.
+
+Revisão de código focada em autorização: todo endpoint que recebe um identificador verifica a propriedade ou a permissão sobre aquele objeto?
+
+Testes de invasão e ferramentas de análise dinâmica, que trocam identificadores e repetem requisições com usuários de menor privilégio.
+
+Análise dos registros de acesso: picos de acesso negado, um mesmo usuário percorrendo identificadores em sequência e acessos fora do padrão da função.
+
+E revisão das permissões efetivas de contas de banco, contas de serviço e escopos dos clientes, comparando o concedido com o usado.
+
+Como corrigir.
+
+Negar por padrão e liberar explicitamente.
+
+Centralizar a decisão de autorização em um componente ou serviço único, em vez de espalhar verificações pelo código, e aplicá-lo em todos os pontos de entrada.
+
+Verificar a autorização sobre o objeto na camada de serviço ou na própria consulta, filtrando pelo usuário ou pela unidade, e não só pelo identificador recebido.
+
+Usar DTOs de entrada com apenas os campos que o cliente pode alterar, e de saída com apenas os campos que ele pode ver.
+
+Reduzir privilégios das contas técnicas ao mínimo e revisar periodicamente os acessos das pessoas.
+
+E registrar as negações de acesso, com alertas para padrões suspeitos. Se a falha já expose dados pessoais, há o dever de comunicar o incidente, visto no item três ponto um ponto cinco.
+
+Quanto à resposta ao acesso negado a um objeto, há uma escolha. Responder quatrocentos e três confirma que o objeto existe. Responder quatrocentos e quatro não revela nem a existência. Para recursos sensíveis, o quatrocentos e quatro é preferível.
+
+Um exemplo na CGU. Um sistema de acompanhamento de auditorias tem o endpoint barra auditorias, o identificador, barra relatório. A rota exige o papel auditor, e por isso a equipe considerou o endpoint protegido. Mas qualquer auditor de qualquer coordenação baixa o relatório de qualquer auditoria, trocando o identificador. A correção é verificar, no serviço, se o auditor está designado para aquela auditoria ou pertence à unidade responsável, com um teste automatizado para cada combinação.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. Em uma API REST, a operação de arquivamento de um processo pode ser modelada como a criação de um recurso subordinado de arquivamento, por meio do método POST.
+
+Gabarito: certo. Ações que não se encaixam nas operações básicas podem ser modeladas como recursos.
+
+Item dois. A inclusão de um novo campo opcional na resposta de uma API exige a publicação de uma nova versão no caminho do endereço.
+
+Gabarito: errado. Mudança compatível entra na versão atual; nova versão só com mudança incompatível.
+
+Item três. A exigência de senha e de código gerado por aplicativo instalado no celular do usuário caracteriza autenticação multifator.
+
+Gabarito: certo. Combina algo que se sabe e algo que se tem.
+
+Item quatro. As funções de dispersão MD5 e SHA-1, por serem rápidas, são as mais indicadas para o armazenamento de senhas.
+
+Gabarito: errado. A rapidez favorece ataques de força bruta; senhas exigem funções lentas, com sal, como bcrypt ou Argon dois.
+
+Item cinco. No OAuth dois ponto zero, o servidor de recursos é o componente que autentica o usuário e emite os tokens de acesso.
+
+Gabarito: errado. Quem autentica e emite é o servidor de autorização; o servidor de recursos aceita os tokens.
+
+Item seis. O fluxo de credenciais do cliente é adequado para que um processamento em lote obtenha token de acesso a outra API, sem participação de usuário.
+
+Gabarito: certo. É o fluxo para comunicação entre sistemas.
+
+Item sete. O OpenID Connect é uma camada de identidade sobre o OAuth dois ponto zero, que acrescenta o token de identidade, solicitado pelo escopo openid.
+
+Gabarito: certo. O token de identidade informa ao cliente quem fez login.
+
+Item oito. O conteúdo de um JWT assinado com o algoritmo RS256 só pode ser lido por quem possui a chave privada do emissor.
+
+Gabarito: errado. A assinatura garante integridade e origem; o conteúdo é só codificado e pode ser lido por qualquer um.
+
+Item nove. Um servidor de recursos que valida apenas a assinatura e a expiração de um JWT pode aceitar tokens emitidos legitimamente para outra API.
+
+Gabarito: certo. Sem a verificação de audiência, um token destinado a outra API é aceito.
+
+Item dez. Na rotação do token de atualização, o token antigo continua válido após o uso, para que o cliente possa repetir a renovação em caso de falha de rede.
+
+Gabarito: errado. O token antigo é invalidado a cada uso; sua reapresentação indica roubo, e a cadeia é revogada.
+
+Item onze. No controle de acesso baseado em atributos, a decisão pode considerar características do usuário, do recurso, da ação e do ambiente, como horário e rede de origem.
+
+Gabarito: certo. Permite regras mais finas que as baseadas apenas em papéis.
+
+Item doze. Pela Lei catorze mil cento e trinta e três, de dois mil e vinte e um, é vedada a designação do mesmo agente público para atuação simultânea em funções mais suscetíveis a riscos.
+
+Gabarito: certo. É a vedação do artigo sétimo, parágrafo primeiro, que concretiza o princípio da segregação de funções.
+
+Item treze. Na segregação dinâmica de funções, o usuário que detém os papéis de cadastrador e de aprovador pode aprovar pagamentos, desde que não sejam os que ele mesmo cadastrou.
+
+Gabarito: certo. A restrição dinâmica impede o exercício dos dois papéis sobre a mesma operação.
+
+Item catorze. No Spring Boot, a inclusão da dependência do Spring Security, sem nenhuma configuração adicional, mantém todos os endpoints públicos até que o desenvolvedor declare regras de acesso.
+
+Gabarito: errado. O comportamento padrão é seguro: todos os endpoints passam a exigir autenticação.
+
+Item quinze. Em uma API sem estado, autenticada exclusivamente por token no cabeçalho de autorização, a proteção contra falsificação de requisição entre sítios é indispensável.
+
+Gabarito: errado. O ataque explora cookies enviados automaticamente; sem eles, a proteção pode ser desabilitada.
+
+Item dezesseis. Nas regras de autorização por endereço do Spring Security, uma regra que libere todo o caminho barra API, declarada antes de outra que restrinja barra API barra administração, torna a restrição ineficaz.
+
+Gabarito: certo. A primeira regra correspondente é aplicada.
+
+Item dezessete. A anotação @PostAuthorize avalia a expressão de autorização antes da execução do método, com base em seus parâmetros.
+
+Gabarito: errado. Ela avalia depois da execução, com acesso ao retorno; antes da execução é o @PreAuthorize.
+
+Item dezoito. Um endpoint que exige o papel de auditor e devolve qualquer relatório pelo identificador informado, sem verificar a designação do auditor, apresenta falha de autorização em nível de objeto.
+
+Gabarito: certo. A verificação de papel não substitui a verificação sobre o objeto.
+
+Item dezenove. O usuário comum que consegue excluir registros por meio de um endpoint administrativo não protegido realiza escalada horizontal de privilégios.
+
+Gabarito: errado. Obter funções de nível superior é escalada vertical.
+
+Item vinte. A conexão de uma aplicação ao banco de dados com usuário administrador, quando ela só precisa ler e gravar algumas tabelas, configura permissão excessiva, ainda que nunca tenha havido uso indevido.
+
+Gabarito: certo. Permissão além do necessário amplia o raio de impacto de um comprometimento.

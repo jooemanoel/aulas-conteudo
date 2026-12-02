@@ -1,0 +1,118 @@
+import assert from "node:assert/strict";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { test } from "node:test";
+import { comparar, frase, gerarCatalogo, lerId, lerTitulos, tituloDoRoteiro } from "../scripts/lib.js";
+import { combina, criarPronuncia, dividir } from "../scripts/gerar-audios.js";
+
+test("lerId entende item e parte", () => {
+  assert.deepEqual(lerId("1.1.1"), { item: "1.1.1", parte: null });
+  assert.deepEqual(lerId("1.4.1-p2"), { item: "1.4.1", parte: 2 });
+  assert.equal(lerId("1.1"), null);
+  assert.equal(lerId("aula_1.1.1_x"), null);
+});
+
+test("comparar ordena itens numericamente e partes em sequência", () => {
+  const ids = ["1.10.1", "1.4.1-p2", "1.2.1", "1.4.1-p1"].map(lerId).sort(comparar);
+  assert.deepEqual(ids.map((a) => [a.item, a.parte]), [["1.2.1", null], ["1.4.1", 1], ["1.4.1", 2], ["1.10.1", null]]);
+});
+
+test("frase, lerTitulos e tituloDoRoteiro", () => {
+  assert.equal(frase("ESTADO, DEMOCRACIA E CIÊNCIA POLÍTICA:"), "Estado, democracia e ciência política");
+  assert.equal(frase("CONHECIMENTOS ESPECÍFICOS - CARGO 4: AFFC"), "Conhecimentos específicos");
+  const t = lerTitulos("# 1 CONHECIMENTOS BÁSICOS\n\n## 1.1 ESTADO:\n\n### 1.1.1 Estado e legitimidade.\n#### 1.1.1.1 ignorado");
+  assert.deepEqual(t, { 1: "Conhecimentos básicos", "1.1": "Estado", "1.1.1": "Estado e legitimidade" });
+  assert.equal(
+    tituloDoRoteiro("AULA. ITEM UM PONTO QUATRO PONTO UM DO EDITAL: ORGANIZAÇÃO ADMINISTRATIVA. PARTE DOIS DE DUAS\n\nTexto"),
+    "Organização administrativa"
+  );
+  assert.equal(tituloDoRoteiro("Sem cabeçalho"), null);
+});
+
+function criarConcurso(arquivos) {
+  const pasta = mkdtempSync(join(tmpdir(), "aulas-"));
+  writeFileSync(join(pasta, "concurso.json"), JSON.stringify({ id: "teste-2026", nome: "Teste" }));
+  for (const [caminho, conteudo] of Object.entries(arquivos)) {
+    mkdirSync(join(pasta, caminho, ".."), { recursive: true });
+    writeFileSync(join(pasta, caminho), conteudo);
+  }
+  return pasta;
+}
+
+test("gerarCatalogo liga roteiro, resumo e áudio de cada aula", () => {
+  const pasta = criarConcurso({
+    "conteudo.md": "## 1.2 SOCIEDADE:\n### 1.2.1 Fundamentos.",
+    "aulas/1.2.1/roteiro.txt": "abc",
+    "aulas/1.2.1/audio.mp3": "mp3",
+    "aulas/1.4.1-p1/roteiro.txt": "AULA. ITEM X DO EDITAL: ORGANIZAÇÃO. PARTE UM DE DUAS",
+    "aulas/1.4.1-p1/resumo.md": "# r",
+    "aulas/1.4.1-p2/roteiro.txt": "x",
+    "aulas/sem-id/roteiro.txt": "ignorado",
+    "aulas/1.9.9/so-resumo.md": "sem roteiro: ignorada",
+  });
+  try {
+    const c = gerarCatalogo(pasta);
+    assert.equal(c.concurso, "teste-2026");
+    assert.equal(c.audios, "https://github.com/jooemanoel/aulas-conteudo/releases/download/aulas-teste-2026/");
+    assert.deepEqual(c.aulas.map((a) => a.id), ["1.2.1", "1.4.1-p1", "1.4.1-p2"]);
+    const [um, dois] = c.aulas;
+    assert.equal(um.titulo, "Fundamentos");
+    assert.equal(um.roteiro, "aulas/1.2.1/roteiro.txt");
+    assert.equal(um.mp3, "1.2.1.mp3");
+    assert.equal(um.mp3Bytes, 3);
+    assert.match(um.mp3Hash, /^[0-9a-f]{12}$/);
+    assert.equal(um.resumo, null);
+    assert.equal(dois.titulo, "Organização");
+    assert.equal(dois.parte, 1);
+    assert.equal(dois.resumo, "aulas/1.4.1-p1/resumo.md");
+    assert.equal(dois.mp3, null);
+    assert.equal(c.grupos["1.2"], "Sociedade");
+    assert.equal(c.grupos["1.4"], "Item 1.4");
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
+test("gerarCatalogo mantém o áudio do catálogo anterior quando o MP3 não está no clone", () => {
+  const pasta = criarConcurso({ "aulas/1.1.1/roteiro.txt": "abc" });
+  try {
+    const anterior = { aulas: [{ id: "1.1.1", mp3: "1.1.1.mp3", mp3Bytes: 99, mp3Hash: "abcdef123456" }] };
+    writeFileSync(join(pasta, "catalogo.json"), JSON.stringify(anterior));
+    const [aula] = gerarCatalogo(pasta).aulas;
+    assert.deepEqual([aula.mp3, aula.mp3Bytes, aula.mp3Hash], ["1.1.1.mp3", 99, "abcdef123456"]);
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
+test("gerarCatalogo só muda a versão quando o conteúdo muda", () => {
+  const pasta = criarConcurso({ "aulas/1.1.1/roteiro.txt": "abc" });
+  try {
+    const primeiro = gerarCatalogo(pasta, { agora: new Date("2026-01-01") });
+    writeFileSync(join(pasta, "catalogo.json"), JSON.stringify(primeiro));
+    assert.equal(gerarCatalogo(pasta, { agora: new Date("2026-02-01") }).versao, primeiro.versao);
+    writeFileSync(join(pasta, "aulas/1.1.1/roteiro.txt"), "mudou");
+    assert.equal(gerarCatalogo(pasta, { agora: new Date("2026-02-01") }).versao, "2026-02-01T00:00:00.000Z");
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
+test("pronúncia troca termos só fora dos títulos", () => {
+  const p = criarPronuncia({ STF: "ésse tê éfe", define: "x" });
+  assert.equal(p("O STF decide.\nTÍTULO DO STF"), "O ésse tê éfe decide.\nTÍTULO DO STF");
+  assert.equal(p("STFX fica"), "STFX fica");
+});
+
+test("dividir agrupa parágrafos e fecha títulos com ponto", () => {
+  assert.deepEqual(dividir("TÍTULO\n\nTexto um.\n\nTexto dois."), ["TÍTULO.\n\nTexto um.\n\nTexto dois."]);
+});
+
+test("filtro do gerar-audios por concurso, concurso/prefixo ou id", () => {
+  assert.equal(combina("cgu-2026", "cgu-2026", "1.1.1"), true);
+  assert.equal(combina("cgu-2026/1.4", "cgu-2026", "1.4.1-p1"), true);
+  assert.equal(combina("cgu-2026/1.4", "ms-2026", "1.4.1"), false);
+  assert.equal(combina("1.4.4", "ms-2026", "1.4.4"), true);
+  assert.equal(combina("1.4.4", "ms-2026", "1.4.5"), false);
+});

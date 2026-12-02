@@ -1,0 +1,266 @@
+AULA. ITEM UM PONTO DOIS PONTO TRÊS DO EDITAL: POPULAÇÃO, TERRITÓRIO E TRABALHO
+
+
+ABERTURA
+
+Este é o item um ponto dois ponto três, população, território e trabalho. Ele tem um único subitem, organizado aqui em três blocos: transição demográfica, envelhecimento e cuidado; desigualdades regionais, urbanas e rurais; e estrutura produtiva, informalidade e mudanças tecnológicas no trabalho. A banca costuma cobrar os conceitos e indicadores do IBGE, a direção das tendências do Censo Demográfico de dois mil e vinte e dois e da PNAD Contínua, o Estatuto da Pessoa Idosa e a Política Nacional de Cuidados, de dois mil e vinte e quatro.
+
+
+BLOCO UM: TRANSIÇÃO DEMOGRÁFICA, ENVELHECIMENTO E CUIDADO
+
+Comecemos pelo conceito de transição demográfica.
+
+A transição demográfica é o processo pelo qual uma população passa de um regime de altas taxas de natalidade e de mortalidade para um regime de baixas taxas de natalidade e de mortalidade. É um processo de longo prazo, associado à urbanização, à industrialização, à melhoria das condições de saúde e de saneamento, à escolarização e à mudança no papel das mulheres na sociedade.
+
+A transição costuma ser descrita em fases. Guarde a lógica, porque a banca gosta de pedir a sequência.
+
+Primeira fase: natalidade e mortalidade altas. A população cresce pouco, porque muitos nascem, mas muitos morrem, sobretudo crianças.
+
+Segunda fase: a mortalidade cai, graças a avanços em saúde, vacinação, saneamento e alimentação, mas a natalidade continua alta. Resultado: a população cresce muito rapidamente. É a fase da chamada explosão demográfica.
+
+Terceira fase: a natalidade também começa a cair, com a urbanização, a escolarização, a entrada das mulheres no mercado de trabalho e o acesso a métodos contraceptivos. O crescimento populacional desacelera.
+
+Quarta fase: natalidade e mortalidade baixas. A população cresce muito pouco, para de crescer ou começa a diminuir, e envelhece.
+
+O ponto essencial é a defasagem: a mortalidade cai antes da natalidade. É essa defasagem que explica o período de crescimento acelerado no meio da transição. Item que diga que natalidade e mortalidade caem ao mesmo tempo, ou que a natalidade cai antes, está errado.
+
+Alguns indicadores que você deve conhecer.
+
+Taxa de fecundidade total: o número médio de filhos que uma mulher teria ao longo da sua vida reprodutiva, mantidas as condições de um determinado ano.
+
+Nível de reposição: a taxa de fecundidade necessária para que uma geração seja substituída pela seguinte, mantendo a população estável no longo prazo, sem migração. Corresponde a cerca de dois vírgula um filhos por mulher. O valor é um pouco acima de dois porque nem todas as crianças nascidas chegam à idade reprodutiva e porque nascem um pouco mais meninos do que meninas.
+
+Esperança de vida ao nascer: o número médio de anos que se espera que uma pessoa viva, mantidas as condições de mortalidade de um determinado ano.
+
+Agora, o Brasil. A transição demográfica brasileira foi muito rápida em comparação com a dos países europeus. Vamos aos dados.
+
+A fecundidade caiu de forma impressionante. Segundo o IBGE, a taxa de fecundidade total era de seis vírgula vinte e oito filhos por mulher em mil novecentos e sessenta, e a queda ganhou força a partir da metade da década de sessenta. Em dois mil e vinte e três, chegou a um vírgula cinquenta e sete filho por mulher, bem abaixo do nível de reposição de dois vírgula um. Desde dois mil e vinte, nenhuma região brasileira tem fecundidade acima do nível de reposição, e, em dois mil e vinte e três, apenas o estado de Roraima ainda estava acima dele. O IBGE também registra o adiamento da maternidade: as mulheres estão tendo filhos mais tarde.
+
+O ritmo de crescimento da população caiu muito. O Censo de dois mil e vinte e dois contou cerca de duzentos e três milhões de habitantes. Entre dois mil e dez e dois mil e vinte e dois, a taxa média de crescimento anual foi de zero vírgula cinquenta e dois por cento, a menor desde o primeiro censo do Brasil, realizado em mil oitocentos e setenta e dois. Para comparação, essa taxa chegou a quase três por cento ao ano na década de mil novecentos e cinquenta.
+
+E o crescimento vai acabar. As projeções do IBGE divulgadas em dois mil e vinte e quatro indicam que a população brasileira deve atingir o seu máximo em dois mil e quarenta e um, com cerca de duzentos e vinte milhões de pessoas, e começar a diminuir a partir de dois mil e quarenta e dois, quando o número de óbitos deve superar o de nascimentos. A projeção anterior, de dois mil e vinte, previa que isso só aconteceria no fim da década de quarenta. Ou seja, a transição está acontecendo mais rápido do que se esperava.
+
+Agora, o envelhecimento.
+
+O envelhecimento populacional é o aumento da proporção de pessoas idosas na população total. Ele é uma consequência direta da transição demográfica.
+
+E aqui está a pegadinha conceitual mais importante do bloco: qual é a principal causa do envelhecimento populacional? A intuição diz que é o aumento da longevidade, isto é, as pessoas vivendo mais. A longevidade contribui, mas a principal causa, na demografia, é a queda da fecundidade. Quando nascem menos crianças, a base da pirâmide etária se estreita, e a proporção de idosos aumenta, mesmo que a longevidade não mude. A longevidade maior reforça o processo, alargando o topo. Item que atribua o envelhecimento exclusivamente ao aumento da esperança de vida está errado.
+
+A imagem clássica é a da pirâmide etária. Em uma população jovem, a pirâmide tem base larga, com muitas crianças, e topo estreito. Com a transição, a base se estreita e o topo se alarga, e a figura vai se parecendo menos com uma pirâmide e mais com um retângulo, ou até com uma pirâmide invertida.
+
+Os dados do Censo de dois mil e vinte e dois mostram claramente o envelhecimento brasileiro.
+
+A idade mediana da população, isto é, a idade que divide a população em duas metades, subiu de vinte e nove anos, em dois mil e dez, para trinta e cinco anos, em dois mil e vinte e dois.
+
+As pessoas com sessenta e cinco anos ou mais passaram de sete vírgula quatro por cento da população, em dois mil e dez, para dez vírgula nove por cento, em dois mil e vinte e dois, somando cerca de vinte e dois milhões de pessoas.
+
+O índice de envelhecimento, que mede o número de pessoas de sessenta e cinco anos ou mais para cada cem crianças de zero a catorze anos, subiu de trinta vírgula sete para cinquenta e cinco vírgula dois.
+
+Há diferenças regionais importantes. O Sudeste e o Sul têm as estruturas mais envelhecidas, com as maiores proporções de idosos. O Norte tem a população mais jovem. E os municípios menos populosos tendem a ter índices de envelhecimento mais altos, em parte porque os jovens migram para cidades maiores.
+
+Atenção a uma pegadinha de definição. O IBGE, em muitos indicadores demográficos, usa a idade de sessenta e cinco anos como referência para a população idosa. Mas o Estatuto da Pessoa Idosa, de dois mil e três, define como pessoa idosa, para fins de direitos, quem tem idade igual ou superior a sessenta anos. Se o item falar do Estatuto, a idade é sessenta.
+
+Outro conceito importante é o de razão de dependência: a relação entre a população considerada economicamente dependente, as crianças e os idosos, e a população em idade ativa. E dele deriva um conceito muito cobrado: o bônus demográfico, também chamado de janela de oportunidade demográfica.
+
+O bônus demográfico é o período da transição em que a proporção de pessoas em idade de trabalhar é alta em relação à de crianças e idosos. As crianças já são menos numerosas, porque a fecundidade caiu, e os idosos ainda não são muito numerosos. Nesse período, há, em tese, mais pessoas produzindo e menos pessoas dependentes, o que pode favorecer a poupança, o investimento e o crescimento econômico.
+
+Mas o ponto de prova é este: o bônus é uma oportunidade, e não uma garantia. Ele só se converte em crescimento se houver emprego produtivo, educação de qualidade e investimento para aproveitar essa população em idade ativa. Se não houver, o bônus passa sem deixar os benefícios esperados. E ele é temporário: à medida que a população envelhece, a razão de dependência volta a subir, agora puxada pelos idosos. O Brasil está passando pelo fim do seu bônus demográfico. Item que diga que o bônus demográfico garante automaticamente o crescimento econômico está errado.
+
+Ligada à transição demográfica, há a transição epidemiológica: a mudança no perfil das doenças e das causas de morte. Com o envelhecimento e a melhoria das condições sanitárias, as doenças infecciosas e parasitárias perdem peso, e ganham peso as doenças crônicas não transmissíveis, como as cardiovasculares, o câncer, o diabetes e as demências. No Brasil, fala-se em uma tripla carga de doenças, porque convivem as doenças crônicas, as infecciosas que ainda persistem e as causas externas, como a violência e os acidentes.
+
+Quais são as consequências do envelhecimento para as políticas públicas? Três grandes áreas.
+
+Previdência: há mais beneficiários em relação ao número de contribuintes, o que pressiona o equilíbrio dos sistemas de repartição, em que os trabalhadores ativos financiam os benefícios dos aposentados. É um dos argumentos centrais dos debates sobre reformas previdenciárias.
+
+Saúde: aumenta a demanda por tratamentos de doenças crônicas, que são mais longos e mais caros, e por atenção especializada.
+
+Cuidado: aumenta o número de pessoas que precisam de apoio para as atividades da vida diária. E isso nos leva ao terceiro conceito do bloco.
+
+O cuidado.
+
+Cuidado, nas políticas públicas, é o conjunto de atividades necessárias para o bem-estar das pessoas que precisam de apoio, como crianças, idosos, pessoas com deficiência e pessoas doentes. Inclui tarefas como alimentar, higienizar, acompanhar, administrar medicamentos, organizar a casa e a rotina.
+
+O ponto central da discussão sobre cuidado é que ele é trabalho, ainda que, na maior parte das vezes, não seja remunerado nem reconhecido como tal. A literatura distingue o trabalho de cuidado remunerado, como o de cuidadores, trabalhadoras domésticas, professores da educação infantil e profissionais de saúde, e o trabalho de cuidado não remunerado, realizado dentro das famílias.
+
+E esse trabalho é distribuído de forma muito desigual. Os dados do IBGE mostram, há anos, que as mulheres dedicam aos afazeres domésticos e ao cuidado de pessoas quase o dobro das horas dedicadas pelos homens. A literatura chama isso de divisão sexual do trabalho: a atribuição desigual de tarefas entre homens e mulheres, com as mulheres concentradas no trabalho reprodutivo e de cuidado, frequentemente não remunerado. Isso afeta a participação das mulheres no mercado de trabalho, a sua renda, a sua carreira e a sua aposentadoria. E o trabalho de cuidado remunerado também é desigual: é exercido majoritariamente por mulheres, em grande parte negras, frequentemente com baixa remuneração e alta informalidade.
+
+O envelhecimento torna esse problema mais agudo. Com menos filhos por família, mais mulheres no mercado de trabalho e mais idosos, a capacidade das famílias de prover cuidado diminui, enquanto a demanda aumenta. Fala-se em crise do cuidado. E surgem situações como a da chamada geração sanduíche: pessoas, principalmente mulheres, que cuidam ao mesmo tempo dos filhos e dos pais idosos.
+
+Em resposta, o Brasil instituiu, em dezembro de dois mil e vinte e quatro, a Política Nacional de Cuidados, pela Lei quinze mil e sessenta e nove. Os pontos de prova são os seguintes.
+
+Finalidade: garantir o direito ao cuidado, por meio da promoção da corresponsabilização social e entre homens e mulheres pela provisão de cuidados, consideradas as múltiplas desigualdades.
+
+Conteúdo do direito: o direito ao cuidado compreende o direito a ser cuidado, o direito a cuidar e o direito ao autocuidado. Guarde as três dimensões.
+
+Responsabilidade: a política é dever do Estado, compreendidos a União, os Estados, o Distrito Federal e os Municípios, e é implementada de forma transversal e intersetorial, por meio de um Plano Nacional de Cuidados, que foi instituído por decreto em dois mil e vinte e cinco.
+
+Princípios: entre eles, o respeito à dignidade e aos direitos humanos de quem recebe cuidado e de quem cuida, e o universalismo progressivo e sensível às diferenças.
+
+Público prioritário: crianças e adolescentes, com atenção especial à primeira infância; pessoas idosas e pessoas com deficiência que necessitem de assistência, apoio ou auxílio para as atividades básicas e instrumentais da vida diária; e trabalhadoras e trabalhadores do cuidado, remunerados e não remunerados. A lei prevê que as múltiplas desigualdades serão consideradas para definir o público prioritário, e que ele pode ser ampliado progressivamente.
+
+Repare em duas pegadinhas possíveis. Primeira: dizer que a política se dirige apenas a quem recebe cuidado. Não: ela inclui também quem cuida, remunerado ou não. Segunda: dizer que a política atribui o cuidado exclusivamente às famílias, ou exclusivamente ao Estado. Não: a lógica é de corresponsabilização entre Estado, famílias, mercado e comunidade, e entre homens e mulheres.
+
+
+BLOCO DOIS: DESIGUALDADES REGIONAIS, URBANAS E RURAIS
+
+O segundo grupo trata do território. A ideia central é que, no Brasil, o lugar onde a pessoa nasce e vive influencia fortemente as suas oportunidades, a sua renda e o seu acesso a serviços e direitos.
+
+Comecemos pelas desigualdades regionais.
+
+O Brasil tem cinco grandes regiões: Norte, Nordeste, Sudeste, Sul e Centro-Oeste. Elas diferem muito em população, renda, estrutura produtiva, mercado de trabalho e acesso a serviços.
+
+Alguns dados do Censo de dois mil e vinte e dois. O Sudeste é a região mais populosa, com cerca de quarenta e dois por cento da população do país. O Centro-Oeste é a menos populosa, com cerca de oito por cento, mas foi a que mais cresceu entre os censos, com taxa média de cerca de um vírgula dois por cento ao ano. O Nordeste teve o menor crescimento, de cerca de zero vírgula vinte e quatro por cento ao ano.
+
+No mercado de trabalho, as diferenças são grandes. Segundo a PNAD Contínua do primeiro trimestre de dois mil e vinte e seis, a taxa de informalidade variava de cerca de vinte e cinco por cento em Santa Catarina, a menor do país, a mais de cinquenta e sete por cento no Maranhão, a maior. E a taxa de subutilização da força de trabalho, que veremos no próximo bloco, variava de menos de cinco por cento em Santa Catarina a mais de trinta por cento no Piauí. Em termos gerais, Norte e Nordeste concentram os piores indicadores de renda, informalidade e pobreza, e Sul e Sudeste, os melhores, embora com muitas exceções.
+
+Por que existem essas desigualdades? A explicação é histórica. A economia brasileira se organizou em ciclos econômicos regionais, como o do açúcar no Nordeste, o do ouro em Minas Gerais e o do café no Sudeste. A industrialização do século vinte concentrou-se fortemente no Sudeste, especialmente em São Paulo, e isso atraiu investimentos, infraestrutura e migrantes de outras regiões, sobretudo do Nordeste. O economista Celso Furtado, que você conheceu na aula sobre desenvolvimento, foi um dos principais analistas dessa concentração e um dos idealizadores da Superintendência do Desenvolvimento do Nordeste, a SUDENE, criada em mil novecentos e cinquenta e nove, como instrumento de planejamento regional.
+
+A Constituição de mil novecentos e oitenta e oito tratou o tema como prioridade. Você já sabe: reduzir as desigualdades sociais e regionais é objetivo fundamental da República e princípio da ordem econômica. Além disso, a Constituição prevê instrumentos específicos, como os fundos constitucionais de financiamento das regiões Norte, Nordeste e Centro-Oeste, financiados com parte da arrecadação de impostos federais, e os fundos de participação dos Estados e dos Municípios, que redistribuem receitas.
+
+Dois cuidados de interpretação.
+
+Primeiro: as desigualdades regionais não são apenas de renda. Incluem educação, saúde, saneamento, infraestrutura, acesso à internet, mortalidade infantil e esperança de vida.
+
+Segundo, e este é o mais cobrado: as médias regionais escondem desigualdades dentro das próprias regiões. Há grandes diferenças entre estados de uma mesma região, entre a capital e o interior, e entre bairros de uma mesma cidade. O Sudeste, por exemplo, tem áreas de grande pobreza, e o Nordeste tem polos dinâmicos. Item que trate as regiões como blocos homogêneos merece desconfiança. Lembre do bloco de evidências do edital, que fala em falácia ecológica: o erro de atribuir aos indivíduos ou às partes as características médias do todo.
+
+Agora, as desigualdades urbanas.
+
+O Brasil passou por uma urbanização muito rápida e intensa. Até meados do século vinte, a maioria da população vivia no campo. Entre as décadas de mil novecentos e cinquenta e oitenta, milhões de pessoas migraram do campo para as cidades e das regiões mais pobres para as mais industrializadas, no chamado êxodo rural. Hoje, a grande maioria da população vive em áreas urbanas, segundo o critério oficial. O Censo de dois mil e vinte e dois mostrou que as concentrações urbanas, isto é, as grandes aglomerações de municípios integrados, abrigavam cerca de cento e vinte e quatro milhões de pessoas, mais de sessenta por cento da população.
+
+O problema é que essa urbanização foi rápida e pouco planejada, sem que a oferta de moradia, saneamento, transporte e serviços acompanhasse o crescimento. O resultado foi a segregação socioespacial: a separação das populações no espaço da cidade conforme a renda, e frequentemente conforme a raça. As populações de menor renda foram empurradas para as periferias distantes, para áreas de risco ou para assentamentos precários, como as favelas, que o IBGE passou a chamar oficialmente de favelas e comunidades urbanas. Esse processo é chamado de periferização.
+
+A segregação tem consequências que você já conhece da aula de sociologia: piores escolas e serviços de saúde, transporte longo e caro, menor acesso a empregos, maior exposição à violência e a riscos ambientais, como enchentes e deslizamentos, e redes sociais mais restritas. O território, assim, é um mecanismo de reprodução das desigualdades.
+
+A Constituição de mil novecentos e oitenta e oito incluiu um capítulo sobre a política urbana, que tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes. Ela torna obrigatório o plano diretor para cidades com mais de vinte mil habitantes e afirma que a propriedade urbana cumpre a sua função social quando atende às exigências do plano diretor. O Estatuto da Cidade, de dois mil e um, regulamentou esse capítulo. A ideia de fundo é o chamado direito à cidade: o direito de todos ao acesso aos benefícios da vida urbana.
+
+Agora, as desigualdades rurais.
+
+O espaço rural brasileiro concentra, proporcionalmente, mais pobreza e pior acesso a serviços públicos, como educação, saúde, saneamento, transporte e internet, do que o espaço urbano. As distâncias, a dispersão da população e a menor infraestrutura tornam a oferta de serviços mais cara e mais difícil.
+
+O campo brasileiro é, ao mesmo tempo, muito diverso e muito desigual. Convivem nele o agronegócio altamente moderno, tecnológico e exportador; a agricultura familiar, responsável por grande parte da produção de alimentos e da ocupação no campo, que tem definição legal própria em lei de dois mil e seis; povos indígenas, comunidades quilombolas e outras comunidades tradicionais; e trabalhadores rurais assalariados, muitas vezes em situação de informalidade. E a estrutura fundiária continua muito concentrada, uma herança que você conheceu na aula anterior, com a Lei de Terras.
+
+No Brasil, a classificação oficial entre urbano e rural é, em grande medida, definida pelos municípios, por meio da lei que delimita o perímetro urbano. Isso faz com que pequenas sedes municipais com características rurais sejam contadas como urbanas. Pesquisadores, como o economista José Eli da Veiga, criticaram esse critério por superestimar o grau de urbanização do país. Por isso o IBGE desenvolveu classificações complementares que consideram densidade, tamanho da população e acesso a serviços.
+
+
+BLOCO TRÊS: ESTRUTURA PRODUTIVA, INFORMALIDADE E MUDANÇAS TECNOLÓGICAS NO TRABALHO
+
+Comecemos pela estrutura produtiva.
+
+Estrutura produtiva é a forma como a produção e o emprego de uma economia se distribuem entre setores e atividades. A divisão clássica é em três setores. O primário, que inclui a agropecuária e a extração mineral. O secundário, que inclui a indústria de transformação, a construção e os serviços industriais de utilidade pública. E o terciário, que inclui o comércio e os serviços, inclusive os serviços públicos.
+
+Ao longo do desenvolvimento, as economias tendem a deslocar o emprego da agricultura para a indústria e, depois, para os serviços. No Brasil, hoje, os serviços respondem pela maior parte do emprego e do produto.
+
+Dois conceitos da literatura brasileira e latino-americana são cobrados.
+
+O primeiro é a heterogeneidade estrutural, formulado no âmbito da CEPAL. A ideia é que, nas economias latino-americanas, convivem setores e empresas de altíssima produtividade, modernos e integrados aos mercados internacionais, com setores e empresas de baixíssima produtividade, que ocupam grande parte da força de trabalho. Essa convivência explica, em boa parte, a desigualdade de renda e a persistência da informalidade. Não se trata de uma economia moderna com um resto atrasado que vai desaparecer, mas de uma estrutura em que os dois polos coexistem e se reproduzem.
+
+O segundo é a desindustrialização, especialmente a chamada desindustrialização precoce. Nos países desenvolvidos, a participação da indústria no emprego e no produto diminuiu depois que eles já tinham alcançado altos níveis de renda. Vários economistas sustentam que, no Brasil, essa perda de participação da indústria de transformação começou cedo demais, antes de o país alcançar um nível de renda elevado, o que limitaria o crescimento da produtividade. É um tema debatido, com interpretações diferentes sobre as causas e a intensidade. Na prova, o mais provável é que se cobre a definição e a ideia de que se trata de um debate.
+
+Agora, os conceitos do mercado de trabalho usados pelo IBGE. Este é um dos pontos mais cobrados de todo o item, porque a banca adora trocar as definições.
+
+População em idade de trabalhar: na PNAD Contínua, as pessoas de catorze anos ou mais.
+
+Força de trabalho: a soma das pessoas ocupadas e das desocupadas. Ou seja, quem trabalha e quem não trabalha, mas está procurando trabalho.
+
+Pessoa ocupada: quem trabalhou pelo menos uma hora na semana de referência, em trabalho remunerado, ou que estava temporariamente afastada de um trabalho.
+
+Pessoa desocupada: quem não estava trabalhando, mas tomou alguma providência efetiva para conseguir trabalho no período de referência e estava disponível para assumi-lo. Os três elementos são: sem trabalho, procurando e disponível.
+
+Taxa de desocupação, a popular taxa de desemprego: a proporção de desocupados em relação à força de trabalho. Repare: o denominador é a força de trabalho, e não a população total nem a população em idade de trabalhar.
+
+Pessoas fora da força de trabalho: as que não estão ocupadas nem desocupadas. Incluem estudantes que não procuram trabalho, aposentados, pessoas que se dedicam aos afazeres domésticos e os desalentados.
+
+Desalentado: a pessoa que gostaria de trabalhar e estaria disponível, mas não procurou trabalho porque acha que não conseguiria, por exemplo, por falta de vagas na região, por se considerar muito jovem ou muito idosa, ou por falta de experiência. Esta é a grande pegadinha: o desalentado não é contado como desocupado, porque não procurou trabalho. Ele está fora da força de trabalho. Por isso, a taxa de desocupação pode cair não porque as pessoas encontraram emprego, mas porque desistiram de procurar.
+
+Para captar essas situações, o IBGE calcula a taxa de subutilização da força de trabalho, um indicador mais amplo, que soma os desocupados, os subocupados por insuficiência de horas, isto é, os que trabalham menos horas do que gostariam e estão disponíveis para trabalhar mais, e a força de trabalho potencial, que inclui os desalentados.
+
+Dados recentes, para referência. No terceiro trimestre de dois mil e vinte e seis, a taxa de desocupação foi de cinco vírgula dois por cento, a menor para esse período desde o início da série da PNAD Contínua, em dois mil e doze. Para comparação, ela chegou a quase quinze por cento no início de dois mil e vinte e um, durante a pandemia.
+
+Agora, a informalidade.
+
+O IBGE considera como trabalhadores informais, na PNAD Contínua, os empregados do setor privado sem carteira de trabalho assinada, os trabalhadores domésticos sem carteira, os empregadores sem registro no Cadastro Nacional da Pessoa Jurídica, os trabalhadores por conta própria sem esse registro e os trabalhadores familiares auxiliares, que ajudam em negócios da família sem remuneração. Repare que a informalidade não se restringe a quem não tem carteira assinada: inclui também quem trabalha por conta própria ou é empregador sem formalizar o negócio.
+
+No terceiro trimestre de dois mil e vinte e seis, a taxa de informalidade foi de trinta e sete vírgula cinco por cento da população ocupada, o equivalente a cerca de trinta e nove milhões de trabalhadores. A taxa vem em trajetória de queda desde dois mil e vinte e dois, mas continua elevada: mais de um terço dos ocupados está na informalidade. E, como vimos, há enormes diferenças entre os estados.
+
+Quais são as consequências da informalidade?
+
+Para o trabalhador: ausência de proteção trabalhista e previdenciária, como férias, décimo terceiro, seguro-desemprego, licença-maternidade, auxílio em caso de doença e aposentadoria; renda geralmente mais baixa e instável; e maior vulnerabilidade a choques, como ficou evidente na pandemia.
+
+Para o Estado e a sociedade: menor arrecadação de contribuições e tributos, o que se combina com o envelhecimento para pressionar a previdência; e menor produtividade, porque os negócios informais têm mais dificuldade de acessar crédito, tecnologia e mercados.
+
+E a informalidade não se distribui igualmente. Ela é maior entre as pessoas com menor escolaridade, entre os jovens, entre as pessoas negras e nas regiões Norte e Nordeste. É mais um mecanismo de reprodução das desigualdades.
+
+Por que há tanta informalidade? A literatura aponta várias causas combinadas: a heterogeneidade estrutural e a baixa produtividade de muitos negócios, que não conseguiriam arcar com os custos da formalização; a baixa escolaridade de parte da força de trabalho; a complexidade e o custo da regulação tributária e trabalhista; e a fiscalização insuficiente.
+
+Entre os instrumentos de formalização, destaca-se o microempreendedor individual, o MEI, que simplificou o registro e o pagamento de tributos para pequenos negócios e permitiu que milhões de trabalhadores por conta própria passassem a ter CNPJ e acesso à previdência. Mas há um debate: em alguns casos, a figura jurídica é usada para substituir vínculos de emprego por contratos com pessoas jurídicas, prática chamada de pejotização, que formaliza o negócio, mas pode reduzir a proteção do trabalhador.
+
+Agora, as mudanças tecnológicas no trabalho.
+
+A tecnologia sempre transformou o trabalho, desde a Revolução Industrial. O que muda hoje é a velocidade e o tipo de tarefa afetada. Vamos aos principais fenômenos.
+
+Automação e inteligência artificial. A automação substitui tarefas antes realizadas por pessoas. Por muito tempo, ela afetou principalmente tarefas manuais e repetitivas. Com a inteligência artificial, passou a alcançar também tarefas cognitivas, como redigir, resumir, classificar, programar e atender clientes.
+
+A literatura econômica fala em polarização do mercado de trabalho: as tarefas rotineiras, de média qualificação, como as de escritório e as de operação de máquinas, seriam as mais facilmente automatizadas, enquanto cresceriam as ocupações de alta qualificação, que exigem criatividade e análise complexa, e as de baixa qualificação não rotineiras, como os serviços pessoais e de cuidado. O resultado seria um esvaziamento do meio da distribuição de empregos e salários.
+
+O ponto de prova é o equilíbrio: a tecnologia destrói alguns postos, mas também cria outros, transforma ocupações existentes e pode aumentar a produtividade. O economista Joseph Schumpeter chamou de destruição criativa esse processo de substituição do velho pelo novo. O efeito líquido sobre o emprego não é determinado de antemão: depende da velocidade da mudança, da qualificação dos trabalhadores, das políticas públicas e de como os ganhos de produtividade são distribuídos. Item que afirme que a mudança tecnológica necessariamente reduz o número total de empregos está errado. E item que afirme que ela não traz nenhum risco para os trabalhadores também está errado.
+
+Plataformização do trabalho. Trabalhadores que prestam serviços por meio de aplicativos e plataformas digitais, como transporte de passageiros, entrega de mercadorias e serviços diversos. O fenômeno também é chamado de uberização. As suas características típicas são: a plataforma organiza, distribui e avalia o trabalho por meio de algoritmos, o que se chama de gestão algorítmica; o trabalhador geralmente é tratado como autônomo, e não como empregado; a remuneração é por tarefa; e a jornada é variável, muitas vezes longa. O debate central é sobre a natureza da relação: se é trabalho autônomo ou se há subordinação a ser reconhecida, e sobre como garantir proteção social a esses trabalhadores. Esse debate está em curso no Brasil, no Congresso e no Judiciário.
+
+Teletrabalho. O trabalho realizado preponderantemente fora das dependências do empregador, com o uso de tecnologias de informação e comunicação. Foi regulamentado na legislação trabalhista em dois mil e dezessete e ampliado depois da pandemia. Ele pode trazer ganhos, como a redução do tempo de deslocamento, mas também desafios, como o controle da jornada, o direito à desconexão e o isolamento. Cuidado com a pegadinha: teletrabalho não é sinônimo de trabalho informal; pode ser plenamente formal, com carteira assinada.
+
+E as mudanças institucionais. A reforma trabalhista de dois mil e dezessete alterou várias regras, como a criação do contrato de trabalho intermitente e a ampliação do peso da negociação coletiva. Os seus efeitos são objeto de debate.
+
+Quais são as implicações para as políticas públicas? Três principais. A requalificação e a educação ao longo da vida, para que os trabalhadores se adaptem às novas exigências. A atualização da proteção social, para alcançar formas de trabalho que não se encaixam no emprego tradicional. E a atenção aos efeitos distributivos, porque os ganhos e as perdas da mudança tecnológica não se distribuem igualmente.
+
+E, para você que vai trabalhar com tecnologia no setor público, duas conexões. A primeira: a própria administração pública está passando por essas mudanças, com a automação de processos e o uso de inteligência artificial, o que o edital trata nos itens de transformação digital. A segunda: a digitalização dos serviços deve considerar que parte da população, justamente a mais idosa, a mais pobre e a mais rural, tem menor acesso à internet e menor familiaridade digital. As tendências desta aula, como o envelhecimento e as desigualdades territoriais, afetam diretamente quem consegue usar os serviços digitais.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. A transição demográfica corresponde à passagem de um regime de altas taxas de natalidade e de mortalidade para um regime de baixas taxas, sendo comum que a mortalidade se reduza antes da natalidade, o que provoca, em uma fase intermediária, acelerado crescimento populacional.
+
+Gabarito: certo. A defasagem entre a queda da mortalidade e a queda da natalidade explica a fase de crescimento acelerado, a chamada explosão demográfica.
+
+Item dois. O envelhecimento da população brasileira decorre exclusivamente do aumento da esperança de vida ao nascer, uma vez que a taxa de fecundidade total do país se mantém acima do nível de reposição populacional.
+
+Gabarito: errado. A principal causa do envelhecimento é a queda da fecundidade, que estreita a base da pirâmide etária. E a fecundidade brasileira está abaixo do nível de reposição: cerca de um vírgula seis filho por mulher em dois mil e vinte e três, ante dois vírgula um.
+
+Item três. Segundo o Censo Demográfico de dois mil e vinte e dois, a taxa média de crescimento anual da população brasileira entre dois mil e dez e dois mil e vinte e dois foi a menor desde o primeiro recenseamento do país, e o índice de envelhecimento, que relaciona as pessoas de sessenta e cinco anos ou mais às crianças de zero a catorze anos, superou cinquenta idosos para cada cem crianças.
+
+Gabarito: certo. A taxa foi de zero vírgula cinquenta e dois por cento ao ano, a menor desde mil oitocentos e setenta e dois, e o índice de envelhecimento chegou a cinquenta e cinco vírgula dois.
+
+Item quatro. O bônus demográfico, período em que a população em idade ativa é proporcionalmente elevada em relação à população dependente, assegura automaticamente o crescimento econômico do país, independentemente das condições de emprego e de educação.
+
+Gabarito: errado. O bônus é uma janela de oportunidade, e não uma garantia. Só se converte em crescimento com emprego produtivo, educação e investimento. E é temporário: com o envelhecimento, a razão de dependência volta a subir.
+
+Item cinco. Nos termos da lei que instituiu a Política Nacional de Cuidados, o direito ao cuidado compreende o direito a ser cuidado, a cuidar e ao autocuidado, e a política deve promover a corresponsabilização social e entre homens e mulheres pela provisão de cuidados.
+
+Gabarito: certo. São as três dimensões do direito ao cuidado e a lógica de corresponsabilização da Lei quinze mil e sessenta e nove, de dois mil e vinte e quatro.
+
+Item seis. O público prioritário da Política Nacional de Cuidados restringe-se às pessoas idosas que necessitem de apoio para as atividades da vida diária, não abrangendo as trabalhadoras e os trabalhadores do cuidado.
+
+Gabarito: errado. O público prioritário inclui crianças e adolescentes, com atenção à primeira infância, pessoas idosas e pessoas com deficiência que necessitem de apoio, e trabalhadoras e trabalhadores do cuidado, remunerados e não remunerados.
+
+Item sete. A análise de indicadores por grandes regiões deve ser feita com cautela, pois as médias regionais podem ocultar desigualdades significativas entre estados, entre capitais e interior e entre áreas de uma mesma cidade.
+
+Gabarito: certo. As regiões não são blocos homogêneos. A taxa de informalidade, por exemplo, varia muito entre estados, e atribuir às partes a média do todo é a falácia ecológica.
+
+Item oito. O espaço rural brasileiro caracteriza-se pela homogeneidade de suas atividades, todas de natureza agropecuária, e pelo baixo nível tecnológico generalizado, o que o distingue do espaço urbano.
+
+Gabarito: errado. O rural é heterogêneo, com agronegócio altamente tecnológico, agricultura familiar, comunidades tradicionais e atividades não agrícolas. Rural não é sinônimo de agrícola nem de atrasado.
+
+Item nove. Na Pesquisa Nacional por Amostra de Domicílios Contínua, são considerados informais, entre outros, os empregados do setor privado e os trabalhadores domésticos sem carteira de trabalho assinada, os trabalhadores por conta própria e os empregadores sem registro no Cadastro Nacional da Pessoa Jurídica e os trabalhadores familiares auxiliares.
+
+Gabarito: certo. A informalidade não se restringe à falta de carteira assinada: inclui também negócios e trabalhadores autônomos não formalizados.
+
+Item dez. A pessoa que gostaria de trabalhar e estaria disponível, mas deixou de procurar trabalho por acreditar que não conseguiria uma vaga, é classificada pelo IBGE como desocupada e entra no cálculo da taxa de desocupação.
+
+Gabarito: errado. Essa pessoa é desalentada. Como não procurou trabalho, está fora da força de trabalho e não entra na taxa de desocupação; é captada pela taxa de subutilização, por meio da força de trabalho potencial.
+
+Item onze. A noção de heterogeneidade estrutural, associada ao pensamento da CEPAL, refere-se à coexistência, em uma mesma economia, de setores e empresas de alta produtividade com setores e empresas de baixa produtividade, que ocupam parcela expressiva da força de trabalho, o que contribui para explicar a desigualdade de renda e a persistência da informalidade.
+
+Gabarito: certo. Os dois polos coexistem e se reproduzem. A heterogeneidade não é uma fase transitória que desaparece sozinha.
+
+Item doze. O trabalho intermediado por plataformas digitais caracteriza-se, necessariamente, por vínculo formal de emprego com plena proteção previdenciária, e a difusão de novas tecnologias, como a automação e a inteligência artificial, implica, necessariamente, a redução do número total de empregos na economia.
+
+Gabarito: errado. Em grande parte dos casos, o trabalhador por plataforma é tratado como autônomo, e a sua proteção social está em debate. E o efeito líquido da tecnologia sobre o emprego não é determinado de antemão: ela destrói, cria e transforma ocupações, com resultados que dependem de qualificação e de políticas públicas.

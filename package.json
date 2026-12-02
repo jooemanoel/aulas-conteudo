@@ -1,0 +1,16 @@
+{
+  "name": "aulas-conteudo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Roteiros, resumos e catálogos das aulas por concurso, servidos pelo GitHub Pages; os MP3 ficam nas releases",
+  "scripts": {
+    "catalogo": "node scripts/catalogo.js",
+    "gerar-audios": "node scripts/gerar-audios.js",
+    "publicar": "node scripts/publicar.js",
+    "test": "node --no-warnings --test test/"
+  },
+  "devDependencies": {
+    "msedge-tts": "^2.1.1"
+  }
+}

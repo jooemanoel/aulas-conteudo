@@ -1,0 +1,163 @@
+AULA. ITEM DOIS PONTO QUATRO PONTO UM DO EDITAL: PERGUNTAS E FONTES
+
+
+ABERTURA
+
+Este é o item dois ponto quatro ponto um, perguntas e fontes. Ele tem dois subitens, cada um dividido em dois blocos: no primeiro, a relação entre problema, pergunta e informação necessária, e depois as fontes documentais, administrativas, estatísticas e de participação social; no segundo, a distinção entre dado, evidência, interpretação e juízo de valor, e depois a verificação de origem e o confronto de fontes. A banca costuma cobrar a diferença entre informação requerida e fonte de informação, as vantagens e limitações de cada tipo de fonte, a classificação das perguntas em descritivas, normativas e avaliativas, e situações em que um juízo de valor ou uma interpretação é apresentado como se fosse dado.
+
+
+BLOCO UM: PROBLEMA, PERGUNTA E INFORMAÇÃO NECESSÁRIA
+
+A árvore de problemas, que separa causas, problema central e consequências, foi vista no item um ponto quatro ponto três, e os critérios para avaliar a confiabilidade de uma fonte, no dois ponto dois ponto cinco. Aqui entra o caminho que vai do problema à pergunta e da pergunta à informação de que se precisa para respondê-la. O uso desse caminho no planejamento da auditoria, com objetivos, escopo e critérios, será detalhado no item dois ponto cinco ponto dois.
+
+Todo trabalho com evidências começa por um problema: uma situação que alguém considera insatisfatória e quer entender ou mudar. O problema, porém, ainda não diz o que investigar. Filas longas em um serviço de perícia médica são um problema; mas é preciso saber se a questão é a quantidade de peritos, a distribuição territorial, o processo de agendamento, a taxa de faltas ou o aumento da demanda. Cada hipótese leva a uma pergunta diferente, e cada pergunta exige informações diferentes.
+
+A pergunta é o elo entre o problema e a informação. Uma boa pergunta tem quatro qualidades. É específica: trata de um tema por vez, com objeto, população, lugar e período definidos. É respondível: existe, ou pode ser produzida, informação capaz de respondê-la no tempo e com os recursos disponíveis. É relevante: a resposta importa para uma decisão ou para a compreensão do problema. E é neutra: não embute a resposta. Perguntar por que o programa fracassou já pressupõe o fracasso; perguntar em que medida o programa atingiu as suas metas deixa a resposta em aberto.
+
+O Manual de Auditoria Operacional do Tribunal de Contas da União, de dois mil e vinte, traz uma classificação de perguntas que é útil para qualquer trabalho com evidências, e que vem das normas internacionais de auditoria.
+
+As questões descritivas buscam informações detalhadas sobre como algo funciona: condições de implementação ou de operação de um programa, mudanças ocorridas, problemas e áreas com potencial de aperfeiçoamento. O exemplo do manual é: como os executores locais estão operacionalizando os requisitos de acesso de um programa habitacional?
+
+As questões normativas comparam a situação existente com aquela estabelecida em norma, padrão ou meta, de caráter qualitativo ou quantitativo. Abordam o que deveria ser. Perguntam, por exemplo, se o programa tem alcançado as metas previstas, ou se os sistemas instalados atendem às especificações. Elas exigem, além da informação sobre a situação real, um critério com o qual compará-la.
+
+As questões avaliativas, que as normas internacionais chamam de analíticas, buscam saber que diferença fez a intervenção governamental para a solução do problema, isto é, o que teria ocorrido se o programa não tivesse sido executado, incluindo os efeitos não esperados. Perguntam, por exemplo, em que medida os efeitos observados podem ser atribuídos ao programa. O manual adverte que elas quase sempre exigem estratégias metodológicas complexas, como grupos de controle, análises estatísticas e modelagem, e por isso são caras e demoradas.
+
+O manual registra ainda um quarto tipo, adotado por outras instituições de controle: as questões exploratórias, destinadas a explicar eventos específicos, desvios em relação ao desempenho padrão ou as razões de um resultado, como os fatores que explicam o aumento dos gastos com determinado benefício ao longo de uma década.
+
+O tipo de pergunta determina o tipo de resposta e o método. Uma pergunta descritiva se responde com descrição bem documentada. Uma normativa, com comparação entre situação e critério. Uma avaliativa, com desenho capaz de isolar o efeito da intervenção. Um erro frequente é formular uma pergunta avaliativa e responder com dados descritivos: mostrar que a renda dos beneficiários subiu não demonstra que o programa a fez subir, porque ela poderia ter subido por outras razões. A relação entre associação e causalidade será tratada no item dois ponto quatro ponto três.
+
+Perguntas amplas costumam ser desdobradas em subquestões. O manual recomenda que as questões sejam focadas, específicas e tratem de apenas um tema, e que o desdobramento seja mutuamente exclusivo e coletivamente exaustivo: as subquestões não se sobrepõem e, juntas, cobrem o que se quer saber. No nível mais baixo, cada subquestão deve ser específica o bastante para que se possa definir como obter a informação que a responde.
+
+Da pergunta chega-se à informação necessária. Aqui está a distinção que o manual faz com um exemplo simples, e que é muito cobrada: informação requerida e fonte de informação são duas coisas distintas. Se a equipe quer saber a frequência das reuniões de um conselho, a informação requerida são as datas em que as reuniões ocorreram; a fonte de informação são as atas. A informação requerida responde à pergunta o que preciso saber; a fonte responde à pergunta onde vou encontrar isso.
+
+Para cada pergunta, convém definir a informação com precisão: qual a variável, qual a unidade de análise, qual a população, qual o período, qual o recorte territorial e qual o nível de detalhe. Saber se as filas da perícia diminuíram exige definir o que é fila, se o tempo entre o agendamento e o atendimento ou o número de pessoas aguardando, medido onde, em que meses, com que comparação. Duas pessoas que discordam sobre se as filas diminuíram muitas vezes estão medindo coisas diferentes.
+
+A mesma lógica aparece na matriz de planejamento do manual, que, para cada questão, registra as informações requeridas, as fontes de informação, as técnicas de coleta e de análise, as limitações e o que a análise vai permitir dizer. Esta última coluna obriga a equipe a antecipar, antes de coletar qualquer dado, que tipo de conclusão será possível. Se a resposta esperada não resolve o problema, a pergunta está mal formulada.
+
+Por fim, a pergunta não deve mudar a todo momento. O manual reconhece que, à medida que se aprende sobre o objeto, pode ser necessário ajustar as questões, mas adverte que mudá-las com frequência, especialmente durante a execução, pode gerar dúvidas sobre o profissionalismo, a objetividade e a razoabilidade do trabalho. Pergunta que se ajusta para caber na resposta encontrada é sintoma de viés.
+
+
+BLOCO DOIS: FONTES DOCUMENTAIS, ADMINISTRATIVAS, ESTATÍSTICAS E DE PARTICIPAÇÃO SOCIAL
+
+A distinção entre fonte primária e secundária, a independência entre fontes e a leitura lateral foram vistas no item dois ponto dois ponto cinco, e os dados abertos e a transparência ativa, nos itens dois ponto dois ponto um e dois ponto dois ponto quatro. Aqui entram os quatro tipos de fonte que o edital nomeia, o que cada um mostra bem, o que cada um tende a esconder e as regras que limitam o seu uso.
+
+A Lei de Acesso à Informação, a Lei doze mil quinhentos e vinte e sete, de dois mil e onze, oferece o vocabulário de base no artigo quarto. Informação são dados, processados ou não, que podem ser utilizados para produção e transmissão de conhecimento, contidos em qualquer meio, suporte ou formato. Documento é a unidade de registro de informações, qualquer que seja o suporte ou formato. A diferença é útil: o documento é o recipiente, a informação é o conteúdo.
+
+As fontes documentais são os registros formais produzidos pela própria atividade que se quer conhecer: normas, editais, contratos, processos administrativos, atas, pareceres, relatórios de gestão, correspondências oficiais. Elas mostram bem o que foi decidido, por quem, quando e com que fundamento. A sua limitação típica é a distância entre o formal e o real: o contrato diz o que deveria ser entregue, mas não o que foi entregue; a ata registra o que se decidiu, mas pode omitir o que se discutiu; o relatório de gestão é escrito por quem é avaliado. Por isso o documento costuma ser confrontado com a observação direta, com os registros de execução e com o relato de quem estava lá.
+
+As fontes administrativas são os registros produzidos pela operação cotidiana do Estado: cadastros de beneficiários, folhas de pagamento, sistemas de execução orçamentária e financeira, registros de compras, bases de empregos formais, de nascimentos e óbitos, de matrículas escolares e de atendimentos de saúde. A Constituição as menciona no artigo trinta e sete, parágrafo terceiro, inciso dois, ao tratar do acesso dos usuários a registros administrativos.
+
+Os registros administrativos têm vantagens importantes. Costumam cobrar toda a população atendida, e não uma amostra; têm alto nível de detalhe, muitas vezes por pessoa e por transação; são atualizados continuamente; e têm custo adicional baixo, porque já são produzidos. São a matéria-prima do cruzamento de bases em que o controle se apoia. Mas têm limitações próprias. Foram produzidos para operar, e não para pesquisar, e por isso registram o que interessa à operação: o cadastro de um benefício conhece quem o pediu, mas não quem tinha direito e não pediu. A cobertura é a do serviço, e não a da população. As regras de registro mudam com o tempo, quebrando séries históricas. E a qualidade depende de quem alimenta o sistema: campos preenchidos com valores padrão, datas fictícias ou erros de digitação são comuns.
+
+As fontes estatísticas são as pesquisas e os levantamentos produzidos com finalidade estatística, em especial pelo Instituto Brasileiro de Geografia e Estatística: o Censo Demográfico, a Pesquisa Nacional por Amostra de Domicílios Contínua, as pesquisas de orçamentos familiares, entre outras. Elas são desenhadas para representar a população inteira, e não só quem procura o serviço; seguem métodos documentados; e permitem comparações no tempo e entre territórios. Por isso são a fonte adequada para dimensionar um problema na sociedade. As limitações são o menor nível de detalhe, porque a amostra não permite descer a qualquer município ou grupo; a margem de erro das estimativas amostrais; a periodicidade, que pode deixar a informação desatualizada; e a impossibilidade de identificar pessoas.
+
+Esta última limitação é também uma garantia legal. A Lei cinco mil quinhentos e trinta e quatro, de mil novecentos e sessenta e oito, obriga toda pessoa natural ou jurídica a prestar as informações solicitadas pelo Instituto Brasileiro de Geografia e Estatística para a execução do plano nacional de estatística. Em contrapartida, o parágrafo único do artigo primeiro diz que as informações terão caráter sigiloso, serão usadas exclusivamente para fins estatísticos e não poderão ser objeto de certidão, e, em hipótese alguma, servirão de prova em processo administrativo, fiscal ou judicial, excetuado o que resultar de infração à própria lei. O sigilo estatístico é a condição para que as pessoas respondam com franqueza. Um órgão de controle não pode usar a resposta individual de alguém ao censo para provar que ele omitiu renda em um cadastro.
+
+As fontes de participação social são as manifestações e contribuições da própria sociedade: manifestações de ouvidoria, como reclamações, denúncias, sugestões e elogios; contribuições a consultas públicas; registros de audiências públicas; deliberações de conselhos de políticas públicas e de conselhos de usuários; pesquisas de satisfação. A Lei treze mil quatrocentos e sessenta, de dois mil e dezessete, obriga os órgãos a avaliar os serviços prestados quanto à satisfação do usuário, à qualidade do atendimento, ao cumprimento dos compromissos e prazos, à quantidade de manifestações de usuários e às medidas adotadas para a melhoria, pelo artigo vinte e três. A avaliação será feita por pesquisa de satisfação, no mínimo a cada um ano, ou por qualquer outro meio que garanta significância estatística aos resultados, e o resultado será integralmente publicado no sítio do órgão, incluindo o ranking das entidades com maior incidência de reclamações.
+
+As fontes de participação revelam o que os registros oficiais não captam: a experiência de quem usa o serviço, problemas que não geram registro, prioridades e percepções. São muitas vezes o primeiro sinal de que algo vai mal. A sua limitação é a autosseleção: quem reclama, participa de audiência ou responde a uma consulta não é uma amostra da população, e sim quem teve motivo, tempo, informação e acesso para se manifestar. Um aumento de reclamações pode indicar piora do serviço, mas também maior divulgação do canal. A distinção entre indicadores de percepção, de experiência e de denúncias será retomada no item dois ponto quatro ponto dois.
+
+A conclusão prática é que nenhum tipo de fonte é superior em abstrato. A fonte adequada depende da pergunta. Para saber quantas pessoas pobres existem em um estado, a fonte é estatística. Para saber quantas recebem um benefício, administrativa. Para saber se o benefício foi pago conforme a regra, documental e administrativa. Para saber como os beneficiários percebem o atendimento, de participação, de preferência com pesquisa de satisfação que tenha significância estatística. E as perguntas mais importantes costumam exigir mais de um tipo.
+
+Exemplo prático. Uma equipe quer avaliar se um programa de fornecimento de cisternas está chegando às famílias rurais que mais precisam. A pergunta normativa é se as cisternas foram entregues às famílias que atendem aos critérios do programa; a avaliativa, se as famílias atendidas passaram a ter mais acesso à água do que famílias semelhantes não atendidas. A equipe usa fontes documentais, as normas do programa e os termos de entrega, para fixar o critério e verificar a formalização; fontes administrativas, o cadastro de famílias de baixa renda e a base de entregas, para cruzar quem recebeu com quem atendia aos critérios; fontes estatísticas, a pesquisa domiciliar e o censo agropecuário, para estimar quantas famílias rurais sem acesso à água existem em cada região e comparar com a distribuição das entregas; e fontes de participação, as manifestações à ouvidoria e entrevistas com associações locais, que revelam cisternas entregues sem as calhas necessárias para captar a chuva. Nenhuma das quatro, sozinha, responderia à pergunta.
+
+
+BLOCO TRÊS: DADO, EVIDÊNCIA, INTERPRETAÇÃO E JUÍZO DE VALOR
+
+A distinção entre fato, alegação e interpretação na comunicação pública, e os atributos da evidência de auditoria, suficiente, confiável, relevante e útil, foram vistos no item dois ponto dois ponto cinco. Aqui entram as quatro camadas que o edital distingue, como elas se relacionam e o erro de apresentar uma camada como se fosse outra. A suficiência e a adequação da evidência para sustentar uma conclusão de auditoria serão aprofundadas no item dois ponto cinco ponto três.
+
+Dado é o registro de uma observação, em estado bruto ou pouco processado: um valor, uma data, uma categoria, um texto. O pagamento de mil e duzentos reais em quinze de março a determinado fornecedor é um dado. A data de uma reunião, o número de atendimentos em um mês, a resposta de uma pessoa a um questionário são dados. O dado, sozinho, não diz nada sobre a pergunta: ele precisa ser organizado, contextualizado e relacionado a alguma questão. A Lei de Acesso à Informação, como visto, define informação como dados, processados ou não, que podem ser utilizados para produção de conhecimento; a informação é o dado com contexto.
+
+Evidência é a informação que, relacionada a uma pergunta ou a uma afirmação, a sustenta ou a contradiz. A evidência não é uma propriedade do dado, mas da relação entre o dado e a questão. O mesmo registro de pagamento pode ser evidência decisiva para a pergunta sobre se houve pagamento antes da entrega, e irrelevante para a pergunta sobre se o preço foi adequado. Por isso não faz sentido dizer que uma base de dados é evidência em abstrato: ela pode conter evidências para certas perguntas, e nenhuma para outras.
+
+A evidência também tem graus. Ela pode ser forte ou fraca, direta ou indireta, convergente ou isolada. A nota fiscal com data anterior ao termo de recebimento é evidência direta de pagamento antecipado. O relato de um servidor de que pagamentos eram antecipados é evidência indireta, que ganha força se corroborada. A palavra evidência, portanto, não significa prova cabal; significa elemento que pesa em favor ou contra uma afirmação.
+
+Interpretação é a atribuição de significado à evidência: o que ela indica, o que provavelmente explica, o que sugere. Dizer que os pagamentos antecipados indicam falha no controle de liquidação da despesa é interpretação. Ela é necessária, porque a evidência não fala por si, mas pode ser contestada com outra interpretação compatível com os mesmos dados: os pagamentos antecipados poderiam indicar, por exemplo, uma cláusula contratual de adiantamento que a equipe não conhecia. Uma boa interpretação considera explicações alternativas e indica o seu grau de incerteza.
+
+Juízo de valor é a avaliação de algo como bom ou ruim, adequado ou inadequado, desejável ou indesejável, aceitável ou inaceitável. Diz respeito ao que deveria ser, e não ao que é. Dizer que o controle de liquidação é inaceitável, ou que a gestão foi negligente, ou que o programa é um desperdício são juízos de valor. O juízo de valor não é ilegítimo: decisões públicas sempre envolvem valores, e o controle precisa dizer se algo está adequado. Mas ele depende de um critério, que precisa estar explícito: inaceitável em relação a qual norma, padrão, meta ou referência?
+
+As quatro camadas se encadeiam. O dado, relacionado a uma pergunta, torna-se evidência; a evidência, interpretada, ganha significado; o significado, confrontado com um critério, permite um juízo. Cada passo acrescenta algo que não estava no passo anterior, e cada um pode ser contestado em um ponto diferente. Quem contesta o dado diz que o registro está errado. Quem contesta a evidência diz que o dado não responde à pergunta. Quem contesta a interpretação oferece outra explicação. Quem contesta o juízo questiona o critério ou o peso dado a ele.
+
+A distinção tem consequências práticas. A primeira é na redação. Um relatório que mistura as camadas impede o leitor de distinguir o que foi constatado do que foi concluído e do que foi avaliado. A boa redação marca cada camada: o dado com precisão e fonte; a evidência com a relação explícita entre o dado e a questão; a interpretação com verbos de grau, como indica, sugere ou é compatível com; e o juízo com o critério que o fundamenta.
+
+A segunda é na contestação. Separar as camadas permite que a pessoa avaliada concorde com os dados e discorde da interpretação, ou aceite a interpretação e discorde do critério, o que torna o debate produtivo. Quando tudo vem misturado, a discussão vira disputa sobre tudo.
+
+A terceira é no peso das conclusões. Um juízo de valor apresentado como dado ganha uma autoridade que não tem. Dizer que o desperdício foi de dez milhões de reais parece um dado, mas embute um juízo: o que se mediu talvez seja a diferença entre o preço pago e uma referência, e chamá-la de desperdício pressupõe que a referência era alcançável e que a diferença não tinha justificativa. A forma correta separa: a diferença entre o preço pago e a mediana de referência foi de dez milhões de reais; a equipe não encontrou justificativa para ela nos autos; o critério adotado considera inadequado o preço acima da mediana sem justificativa.
+
+
+BLOCO QUATRO: VERIFICAÇÃO DE ORIGEM E CONFRONTO DE FONTES
+
+A leitura lateral, a corroboração por fontes independentes e o cuidado com o contexto foram vistos no item dois ponto dois ponto cinco, e a cadeia de documentos de uma prova emprestada, no dois ponto três ponto dois. Aqui entram os conceitos legais de autenticidade, integridade e primariedade, os meios de verificar a origem de documentos e dados eletrônicos, e as técnicas para confrontar fontes que divergem. A rastreabilidade e a comunicação proporcional dos resultados serão tratadas no item dois ponto quatro ponto quatro.
+
+Verificar a origem é responder a três perguntas. Quem produziu esta informação, e quando? Ela chegou até mim sem alterações? E ela está no nível de detalhe em que foi coletada, ou é uma versão já resumida ou tratada por alguém?
+
+A Lei de Acesso à Informação dá nome a essas três qualidades no artigo quarto. Autenticidade é a qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema. Integridade é a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino. E primariedade é a qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações. As três se complementam: uma planilha pode ser autêntica, porque veio de fato do órgão, e íntegra, porque não foi alterada no caminho, mas não primária, porque é um resumo de uma base maior, com agregações e exclusões que o usuário não conhece.
+
+Para documentos eletrônicos, a lei oferece instrumentos de verificação. A Medida Provisória dois mil e duzentos dois, de dois mil e um, instituiu a Infraestrutura de Chaves Públicas Brasileira, a ICP Brasil, para garantir a autenticidade, a integridade e a validade jurídica de documentos em forma eletrônica. O parágrafo primeiro do artigo dez diz que as declarações constantes dos documentos em forma eletrônica produzidos com a utilização de processo de certificação disponibilizado pela ICP Brasil presumem-se verdadeiros em relação aos signatários. E o parágrafo segundo diz que isso não obsta a utilização de outro meio de comprovação da autoria e integridade de documentos em forma eletrônica, inclusive os que utilizem certificados não emitidos pela ICP Brasil, desde que admitido pelas partes como válido ou aceito pela pessoa a quem for oposto o documento.
+
+A Lei catorze mil e sessenta e três, de dois mil e vinte, classifica as assinaturas eletrônicas em três tipos, no artigo quarto, em níveis crescentes de confiabilidade. A assinatura simples permite identificar o seu signatário e anexa ou associa dados a outros dados em formato eletrônico do signatário. A assinatura avançada utiliza certificados não emitidos pela ICP Brasil ou outro meio de comprovação da autoria e da integridade aceito pelas partes, e está associada ao signatário de maneira unívoca, utiliza dados que o signatário pode operar com elevado nível de confiança sob o seu controle exclusivo e está relacionada aos dados a ela associados de tal modo que qualquer modificação posterior é detectável. E a assinatura qualificada é a que utiliza certificado digital da ICP Brasil, sendo o nível mais elevado de confiabilidade. A qualificada é obrigatória, entre outros casos, nos atos assinados por chefes de Poder e por ministros de Estado.
+
+A verificação da origem de dados tem uma versão mais rigorosa no processo penal: a cadeia de custódia. O Código de Processo Penal, desde a Lei treze mil novecentos e sessenta e quatro, de dois mil e dezenove, a define, no artigo cento e cinquenta e oito a, como o conjunto de todos os procedimentos utilizados para manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e manuseio a partir de seu reconhecimento até o descarte. O artigo cento e cinquenta e oito bê lista dez etapas: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. A lógica serve como referência para o trabalho de controle com dados: registrar de onde veio a extração, quem a fez, quando, com que consulta, e preservar uma cópia original intocada, separada da cópia de trabalho. Se a conclusão depender de um arquivo, deve ser possível demonstrar que ele é o mesmo que foi extraído.
+
+Na prática, verificar a origem de uma informação envolve alguns passos. Identificar a fonte original, e não a reprodução: a notícia que cita um relatório não é o relatório. Conferir a data de produção e a data de extração, porque bases administrativas mudam. Ler a documentação da base, os metadados e o dicionário de dados, para saber o que cada campo significa e quais registros foram excluídos. E, quando possível, obter os dados diretamente do sistema de origem, em vez de planilhas intermediárias.
+
+Confrontar fontes é comparar o que diferentes fontes dizem sobre o mesmo fato. O Manual de Auditoria Operacional chama de triangulação a técnica de usar diferentes métodos de pesquisa ou de coleta para estudar a mesma questão, com o objetivo de fortalecer as conclusões, e descreve quatro formas: coletar dados de diferentes fontes sobre a mesma questão; empregar diferentes entrevistadores e pesquisadores para evitar vieses na coleta; usar múltiplos métodos de pesquisa para estudar a mesma questão; e usar teorias diferentes para interpretar os dados.
+
+Quando as fontes convergem, a conclusão se fortalece. Quando divergem, a divergência não é um problema a esconder, mas uma informação a explicar. As causas mais comuns de divergência entre fontes são previsíveis. Definições diferentes: uma base conta pessoas, outra conta benefícios, e a mesma pessoa pode ter dois. Períodos diferentes: uma fecha no ano civil, outra no ano letivo. Coberturas diferentes: o registro administrativo cobre os atendidos, a pesquisa estatística cobre a população. Momentos de extração diferentes: a base foi corrigida entre uma consulta e outra. E, por fim, erro ou manipulação em uma das fontes. Só depois de afastar as quatro primeiras causas é que se justifica concluir pela quinta.
+
+Para documentos, o confronto típico é entre o que está formalizado e o que está registrado em outra fonte independente: o termo de recebimento com o registro de entrada no almoxarifado; o atestado de frequência com o registro de acesso ao prédio; a medição do contrato com a fotografia datada da obra. O valor do confronto está justamente na independência: duas fontes produzidas pela mesma pessoa, ou copiadas uma da outra, não se confirmam mutuamente.
+
+O manual registra, ainda, uma regra que vale para qualquer trabalho com dados de terceiros: ao utilizar dados existentes, é preciso avaliar a sua confiabilidade, atualidade e consistência, e qualquer problema relativo à sua utilização e às suas limitações deve constar como ressalva às conclusões. A limitação conhecida e não declarada transforma uma conclusão frágil em uma conclusão aparentemente firme.
+
+Exemplo prático. Uma equipe recebe de um ministério uma planilha com a lista de mil e quinhentos municípios que teriam recebido equipamentos de um programa, e precisa verificar as entregas. Primeiro, verifica a origem: pede ao ministério a extração diretamente do sistema de gestão do programa, com data, consulta utilizada e documentação dos campos, e descobre que a planilha original havia sido montada manualmente a partir de relatórios regionais. A extração do sistema traz mil quatrocentos e vinte municípios. Em seguida, confronta fontes: cruza a base do sistema com as notas fiscais de transporte e com os termos de recebimento assinados pelas prefeituras. As divergências são classificadas: trinta municípios aparecem duas vezes na planilha manual, por grafias diferentes do nome; cinquenta tiveram a entrega registrada no sistema, mas o termo de recebimento ainda não foi digitalizado; e doze têm termo de recebimento assinado, mas nenhuma nota fiscal de transporte que justifique a chegada do equipamento. Só estes doze passam a ser objeto de verificação aprofundada, com visita ou fotografia georreferenciada. O relatório registra a limitação: a planilha inicial não era primária, e as conclusões se baseiam na extração do sistema.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. Em um trabalho de avaliação, se a equipe deseja conhecer a frequência das reuniões de um conselho, as datas das reuniões constituem a informação requerida, e as atas, a fonte de informação.
+
+Gabarito: certo. É o exemplo do Manual de Auditoria Operacional do Tribunal de Contas da União.
+
+Item dois. A pergunta em que medida os efeitos observados na renda dos beneficiários podem ser atribuídos ao programa é uma questão descritiva.
+
+Gabarito: errado. É questão avaliativa, que busca saber que diferença a intervenção fez.
+
+Item três. Questões normativas comparam a situação existente com aquela estabelecida em norma, padrão ou meta, e exigem a definição de um critério.
+
+Gabarito: certo. Elas tratam do que deveria ser.
+
+Item quatro. Os registros administrativos de um programa social são a fonte mais adequada para estimar quantas pessoas que atendem aos critérios do programa deixaram de procurá-lo.
+
+Gabarito: errado. O registro administrativo cobre quem foi atendido; a estimativa da população elegível exige, em regra, fontes estatísticas.
+
+Item cinco. As informações prestadas ao Instituto Brasileiro de Geografia e Estatística para fins estatísticos têm caráter sigiloso e não servem de prova em processo administrativo, fiscal ou judicial, ressalvadas as infrações à própria lei.
+
+Gabarito: certo. Artigo primeiro, parágrafo único, da Lei cinco mil quinhentos e trinta e quatro.
+
+Item seis. Pela Lei treze mil quatrocentos e sessenta, a avaliação dos serviços públicos pelos usuários deve ser feita por pesquisa de satisfação, no mínimo a cada um ano, ou por outro meio que garanta significância estatística aos resultados.
+
+Gabarito: certo. Artigo vinte e três, parágrafo primeiro.
+
+Item sete. A afirmação a gestão do contrato foi negligente, por permitir pagamentos antes do recebimento dos serviços, é um dado extraído do sistema de execução financeira.
+
+Gabarito: errado. O sistema registra as datas dos pagamentos; a negligência é juízo de valor, que depende de critério.
+
+Item oito. Uma mesma informação pode constituir evidência relevante para uma questão de auditoria e ser irrelevante para outra.
+
+Gabarito: certo. A evidência é a relação entre a informação e a pergunta.
+
+Item nove. Segundo a Lei de Acesso à Informação, a integridade é a qualidade da informação coletada na fonte, com o máximo de detalhamento possível.
+
+Gabarito: errado. Essa é a primariedade; integridade é a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino.
+
+Item dez. A autoria e a integridade de documentos eletrônicos só podem ser comprovadas por certificado emitido pela ICP Brasil, sendo vedado qualquer outro meio, ainda que aceito pelas partes.
+
+Gabarito: errado. O parágrafo segundo do artigo dez da Medida Provisória dois mil e duzentos dois admite outros meios, desde que admitidos pelas partes ou aceitos pela pessoa a quem o documento for oposto.
+
+Item onze. A triangulação pode ser feita pela coleta de dados de diferentes fontes, pelo uso de diferentes pesquisadores, de múltiplos métodos ou de diferentes teorias de interpretação.
+
+Gabarito: certo. São as quatro formas descritas no Manual de Auditoria Operacional.
+
+Item doze. Constatada divergência entre o número de beneficiários registrado em duas bases federais, deve-se concluir de imediato pela ocorrência de fraude no cadastro de uma delas.
+
+Gabarito: errado. Diferenças de definição, período, cobertura e momento de extração devem ser afastadas antes de se concluir por erro ou fraude.

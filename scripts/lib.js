@@ -1,0 +1,154 @@
+// Funções comuns aos scripts: leitura dos concursos e geração dos catálogos.
+//
+// Estrutura de um concurso:
+//   concursos/<concurso>/concurso.json        dados do concurso (escrito à mão)
+//   concursos/<concurso>/conteudo.md          tópicos do edital ("# 1", "## 1.1", "### 1.1.1"), dão os títulos
+//   concursos/<concurso>/aulas/<id>/roteiro.txt
+//   concursos/<concurso>/aulas/<id>/resumo.md
+//   concursos/<concurso>/aulas/<id>/audio.mp3  fora do git: vai para a release "aulas-<concurso>" como <id>.mp3
+//   concursos/<concurso>/catalogo.json         gerado
+//
+// O id da aula é o item do edital, com "-p<N>" quando a aula tem partes: "1.1.1", "1.4.1-p2".
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+export const RAIZ = resolve(fileURLToPath(import.meta.url), "../..");
+export const PASTA_CONCURSOS = join(RAIZ, "concursos");
+export const REPOSITORIO = "jooemanoel/aulas-conteudo";
+export const URL_PAGES = "https://jooemanoel.github.io/aulas-conteudo/";
+
+export const tagDoConcurso = (concurso) => `aulas-${concurso}`;
+export const urlAudios = (concurso) => `https://github.com/${REPOSITORIO}/releases/download/${tagDoConcurso(concurso)}/`;
+
+export const ID_AULA = /^(\d+\.\d+\.\d+)(?:-p(\d+))?$/;
+
+// Siglas que continuam em maiúsculas quando um título todo em maiúsculas é convertido.
+const SIGLAS = ["CGU", "TCU", "SFC", "AFFC", "SQL", "LGPD", "SUS"];
+
+/** "ESTADO, DEMOCRACIA E CIÊNCIA POLÍTICA:" → "Estado, democracia e ciência política" */
+export function frase(texto) {
+  // "CONHECIMENTOS ESPECÍFICOS - CARGO 4: ..." fica só com a parte antes do traço.
+  const t = texto.split(/\s[-–]\s/)[0].trim().replace(/[:.]+$/, "").trim();
+  let minusculo = t;
+  if (t === t.toUpperCase()) {
+    minusculo = t.toLocaleLowerCase("pt-BR");
+    for (const s of SIGLAS) minusculo = minusculo.replace(new RegExp(`\\b${s.toLowerCase()}\\b`, "g"), s);
+  }
+  return minusculo.charAt(0).toLocaleUpperCase("pt-BR") + minusculo.slice(1);
+}
+
+/** Lê "# 1 ...", "## 1.1 ..." e "### 1.1.1 ..." do conteudo.md: { "1": "...", "1.1": "...", "1.1.1": "..." } */
+export function lerTitulos(markdown) {
+  const titulos = {};
+  for (const linha of markdown.split(/\r?\n/)) {
+    const m = /^#{1,3}\s+(\d+(?:\.\d+){0,2})\s+(.+)$/.exec(linha);
+    if (m) titulos[m[1]] = frase(m[2]);
+  }
+  return titulos;
+}
+
+/** Título da primeira linha do roteiro ("AULA. ITEM ... DO EDITAL: TEMA. PARTE ..."), se houver. */
+export function tituloDoRoteiro(texto) {
+  const m = /DO EDITAL:\s*(.+)/.exec(texto.split(/\r?\n/)[0] ?? "");
+  return m ? frase(m[1].replace(/\.\s*PARTE .*$/i, "")) : null;
+}
+
+/** "1.4.1-p2" → { item: "1.4.1", parte: 2 }; null se não for um id de aula. */
+export function lerId(id) {
+  const m = ID_AULA.exec(id);
+  return m ? { item: m[1], parte: m[2] ? Number(m[2]) : null } : null;
+}
+
+/** Ordena "1.10.2" depois de "1.9.1" e as partes em sequência. */
+export function comparar(a, b) {
+  const pa = a.item.split(".").map(Number);
+  const pb = b.item.split(".").map(Number);
+  for (let i = 0; i < 3; i++) if (pa[i] !== pb[i]) return pa[i] - pb[i];
+  return (a.parte ?? 0) - (b.parte ?? 0);
+}
+
+/** sha256 do arquivo em hexadecimal. */
+export function sha256(caminho) {
+  return createHash("sha256").update(readFileSync(caminho)).digest("hex");
+}
+
+/** Hash curto usado para furar o cache do Pages (?v=...). */
+const hashCurto = (caminho) => sha256(caminho).slice(0, 12);
+
+const lerJSON = (caminho, padrao) => (existsSync(caminho) ? JSON.parse(readFileSync(caminho, "utf8")) : padrao);
+
+/** Ids dos concursos (pastas com concurso.json), em ordem alfabética. */
+export function listarConcursos(pasta = PASTA_CONCURSOS) {
+  if (!existsSync(pasta)) return [];
+  return readdirSync(pasta)
+    .filter((nome) => existsSync(join(pasta, nome, "concurso.json")))
+    .sort();
+}
+
+/**
+ * Gera o catálogo de um concurso.
+ * O MP3 fica fora do git: sem o arquivo local, mantém o que o catálogo anterior dizia
+ * (assim um clone novo, sem os áudios, não apaga os áudios do catálogo).
+ */
+export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
+  const dados = lerJSON(join(pastaConcurso, "concurso.json"));
+  const concurso = dados.id;
+  const conteudo = join(pastaConcurso, "conteudo.md");
+  const titulos = existsSync(conteudo) ? lerTitulos(readFileSync(conteudo, "utf8")) : {};
+  const anterior = new Map((lerJSON(join(pastaConcurso, "catalogo.json"), { aulas: [] }).aulas ?? []).map((a) => [a.id, a]));
+
+  const pastaAulas = join(pastaConcurso, "aulas");
+  const aulas = [];
+  for (const id of existsSync(pastaAulas) ? readdirSync(pastaAulas) : []) {
+    const info = lerId(id);
+    const roteiro = join(pastaAulas, id, "roteiro.txt");
+    if (!info || !existsSync(roteiro)) continue;
+    const resumo = join(pastaAulas, id, "resumo.md");
+    const mp3 = join(pastaAulas, id, "audio.mp3");
+    const [modulo, secao] = [info.item.split(".")[0], info.item.split(".").slice(0, 2).join(".")];
+
+    let audio = { mp3: null, mp3Bytes: 0, mp3Hash: null };
+    if (existsSync(mp3)) audio = { mp3: `${id}.mp3`, mp3Bytes: statSync(mp3).size, mp3Hash: hashCurto(mp3) };
+    else if (anterior.get(id)?.mp3) ({ mp3: audio.mp3, mp3Bytes: audio.mp3Bytes, mp3Hash: audio.mp3Hash } = anterior.get(id));
+
+    aulas.push({
+      id,
+      item: info.item,
+      parte: info.parte,
+      titulo: titulos[info.item] ?? tituloDoRoteiro(readFileSync(roteiro, "utf8")) ?? `Item ${info.item}`,
+      modulo,
+      secao,
+      roteiro: `aulas/${id}/roteiro.txt`,
+      roteiroHash: hashCurto(roteiro),
+      resumo: existsSync(resumo) ? `aulas/${id}/resumo.md` : null,
+      resumoHash: existsSync(resumo) ? hashCurto(resumo) : null,
+      ...audio,
+    });
+  }
+  aulas.sort(comparar);
+  const usados = new Set(aulas.flatMap((a) => [a.modulo, a.secao]));
+  // "1" < "1.1" < "1.2" < "1.10" < "2"
+  const ordenar = (a, b) => a.localeCompare(b, "en", { numeric: true });
+  const grupos = Object.fromEntries([...usados].sort(ordenar).map((k) => [k, titulos[k] ?? `Item ${k}`]));
+
+  const catalogo = { concurso, versao: agora.toISOString(), audios: urlAudios(concurso), grupos, aulas };
+  // A versão só muda quando o conteúdo muda: o app compara versões para saber se há novidade.
+  const antigo = lerJSON(join(pastaConcurso, "catalogo.json"), null);
+  if (antigo && JSON.stringify({ ...antigo, versao: "" }) === JSON.stringify({ ...catalogo, versao: "" })) catalogo.versao = antigo.versao;
+  return catalogo;
+}
+
+/** Lista de concursos publicada em concursos.json. */
+export function gerarIndice(catalogos, { agora = new Date() } = {}) {
+  const concursos = catalogos.map(({ dados, catalogo }) => ({
+    ...dados,
+    catalogo: `concursos/${dados.id}/catalogo.json`,
+    versao: catalogo.versao,
+    totalAulas: catalogo.aulas.length,
+  }));
+  const antigo = lerJSON(join(RAIZ, "concursos.json"), null);
+  const versao = antigo && JSON.stringify(antigo.concursos) === JSON.stringify(concursos) ? antigo.versao : agora.toISOString();
+  return { versao, concursos };
+}

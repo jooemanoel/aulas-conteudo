@@ -1,0 +1,254 @@
+AULA. ITEM TRÊS PONTO TRÊS PONTO DOIS DO EDITAL: SQL E DESEMPENHO
+
+
+ABERTURA
+
+Este é o item três ponto três ponto dois, SQL e desempenho. Ele tem quatro subitens, tratados em cinco blocos, porque o terceiro foi dividido em dois: definição e manipulação de dados, controle de acesso e transações; consultas com filtros, junções, agregações, subconsultas e expressões de tabela comuns; índices e planos de execução; valores nulos e duplicações; e diagnóstico de consultas e efeitos sobre o desempenho da aplicação. A banca costuma explorar a classificação dos comandos, a diferença entre excluir, truncar e descartar, a cláusula HAVING, as junções externas, o nulo nas comparações e nas agregações, a ordem das colunas nos índices compostos e a leitura dos planos de execução.
+
+
+BLOCO UM: DEFINIÇÃO E MANIPULAÇÃO DE DADOS, CONTROLE DE ACESSO E TRANSAÇÕES
+
+A linguagem SQL é padronizada pela norma ízo IEC nove mil e setenta e cinco, cuja edição mais recente é de dois mil e vinte e três. Essa edição acrescentou uma parte para consultas a grafos de propriedades, um tipo de dados JSON e funções como a do maior e a do menor valor de uma lista, todos como recursos opcionais. Cada banco implementa um dialeto, com extensões e omissões.
+
+Os comandos se dividem em grupos. Definição de dados, a DDL: criar, alterar e descartar objetos, como tabelas, índices, visões e sequências, com os comandos CREATE, ALTER e DROP. Manipulação de dados, a DML: inserir, atualizar e excluir, com INSERT, UPDATE e DELETE, e consultar, com SELECT, que alguns autores separam em um grupo próprio de consulta. Controle de dados, a DCL: conceder e revogar privilégios, com GRANT e revoke. E controle de transações: confirmar, desfazer e marcar pontos de salvamento, com commit, rollback e SAVEPOINT.
+
+Definição de dados.
+
+A tabela nasce com colunas, tipos e as restrições vistas no item três ponto três ponto um. A visão é uma consulta guardada com nome e consultada como se fosse tabela; serve para simplificar consultas e para restringir o que cada usuário enxerga. A visão materializada guarda o resultado, o que acelera consultas caras, mas precisa ser atualizada, e os dados envelhecem entre uma atualização e outra.
+
+Três comandos parecidos são par de troca certa. Excluir, o DELETE, remove linhas, com filtro opcional; sem a cláusula WHERE, remove todas. Ele registra cada linha, dispara os gatilhos de linha e pode ser desfeito. Truncar, o TRUNCATE, esvazia a tabela inteira de uma vez, sem filtro e muito mais rápido, e costuma ser classificado como definição de dados; no Postgres, pode ser desfeito dentro da transação, enquanto no Oracle e no MySQL confirma a transação implicitamente. E descartar, o DROP, remove a própria tabela, com estrutura, dados, índices e permissões.
+
+Manipulação de dados.
+
+A inserção aceita várias linhas em um só comando e também o resultado de uma consulta. A atualização e a exclusão sem cláusula WHERE atingem a tabela inteira, erro clássico que uma transação explícita permite desfazer antes da confirmação. O MERGE, do padrão, combina inserir, atualizar e excluir conforme a linha exista ou não na tabela de destino. O Postgres tem também a inserção com tratamento de conflito, que atualiza ou ignora a linha quando a chave já existe; é a base de cargas que podem ser repetidas sem duplicar, ligadas à idempotência vista no item três ponto dois ponto três. E a cláusula RETURNING devolve as linhas afetadas, sem consulta extra.
+
+Controle de acesso.
+
+O menor privilégio e o caso da aplicação conectada como administrador foram vistos no item três ponto dois ponto dois. Aqui entram os comandos. O GRANT concede privilégios sobre objetos: consultar, inserir, atualizar e excluir em uma tabela, referenciá-la em chave estrangeira, usar um esquema, executar uma função. O revoke retira. A cláusula de opção de concessão, WITH GRANT option, permite a quem recebe repassar o privilégio a outros. A revogação com cascata retira também as concessões repassadas, e a revogação com restrição falha se houver concessões dependentes.
+
+Os privilégios vão para papéis, e não para pessoas: cria-se, por exemplo, o papel de leitura de um módulo, concedem-se a ele os privilégios e atribui-se o papel aos usuários. O pseudopapel público representa todos os usuários. Desde a versão quinze, o Postgres deixou de permitir que qualquer usuário crie objetos no esquema público.
+
+Uma separação prática: o usuário das migrações, que cria e altera tabelas, não é o usuário da aplicação, que só manipula dados. Assim, uma injeção de SQL na aplicação não consegue descartar tabelas. Como as tabelas criadas depois precisam dos mesmos privilégios, usam-se os privilégios padrão, que valem para os objetos futuros do esquema.
+
+Para restringir linhas, o Postgres tem a segurança em nível de linha: políticas associadas à tabela filtram, em toda consulta, o que o usuário pode ver ou alterar, como só os processos da própria unidade. Os superusuários nunca se submetem às políticas, e o dono da tabela também não, a menos que a tabela seja configurada para forçá-las. Para restringir colunas, há privilégios por coluna e visões que expõem só as colunas permitidas. São as medidas técnicas contra acessos não autorizados que a Lei Geral de Proteção de Dados Pessoais, a Lei treze mil setecentos e nove, de dois mil e dezoito, exige no artigo quarenta e seis.
+
+Transações.
+
+Por padrão, a maioria dos clientes, inclusive o JDBC, trabalha em confirmação automática: cada comando é uma transação. A transação explícita começa com BEGIN, ou start TRANSACTION, e termina com commit ou rollback. O ponto de salvamento marca uma posição intermediária, e desfazer até ele descarta só o que veio depois, mantendo a transação. O nível de isolamento é definido no início da transação, com os níveis vistos no item três ponto um ponto três.
+
+No Postgres, um erro dentro de uma transação explícita a deixa em estado abortado: os comandos seguintes são recusados até o rollback, ou até o retorno a um ponto de salvamento anterior ao erro. Ferramentas de carga em lote usam pontos de salvamento para isolar a falha de uma linha sem perder a transação inteira.
+
+
+BLOCO DOIS: CONSULTAS COM FILTROS, JUNÇÕES, AGREGAÇÕES, SUBCONSULTAS E EXPRESSÕES DE TABELA COMUNS
+
+A consulta é escrita em uma ordem e avaliada em outra. A ordem lógica é: FROM, com as junções; WHERE; GROUP BY; HAVING; SELECT; DISTINCT; ORDER BY; e, por fim, o limite de linhas. Daí várias regras de prova. O WHERE não enxerga apelidos criados no SELECT nem funções de agregação, porque roda antes deles. O ORDER BY, que vem depois, pode usar os apelidos. E o HAVING filtra grupos já agregados.
+
+Filtros.
+
+O BETWEEN inclui os dois extremos do intervalo. No LIKE, o sinal de percentual representa qualquer sequência de caracteres, e o sublinhado, exatamente um caractere. O in compara com uma lista de valores. E, na combinação de condições, o END tem precedência sobre o OR. A condição situação aberta OR situação suspensa END valor acima de um milhão aplica o limite de valor só aos suspensos; para aplicá-lo aos dois, usam-se parênteses.
+
+Junções.
+
+A junção interna, INNER JOIN, devolve só os pares que satisfazem a condição. A externa à esquerda, LEFT JOIN, devolve todas as linhas da tabela da esquerda, com nulos nas colunas da direita quando não há correspondência; a externa à direita faz o inverso; e a completa, FULL JOIN, devolve todas as linhas dos dois lados. A junção cruzada, CROSS JOIN, é o produto cartesiano: cada linha de uma tabela com cada linha da outra. A autojunção liga a tabela a ela mesma, como o servidor ao seu chefe. E a junção natural liga automaticamente todas as colunas de mesmo nome, o que quebra em silêncio quando alguém acrescenta às duas tabelas uma coluna de nome igual, como a data de atualização.
+
+A armadilha das junções externas é o filtro. Em uma junção à esquerda entre órgãos e contratos, pôr na cláusula WHERE uma condição sobre o contrato, como o ano igual a dois mil e vinte e seis, elimina os órgãos sem contrato, porque, para eles, a coluna é nula e a comparação não é verdadeira. A junção externa vira, na prática, interna. Para manter todos os órgãos, a condição vai na cláusula da junção, o on.
+
+Duas perguntas aparecem sempre. Quais órgãos têm contrato: é a semijunção, com EXISTS ou in. Quais órgãos não têm contrato: é a antijunção, com NOT EXISTS ou com junção à esquerda filtrando a chave do contrato nula.
+
+Agregações.
+
+As funções de contagem, soma, média, mínimo e máximo resumem grupos de linhas. O GROUP BY define os grupos, e cada coluna do SELECT que não está dentro de uma agregação precisa estar no GROUP BY; o padrão admite também colunas que dependem funcionalmente da chave agrupada. O HAVING filtra grupos depois da agregação, como os órgãos com mais de dez contratos, enquanto o WHERE filtra linhas antes dela. Para contar ou somar com condição dentro do mesmo grupo, usa-se a cláusula de filtro da agregação, prevista no padrão, ou uma expressão keys dentro da soma. Totais e subtotais em uma só consulta vêm dos conjuntos de agrupamento e das opções ROLLUP e CUBE.
+
+As funções de janela, do padrão de dois mil e três, calculam sobre um conjunto de linhas relacionadas sem colapsar o resultado: cada linha continua presente. A cláusula OVER define a janela, com partição e ordenação. O número da linha numera sem empates. O rank dá a mesma posição aos empatados e pula as seguintes, como em um, um, três. O DENSE_RANK não pula: um, um, dois. As funções LAG e LEAD leem a linha anterior e a seguinte, e a soma com janela ordenada dá o acumulado. É assim que se obtém o maior contrato de cada órgão ou a variação de um mês para o outro.
+
+Subconsultas.
+
+A subconsulta escalar devolve um único valor e pode aparecer no SELECT ou em comparações; se devolver mais de uma linha, a consulta falha. A de lista alimenta o in. A tabela derivada fica no FROM, com um apelido, como uma tabela temporária. E a correlacionada referencia a consulta externa, como os contratos acima da média do próprio órgão; conceitualmente, é avaliada para cada linha de fora, embora o otimizador muitas vezes a transforme em junção.
+
+O EXISTS só verifica se a subconsulta devolve alguma linha; o que ela seleciona não importa. Nos quantificadores, maior que ANY é verdadeiro se o valor for maior que pelo menos um elemento, e maior que all, se for maior que todos. Com subconsulta vazia, o all é verdadeiro, e o ANY, falso.
+
+Expressões de tabela comuns.
+
+A cláusula WITH dá nome a uma consulta, que depois é usada como tabela. Ganha-se legibilidade, com uma etapa por vez, e reuso do mesmo resultado em vários pontos da consulta. No Postgres, desde a versão doze, a expressão usada uma só vez é incorporada à consulta principal e otimizada junto; antes, era sempre calculada à parte, o que às vezes impedia o uso de índices. A opção de materializar força o cálculo separado.
+
+A expressão recursiva, com WITH RECURSIVE, do padrão de mil novecentos e noventa e nove, tem uma parte âncora, que gera as linhas iniciais, e uma parte recursiva, que se junta ao resultado anterior até não gerar linhas novas, as duas ligadas por UNION. Serve a hierarquias e a grafos.
+
+Exemplo prático. Para somar os contratos de uma unidade e de todas as suas subordinadas, a âncora seleciona a unidade escolhida; a parte recursiva junta as unidades cuja unidade superior já está no resultado; e a consulta final soma os contratos de todas elas. Um ciclo nos dados, como uma unidade registrada como superior de si mesma, impede a recursão de terminar. A cláusula de detecção de ciclos do padrão e um limite de profundidade protegem contra isso.
+
+
+BLOCO TRÊS: ÍNDICES E PLANOS DE EXECUÇÃO
+
+Índices.
+
+Índice é uma estrutura auxiliar que leva às linhas sem ler a tabela inteira, como o índice remissivo de um livro. O tipo padrão é a árvore bê mais: balanceada, com as folhas ligadas em ordem. Atende igualdade, intervalos, ordenação e prefixos de texto, com custo de busca logarítmico. O índice de dispersão atende só igualdade. Os índices invertidos, como o GIN, servem a texto, listas e JSON. E o BRIN, que resume faixas de blocos, serve a tabelas enormes cuja ordem física acompanha a coluna, como a data de registro.
+
+No SQL Server e no motor InnoDB do MySQL, a tabela é organizada pelo índice agrupado, em geral a chave primária, e os índices secundários apontam para a chave desse índice. Só pode haver um índice agrupado por tabela, porque os dados só têm uma ordem física. No Postgres, a tabela não tem ordem, e todos os índices apontam para a posição física da linha.
+
+A ordem das colunas de um índice composto decide quais consultas ele atende. Um índice sobre órgão e data serve a filtros por órgão e a filtros por órgão e intervalo de datas, mas, em regra, não a filtros só por data, assim como uma lista telefônica ordenada por sobrenome e nome não ajuda a achar todos os Joões. A regra prática é pôr primeiro as colunas comparadas por igualdade e depois a de intervalo. Alguns bancos têm a varredura com salto, que usa o índice mesmo sem a primeira coluna quando ela tem poucos valores distintos; o Postgres a ganhou na versão dezoito, de setembro de dois mil e vinte e cinco.
+
+O índice de cobertura inclui todas as colunas de que a consulta precisa, e o banco responde só com o índice, sem visitar a tabela, na varredura somente no índice. No Postgres, colunas extras entram com a cláusula de inclusão.
+
+O índice só é aproveitado quando a condição compara a coluna tal como está guardada. Aplicar uma função à coluna impede o uso: filtrar pelo ano extraído da data, ou pelo nome convertido em maiúsculas, obriga a ler tudo. As saídas são reescrever a condição como intervalo, com a data maior ou igual ao primeiro dia do ano e menor que o primeiro dia do ano seguinte, ou criar um índice sobre a expressão. A conversão implícita de tipo tem o mesmo efeito, como comparar uma coluna de texto com um número. E há o curinga no início do LIKE, visto no item três ponto três ponto um.
+
+Seletividade é a fração das linhas que a condição devolve, e o índice compensa quando ela é pequena. Para uma condição que devolve metade da tabela, como situação ativa em um cadastro quase todo ativo, ler a tabela em sequência sai mais barato, e o otimizador ignora o índice, com razão. O índice parcial, que indexa só as linhas que atendem a uma condição, como os processos em aberto, fica pequeno e atende às consultas que repetem essa condição.
+
+Todo índice tem custo de escrita: cada inserção, cada atualização das colunas indexadas e cada exclusão mantêm também o índice, que ocupa espaço e memória. Índices nunca usados ou duplicados devem ser removidos. E um detalhe que a banca explora: o Postgres cria índice automaticamente para a chave primária e para as restrições de unicidade, mas não para a coluna de chave estrangeira. Sem esse índice, as junções pela chave e a exclusão do registro pai, que precisa verificar os filhos, leem a tabela filha inteira.
+
+O plano de execução.
+
+O otimizador baseado em custo estima, para cada alternativa, quantas linhas cada etapa produz e quanto ela custa, e escolhe o plano mais barato. As estimativas vêm das estatísticas de cada coluna: número de linhas, valores distintos, valores mais frequentes e histogramas, coletadas pelo comando ANALYZE e pela manutenção automática. Estatística velha, depois de uma carga grande, leva a planos ruins. E colunas correlacionadas, como município e unidade da federação, enganam a estimativa, porque o otimizador as supõe independentes; para isso existem as estatísticas estendidas.
+
+O comando EXPLAIN mostra o plano escolhido, com custos e linhas estimados, sem executar a consulta. Com a opção de analisar, ele executa de fato e mostra o tempo e as linhas reais de cada etapa; com a opção de buffers, mostra também quantas páginas vieram da memória e quantas do disco. Como executa, o EXPLAIN analisado de uma atualização ou exclusão altera os dados, e por isso é usado dentro de uma transação desfeita em seguida.
+
+Os métodos de acesso. A varredura sequencial lê a tabela inteira. A varredura de índice percorre o índice e busca cada linha na tabela. A varredura somente no índice dispensa a tabela. E a varredura por mapa de bits junta as posições encontradas em um ou mais índices e lê as páginas da tabela em ordem; serve à seletividade intermediária e à combinação de índices.
+
+Os algoritmos de junção. Laços aninhados: para cada linha do lado de fora, procuram-se as correspondentes do lado de dentro, de preferência por índice; é o melhor quando o lado de fora é pequeno. Junção por dispersão: monta-se uma tabela de dispersão com a entrada menor e percorre-se a maior; só serve a igualdade e é boa para volumes grandes sem índice. Junção por intercalação: percorrem-se em paralelo as duas entradas ordenadas pela chave; compensa quando elas já vêm ordenadas.
+
+Na leitura do plano, três sinais pedem atenção. Diferença grande entre linhas estimadas e reais, que indica estatística ruim e leva a escolhas erradas, como laços aninhados sobre milhares de linhas. Muitas linhas lidas e descartadas por filtro depois da varredura, sinal de índice ausente ou inadequado. E ordenações ou tabelas de dispersão que não cabem na memória de trabalho e vão para o disco.
+
+Planos de comandos preparados podem ser reaproveitados. No Postgres, as cinco primeiras execuções usam planos específicos para os valores recebidos; depois, o banco pode adotar um plano genérico, se ele não parecer pior. Quando a distribuição dos dados é muito desigual, como um órgão que concentra metade dos contratos, o plano bom para um valor é ruim para outro.
+
+
+BLOCO QUATRO: VALORES NULOS E DUPLICAÇÕES
+
+Valores nulos.
+
+O nulo representa ausência de valor: desconhecido ou não aplicável. Não é zero nem texto vazio. Comparações com nulo não dão verdadeiro nem falso: dão desconhecido. É a lógica de três valores. O WHERE só mantém as linhas em que a condição é verdadeira e, por isso, descarta as desconhecidas. Coluna igual a nulo nunca é verdadeiro, nem quando a coluna é nula; o teste é com é nulo e não é nulo, em inglês IS NULL e IS NOT NULL. O padrão tem ainda o operador é distinto de, que trata dois nulos como iguais na comparação.
+
+Na lógica de três valores, verdadeiro OR desconhecido dá verdadeiro, e falso END desconhecido dá falso; nas demais combinações com desconhecido, o resultado continua desconhecido, e a negação de desconhecido também.
+
+A armadilha clássica é o NOT in com nulo. Se a subconsulta devolve um único nulo, a condição valor NOT in lista nunca é verdadeira, e a consulta não devolve nenhuma linha, porque a comparação com o nulo dá desconhecido. O NOT EXISTS não tem esse problema e é a forma segura de antijunção.
+
+Nas agregações, os nulos são ignorados, com uma exceção: contar asterisco conta linhas, e contar uma coluna conta só os valores não nulos. A média ignora os nulos: é a soma dos valores preenchidos dividida pela quantidade de preenchidos. Trocar nulo por zero com o COALESCE antes da média muda o resultado, porque os zeros passam a contar. A soma de nenhum valor é nula, e não zero. E, em uma junção à esquerda entre órgãos e contratos, contar asterisco dá um para o órgão sem contrato, por causa da linha com nulos; o certo é contar a chave do contrato.
+
+Em expressões, o nulo se propaga: valor mais nulo é nulo, e concatenar com nulo dá nulo no padrão. O COALESCE devolve o primeiro argumento não nulo, e o NULLIF devolve nulo quando os dois argumentos são iguais, o que evita a divisão por zero. No Oracle, o texto vazio é tratado como nulo, diferença que quebra migrações entre bancos.
+
+Na ordenação, o lugar dos nulos varia: no Postgres e no Oracle, eles vêm por último na ordem crescente, como se fossem maiores; no MySQL e no SQL Server, vêm primeiro. As cláusulas de nulos primeiro e de nulos por último fixam o comportamento. No agrupamento, todos os nulos formam um único grupo.
+
+Na restrição de unicidade, o padrão considera os nulos distintos entre si, e várias linhas podem ter nulo na coluna única; o SQL Server é exceção e aceita um só. A edição de dois mil e vinte e três do padrão criou a opção de tratar os nulos como iguais na unicidade, que o Postgres oferece desde a versão quinze.
+
+Duplicações.
+
+Na teoria, a relação não tem linhas repetidas. Na prática, a tabela sem chave aceita repetições, e as consultas também as produzem. As fontes de duplicação são três.
+
+A primeira é a falta de restrição. Sem chave de negócio protegida por unicidade, a corrida entre requisições e o reprocessamento de cargas gravam o mesmo fato duas vezes, como visto no item três ponto três ponto um.
+
+A segunda são as operações de conjunto. O UNION junta resultados e elimina os repetidos, o que exige ordenar ou montar uma tabela de dispersão; o UNION ALL junta sem eliminar e é mais barato. Usar UNION com conjuntos que não se sobrepõem paga um custo à toa; usar UNION ALL quando podem se sobrepor duplica. O INTERSECT devolve o que está nos dois resultados, e o EXCEPT, chamado MINUS no Oracle, o que está no primeiro e não no segundo.
+
+A terceira, a mais traiçoeira, é a multiplicação nas junções. Juntar contratos e pagamentos, em relação um para muitos, e somar o valor do contrato soma o mesmo contrato uma vez para cada pagamento. O total sai inflado, sem nenhum erro aparente. A correção é agregar cada lado no seu nível antes de juntar: somar os pagamentos por contrato em uma subconsulta ou expressão de tabela comum e só então ligar ao contrato.
+
+Acrescentar DISTINCT para sumir com repetições que não deveriam existir é sintoma de junção errada, e não correção. Além de esconder o defeito, custa uma ordenação ou uma tabela de dispersão sobre todo o resultado.
+
+Para encontrar duplicados, agrupa-se pela chave de negócio e filtra-se com HAVING contagem maior que um. Para remover mantendo um de cada grupo, numera-se cada grupo com o número da linha, ordenado pelo critério de preferência, como o registro mais antigo, e excluem-se os de número maior que um. Antes de comparar, normalizam-se os valores, como espaços, maiúsculas, acentos e pontuação de documentos; senão, o mesmo CNPJ escrito de duas formas escapa do agrupamento.
+
+Exemplo prático. Para identificar pagamentos em duplicidade, a auditoria agrupa os pagamentos por credor, valor e data, com HAVING contagem maior que um. Três cuidados mudam o resultado. Os pagamentos com credor nulo formam um único grupo, que mistura credores não identificados. Documentos sem normalização escapam. E juntar antes com a tabela de notas fiscais, em relação um para muitos, criaria duplicidades falsas.
+
+
+BLOCO CINCO: DIAGNÓSTICO DE CONSULTAS E EFEITOS SOBRE O DESEMPENHO DA APLICAÇÃO
+
+O esgotamento do pool, a lei de Little e os rastros foram vistos no item três ponto dois ponto cinco; o problema das ene mais uma consultas e a paginação por deslocamento, no item três ponto três ponto um. Aqui entra o diagnóstico no banco.
+
+Achar o que pesa.
+
+O peso de uma consulta é o tempo médio multiplicado pelo número de execuções. Uma consulta de cinco milissegundos executada um milhão de vezes por dia custa mais que uma de dez segundos executada uma vez. No Postgres, a extensão pê guê STAT statements agrega as consultas normalizadas, sem os valores dos parâmetros, com número de execuções, tempo total e médio, linhas e páginas lidas. O registro de consultas lentas grava as que passam de um limite de duração, e o módulo de explicação automática grava também o plano delas. E os rastros mostram qual endpoint dispara cada consulta.
+
+Depois, analisa-se o plano com dados realistas. Em desenvolvimento, com cem linhas, qualquer plano é rápido, e o otimizador escolhe caminhos diferentes dos de produção. A análise usa volume e distribuição parecidos com os reais, estatísticas atualizadas e a mesma versão do banco.
+
+As causas mais comuns.
+
+Índice ausente, inadequado ou anulado por função ou conversão de tipo, como visto no bloco três. Consultas que trazem demais: todas as colunas, inclusive textos longos e arquivos, quando a tela usa três, ou todas as linhas, sem limite, quando a tela mostra vinte. As ene mais uma consultas. A paginação profunda por deslocamento. As estatísticas velhas. E a espera por bloqueio: a consulta é rápida, mas fica parada atrás de uma transação longa. Nesse caso, o plano está bom e o problema é a concorrência, visível nas visões de atividade do banco, que mostram quem espera por quem.
+
+O processamento linha a linha também pesa. Ler mil registros e enviar mil atualizações individuais, cada uma com ida e volta pela rede, é muito mais lento que um único comando sobre o conjunto ou que o envio em lote, com agrupamento de comandos no JDBC. O Hibernate agrupa com o tamanho de lote configurado, exceto quando o identificador é gerado por identidade, como visto no item três ponto três ponto um. Para cargas grandes, o Postgres tem o comando de cópia em massa.
+
+Os efeitos na aplicação.
+
+Os efeitos vão além da latência da própria tela. Cada consulta lenta segura uma conexão do pool durante toda a execução. Com o pool cheio, requisições de outras telas, que usariam consultas rápidas, esperam por conexão e esgotam o prazo. É a falha em cascata vista no item três ponto dois ponto cinco, agora com origem no banco. O banco também é compartilhado: um relatório pesado consome processador, memória e leitura de disco de todos os sistemas do mesmo servidor. E resultados enormes carregados de uma vez estouram a memória da máquina virtual Java; para processar muitos registros, usam-se paginação, leitura em fluxo com tamanho de busca definido e limpeza periódica do contexto de persistência.
+
+Prazos limitam o pior caso. No banco, o prazo por comando interrompe as consultas que passam do limite, e o prazo para sessões ociosas dentro de transação encerra quem abriu uma transação e não a fechou, segurando bloqueios e impedindo a limpeza das versões antigas. Na aplicação, o prazo da consulta, configurável no JPA por dica de consulta e no @Transactional pelo atributo de prazo, deve ser menor que o prazo de quem chama. E repetir automaticamente uma consulta que esgotou o prazo por sobrecarga só aumenta a carga, como visto no item três ponto dois ponto três.
+
+Quando a consulta já está boa e o volume ainda pesa, entram as alternativas dos itens anteriores: cache para dados de referência, réplica de leitura ou base analítica para relatórios, e visões materializadas para agregações caras que toleram alguma defasagem.
+
+Exemplo prático. A tela de consulta de licitações fica lenta nos horários de pico, e o pool chega ao limite. A extensão de estatísticas aponta, pelo tempo total, uma consulta que filtra pelo ano extraído da data de abertura e ordena por essa data. O plano analisado mostra varredura sequencial, com milhões de linhas descartadas pelo filtro. A condição é reescrita como intervalo de datas, e um índice composto por órgão e data de abertura passa a atender o filtro e a ordenação. A consulta cai de segundos para milissegundos, e o pool deixa de se esgotar.
+
+
+ITENS DE FIXAÇÃO COM GABARITO
+
+Item um. Os comandos GRANT e revoke pertencem à linguagem de controle de dados, enquanto CREATE, ALTER e DROP pertencem à linguagem de definição de dados.
+
+Gabarito: certo. Os comandos de manipulação são INSERT, UPDATE, DELETE e SELECT, e os de transação, commit, rollback e SAVEPOINT.
+
+Item dois. O comando TRUNCATE permite remover apenas as linhas que atendem a uma condição, de forma mais rápida que o DELETE.
+
+Gabarito: errado. O TRUNCATE esvazia a tabela inteira, sem filtro.
+
+Item três. Quando um privilégio é concedido com a opção de concessão, quem o recebe pode repassá-lo, e a revogação em cascata retira também as concessões repassadas.
+
+Gabarito: certo. A revogação com restrição, ao contrário, falha se houver concessões dependentes.
+
+Item quatro. No Postgres, depois de um erro dentro de uma transação explícita, os comandos seguintes continuam a ser executados normalmente, e a confirmação grava os que tiveram sucesso.
+
+Gabarito: errado. A transação fica abortada até o rollback ou o retorno a um ponto de salvamento.
+
+Item cinco. A cláusula WHERE pode conter funções de agregação, como a contagem, para filtrar os grupos formados pelo GROUP BY.
+
+Gabarito: errado. O WHERE roda antes do agrupamento; grupos se filtram com HAVING.
+
+Item seis. Em uma junção à esquerda entre órgãos e contratos, uma condição sobre o ano do contrato colocada na cláusula WHERE elimina do resultado os órgãos sem contratos.
+
+Gabarito: certo. Para eles, a coluna é nula, e a comparação não é verdadeira; a condição deve ir no on.
+
+Item sete. O rank atribui posições consecutivas, sem saltos, a linhas empatadas, de modo que, depois de duas linhas empatadas em primeiro, a seguinte recebe a posição dois.
+
+Gabarito: errado. Esse é o DENSE_RANK; o rank daria a posição três.
+
+Item oito. Em uma expressão de tabela comum recursiva, a parte âncora gera as linhas iniciais, e a parte recursiva se junta ao resultado anterior até não produzir linhas novas.
+
+Gabarito: certo. As duas partes são ligadas por UNION.
+
+Item nove. A condição maior que all aplicada a uma subconsulta que não devolve linhas é avaliada como falsa.
+
+Gabarito: errado. Com subconsulta vazia, o all é verdadeiro, e o ANY é falso.
+
+Item dez. Um índice composto pelas colunas órgão e data de abertura atende a consultas que filtram por órgão e por intervalo de datas e, em regra, não atende de forma eficiente a consultas filtradas apenas pela data.
+
+Gabarito: certo. A primeira coluna precisa estar no filtro, salvo a varredura com salto em alguns bancos.
+
+Item onze. O Postgres cria automaticamente um índice para cada coluna de chave estrangeira declarada.
+
+Gabarito: errado. Cria só para a chave primária e para as restrições de unicidade.
+
+Item doze. Filtrar pelo ano extraído de uma coluna de data impede o uso de um índice comum dessa coluna, o que pode ser contornado com condição de intervalo ou com índice sobre a expressão.
+
+Gabarito: certo. A função aplicada à coluna impede a busca no índice.
+
+Item treze. O EXPLAIN com a opção de analisar apenas estima custos, sem executar o comando, e por isso pode ser usado com segurança em exclusões.
+
+Gabarito: errado. Ele executa o comando; em alterações, usa-se transação desfeita em seguida.
+
+Item catorze. A condição coluna igual a nulo devolve as linhas em que a coluna não tem valor.
+
+Gabarito: errado. A comparação dá desconhecido; o teste correto é é nulo.
+
+Item quinze. Se a subconsulta usada em um NOT in devolver ao menos um nulo, a consulta externa não devolverá nenhuma linha.
+
+Gabarito: certo. A comparação com o nulo dá desconhecido, e a condição nunca é verdadeira; usa-se NOT EXISTS.
+
+Item dezesseis. A função de média considera como zero os valores nulos da coluna.
+
+Gabarito: errado. Ela os ignora e divide a soma pela quantidade de valores preenchidos.
+
+Item dezessete. Somar o valor dos contratos depois de juntá-los aos seus pagamentos, em relação um para muitos, infla o total, porque o valor de cada contrato se repete uma vez por pagamento.
+
+Gabarito: certo. Agrega-se cada lado no seu nível antes de juntar.
+
+Item dezoito. Ao priorizar a otimização, a consulta mais relevante é sempre a de maior tempo médio de execução.
+
+Gabarito: errado. O peso é o tempo médio multiplicado pelo número de execuções.
+
+Item dezenove. Uma consulta lenta pode degradar telas que não a executam, porque mantém conexões do pool ocupadas e faz outras requisições esperarem por conexão.
+
+Gabarito: certo. É a falha em cascata com origem no banco.
+
+Item vinte. Uma consulta com bom plano de execução pode ficar parada por espera de bloqueio mantido por outra transação, situação visível nas visões de atividade do banco.
+
+Gabarito: certo. Nesse caso, o problema é a concorrência, e não o plano.
