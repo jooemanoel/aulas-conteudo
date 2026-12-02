@@ -11,7 +11,7 @@ O modelo de referência é a aula `concursos/cgu-2026/aulas/1.4.4/roteiro.txt`.
 - **Roteiro para áudio** (`roteiro.txt`): texto corrido para ser ouvido, com MP3 gerado. É o formato das aulas do `cgu-2026`, e as seções de "Escopo" a "Resumo" abaixo valem para ele.
 - **Texto formatado** (`aula.md`): para ler na tela, sem áudio. É o formato dos concursos novos, a partir do `ms-pss-2026-analista`. Segue a seção "Aula em texto formatado", mais "Escopo" e "Estilo e concisão".
 
-Nem toda aula tem áudio. O MP3 só existe quando há `roteiro.txt`. Uma aula só com `aula.md` aparece no app como aula de leitura.
+Uma aula tem até quatro arquivos, nenhum obrigatório sozinho (mas pelo menos `aula.md` ou `roteiro.txt`): `aula.md` (texto formatado), `roteiro.txt` (texto para ouvir), `resumo.md` e `audio.mp3` (gerado do roteiro). Nem toda aula tem áudio: o MP3 só existe quando há `roteiro.txt`. Uma aula só com `aula.md` aparece no app como aula de leitura; com os dois, o app toca o áudio e o botão "Mostrar texto" abre o `aula.md`. As aulas 3.1.1, 3.1.2 e 3.1.3 da CGU têm os quatro.
 
 ## Agrupamento de itens
 
@@ -120,7 +120,7 @@ Detalhes:
 - Cada aula tem um resumo em Markdown, lido no app: `resumo.md`, na mesma pasta do roteiro.
 - Tamanho: cerca de 12 a 15% da aula e **nunca acima de 20%**, medido em caracteres sem a marcação.
 - Estrutura: `# [item] [tema]`, uma seção `##` por bloco e itens com `-` (subitens com dois espaços). Destaque em `**negrito**` os conceitos, números, prazos e artigos cobrados.
-- Use só o que o app entende: títulos `#`, `##` e `###`, listas com `-`, `**negrito**` e `` `código` ``. Listas numeradas não aparecem como lista: escreva `- 1. ...`.
+- Use só a marcação que o app entende (lista na seção "Aula em texto formatado"). Até o app 1.4, listas numeradas não apareciam como lista; desde então, `1.` funciona.
 - Não precisa da abertura nem dos itens de fixação. Mantenha um exemplo prático por bloco, em uma linha.
 
 ## Aula em texto formatado (`aula.md`)
@@ -167,8 +167,12 @@ Enunciado.
   - listas com `-` (subitens com dois espaços) e numeradas (`1.`);
   - citação com `>` (uma linha `>` vazia separa parágrafos);
   - separador `---`;
-  - `**negrito**`, `*itálico*` e `` `código` ``.
-- Nada de tabelas, links ou imagens: o app mostra tudo isso como texto cru. Em vez de tabela, use lista com o termo em negrito.
+  - `**negrito**`, `*itálico*` e `` `código` ``;
+  - tabelas (`| a | b |` com a linha `| --- | --- |` logo abaixo do cabeçalho; desde o app 1.5). No celular cada linha vira um cartão, então prefira poucas colunas e a 1ª coluna como nome da linha;
+  - blocos de código entre ` ``` ` (desde o app 1.5);
+  - links `[texto](https://...)` (desde o app 1.5).
+- Nada de imagens, HTML (`<details>`, `<br>`) ou fórmulas LaTeX: aparecem como texto cru. Fórmula vai em texto simples ou num bloco de código.
+- Não ponha nome, data ou assinatura do autor: o repositório é público.
 - Use *itálico* para citar palavras e expressões como exemplo ("a palavra *onde* indica lugar"). Não termine um negrito com itálico (`**ver *casa***`): o app não entende.
 - Resumo (`resumo.md`) é opcional na aula em texto.
 
