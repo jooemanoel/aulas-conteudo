@@ -1,0 +1,3 @@
+# LF também na cópia local: o hash do catálogo é calculado sobre ela e precisa bater com o que o Pages serve.
+* text=auto eol=lf
+*.mp3 binary
