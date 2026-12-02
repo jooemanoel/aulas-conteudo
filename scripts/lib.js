@@ -3,12 +3,16 @@
 // Estrutura de um concurso:
 //   concursos/<concurso>/concurso.json        dados do concurso (escrito à mão)
 //   concursos/<concurso>/conteudo.md          tópicos do edital ("# 1", "## 1.1", "### 1.1.1"), dão os títulos
-//   concursos/<concurso>/aulas/<id>/roteiro.txt
-//   concursos/<concurso>/aulas/<id>/resumo.md
-//   concursos/<concurso>/aulas/<id>/audio.mp3  fora do git: vai para a release "aulas-<concurso>" como <id>.mp3
-//   concursos/<concurso>/catalogo.json         gerado
+//   concursos/<concurso>/aulas/<id>/aula.json   opcional: { titulo, itens } (aula que agrupa itens)
+//   concursos/<concurso>/aulas/<id>/aula.md     aula em texto formatado (Markdown)
+//   concursos/<concurso>/aulas/<id>/roteiro.txt roteiro para áudio (a aula tem um dos dois, ou os dois)
+//   concursos/<concurso>/aulas/<id>/resumo.md   opcional
+//   concursos/<concurso>/aulas/<id>/audio.mp3   fora do git: vai para a release "aulas-<concurso>" como <id>.mp3
+//   concursos/<concurso>/catalogo.json          gerado
 //
-// O id da aula é o item do edital, com "-p<N>" quando a aula tem partes: "1.1.1", "1.4.1-p2".
+// O id da aula é o primeiro item do edital que ela cobre, com "-p<N>" quando a aula tem
+// partes: "1.1.1", "1.4.1-p2". Uma aula pode agrupar itens parecidos (aula.json "itens").
+// Nem toda aula tem áudio: o MP3 só existe para quem tem roteiro.txt.
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -47,6 +51,12 @@ export function lerTitulos(markdown) {
     if (m) titulos[m[1]] = frase(m[2]);
   }
   return titulos;
+}
+
+/** Título do primeiro "# " de uma aula em Markdown ("# 1.1.1 Leitura e texto" → "Leitura e texto"). */
+export function tituloDoMarkdown(texto) {
+  const m = /^#\s+(?:\d[\d.]*(?:(?:,\s*|\s+e\s+)\d[\d.]*)*\s+)?(.+)$/m.exec(texto);
+  return m ? m[1].trim() : null;
 }
 
 /** Título da primeira linha do roteiro ("AULA. ITEM ... DO EDITAL: TEMA. PARTE ..."), se houver. */
@@ -104,24 +114,38 @@ export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
   for (const id of existsSync(pastaAulas) ? readdirSync(pastaAulas) : []) {
     const info = lerId(id);
     const roteiro = join(pastaAulas, id, "roteiro.txt");
-    if (!info || !existsSync(roteiro)) continue;
+    const texto = join(pastaAulas, id, "aula.md");
+    const temRoteiro = existsSync(roteiro);
+    const temTexto = existsSync(texto);
+    if (!info || (!temRoteiro && !temTexto)) continue;
+    const meta = lerJSON(join(pastaAulas, id, "aula.json"), {});
+    const itens = Array.isArray(meta.itens) && meta.itens.length ? meta.itens.map(String) : [info.item];
+    if (itens[0] !== info.item) throw new Error(`${concurso}/${id}: o primeiro item de aula.json precisa ser ${info.item}`);
     const resumo = join(pastaAulas, id, "resumo.md");
     const mp3 = join(pastaAulas, id, "audio.mp3");
     const [modulo, secao] = [info.item.split(".")[0], info.item.split(".").slice(0, 2).join(".")];
 
     let audio = { mp3: null, mp3Bytes: 0, mp3Hash: null };
-    if (existsSync(mp3)) audio = { mp3: `${id}.mp3`, mp3Bytes: statSync(mp3).size, mp3Hash: hashCurto(mp3) };
-    else if (anterior.get(id)?.mp3) ({ mp3: audio.mp3, mp3Bytes: audio.mp3Bytes, mp3Hash: audio.mp3Hash } = anterior.get(id));
+    if (temRoteiro && existsSync(mp3)) audio = { mp3: `${id}.mp3`, mp3Bytes: statSync(mp3).size, mp3Hash: hashCurto(mp3) };
+    else if (temRoteiro && anterior.get(id)?.mp3) ({ mp3: audio.mp3, mp3Bytes: audio.mp3Bytes, mp3Hash: audio.mp3Hash } = anterior.get(id));
 
     aulas.push({
       id,
       item: info.item,
       parte: info.parte,
-      titulo: titulos[info.item] ?? tituloDoRoteiro(readFileSync(roteiro, "utf8")) ?? `Item ${info.item}`,
+      titulo:
+        meta.titulo ??
+        (itens.length === 1 ? titulos[info.item] : null) ??
+        (temTexto ? tituloDoMarkdown(readFileSync(texto, "utf8")) : null) ??
+        (temRoteiro ? tituloDoRoteiro(readFileSync(roteiro, "utf8")) : null) ??
+        `Item ${info.item}`,
+      itens,
       modulo,
       secao,
-      roteiro: `aulas/${id}/roteiro.txt`,
-      roteiroHash: hashCurto(roteiro),
+      texto: temTexto ? `aulas/${id}/aula.md` : null,
+      textoHash: temTexto ? hashCurto(texto) : null,
+      roteiro: temRoteiro ? `aulas/${id}/roteiro.txt` : null,
+      roteiroHash: temRoteiro ? hashCurto(roteiro) : null,
       resumo: existsSync(resumo) ? `aulas/${id}/resumo.md` : null,
       resumoHash: existsSync(resumo) ? hashCurto(resumo) : null,
       ...audio,

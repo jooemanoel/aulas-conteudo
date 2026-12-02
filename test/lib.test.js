@@ -116,3 +116,35 @@ test("filtro do gerar-audios por concurso, concurso/prefixo ou id", () => {
   assert.equal(combina("1.4.4", "ms-2026", "1.4.4"), true);
   assert.equal(combina("1.4.4", "ms-2026", "1.4.5"), false);
 });
+
+test("aula em texto formatado, sem áudio, agrupando itens", () => {
+  const pasta = criarConcurso({
+    "conteudo.md": "## 1.1 LÍNGUA PORTUGUESA\n### 1.1.1 Compreensão\n### 1.1.2 Tipologia",
+    "aulas/1.1.1/aula.md": "# 1.1.1, 1.1.2 e 1.1.14 Leitura e texto\n\nCorpo.",
+    "aulas/1.1.1/aula.json": JSON.stringify({ titulo: "Leitura, tipologia e comunicação", itens: ["1.1.1", "1.1.2", "1.1.14"] }),
+    "aulas/1.1.1/audio.mp3": "sobra: sem roteiro, não vale",
+    "aulas/1.1.3/aula.md": "# 1.1.3 Semântica\n\nCorpo.",
+  });
+  try {
+    const [a, b] = gerarCatalogo(pasta).aulas;
+    assert.equal(a.titulo, "Leitura, tipologia e comunicação");
+    assert.deepEqual(a.itens, ["1.1.1", "1.1.2", "1.1.14"]);
+    assert.equal(a.texto, "aulas/1.1.1/aula.md");
+    assert.match(a.textoHash, /^[0-9a-f]{12}$/);
+    assert.equal(a.roteiro, null);
+    assert.equal(a.mp3, null, "aula sem roteiro não tem áudio");
+    assert.equal(b.titulo, "Semântica", "sem aula.json nem item no conteúdo: vem do # da aula");
+    assert.deepEqual(b.itens, ["1.1.3"]);
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
+test("aula.json precisa começar pelo item da pasta", () => {
+  const pasta = criarConcurso({ "aulas/1.1.1/aula.md": "# x", "aulas/1.1.1/aula.json": JSON.stringify({ itens: ["1.1.2"] }) });
+  try {
+    assert.throws(() => gerarCatalogo(pasta), /primeiro item/);
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});

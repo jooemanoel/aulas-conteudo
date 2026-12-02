@@ -1,0 +1,33 @@
+{
+  "concurso": "ms-pss-2026-analista",
+  "versao": "2026-12-02T22:20:38.293Z",
+  "audios": "https://github.com/jooemanoel/aulas-conteudo/releases/download/aulas-ms-pss-2026-analista/",
+  "grupos": {
+    "1": "Conhecimentos gerais",
+    "1.1": "Língua portuguesa"
+  },
+  "aulas": [
+    {
+      "id": "1.1.1",
+      "item": "1.1.1",
+      "parte": null,
+      "titulo": "Leitura e texto: compreensão, tipologia, gêneros e comunicação",
+      "itens": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.14"
+      ],
+      "modulo": "1",
+      "secao": "1.1",
+      "texto": "aulas/1.1.1/aula.md",
+      "textoHash": "da40940beaa2",
+      "roteiro": null,
+      "roteiroHash": null,
+      "resumo": null,
+      "resumoHash": null,
+      "mp3": null,
+      "mp3Bytes": 0,
+      "mp3Hash": null
+    }
+  ]
+}

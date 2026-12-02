@@ -6,6 +6,20 @@ Este padrão foi escrito para o `cgu-2026` (banca Cebraspe, itens Certo/Errado).
 
 O modelo de referência é a aula `concursos/cgu-2026/aulas/1.4.4/roteiro.txt`.
 
+## Dois formatos de aula
+
+- **Roteiro para áudio** (`roteiro.txt`): texto corrido para ser ouvido, com MP3 gerado. É o formato das aulas do `cgu-2026`, e as seções de "Escopo" a "Resumo" abaixo valem para ele.
+- **Texto formatado** (`aula.md`): para ler na tela, sem áudio. É o formato dos concursos novos, a partir do `ms-pss-2026-analista`. Segue a seção "Aula em texto formatado", mais "Escopo" e "Estilo e concisão".
+
+Nem toda aula tem áudio. O MP3 só existe quando há `roteiro.txt`. Uma aula só com `aula.md` aparece no app como aula de leitura.
+
+## Agrupamento de itens
+
+- Itens de nível 3 (`###` do `conteudo.md`) com temas parecidos viram uma aula só, para não repetir explicação e mostrar como os temas se ligam. Exemplo: compreensão de texto, tipologia e elementos da comunicação.
+- O plano de cada concurso fica em `concursos/<concurso>/plano.md`: grupos, ordem e situação. Siga o plano ao escrever a próxima aula e atualize a coluna de situação.
+- A aula fica na pasta do primeiro item do grupo (`aulas/1.1.1/`). O `aula.json` traz o título e todos os itens, com o da pasta primeiro: `{ "titulo": "Leitura e texto", "itens": ["1.1.1", "1.1.2", "1.1.14"] }`.
+- Itens de normas extensas não se agrupam: dividem-se em partes (`-p1`, `-p2`).
+
 ## Escopo
 
 - Cubra todos os subitens do item no `conteudo.md`, na ordem, sem pular nenhum.
@@ -109,9 +123,58 @@ Detalhes:
 - Use só o que o app entende: títulos `#`, `##` e `###`, listas com `-`, `**negrito**` e `` `código` ``. Listas numeradas não aparecem como lista: escreva `- 1. ...`.
 - Não precisa da abertura nem dos itens de fixação. Mantenha um exemplo prático por bloco, em uma linha.
 
+## Aula em texto formatado (`aula.md`)
+
+Para ler na tela, no celular ou no computador. Valem "Escopo" e "Estilo e concisão". Nos exemplos práticos, use situações do órgão do concurso, como o atendimento no SUS ou um processo administrativo no Ministério da Saúde. Não valem as regras de áudio: números e artigos ficam em algarismos (art. 5º, Lei nº 8.080/1990), e não é preciso mexer no `pronuncia.json`.
+
+**Tamanho:** 2.500 a 5.000 palavras, contando as questões. Grupos grandes podem chegar a 7.000. Acima disso, divida em partes.
+
+**Estrutura:**
+
+```
+# 1.1.1, 1.1.2 e 1.1.14 Título da aula
+
+Abertura: no máximo três frases, com os itens cobertos e como se ligam.
+
+## 1. Primeiro tema (item 1.1.1)
+### Subtema
+Texto, listas e exemplos.
+
+## 2. Segundo tema (item 1.1.2)
+...
+
+## Questões
+### Questão 1
+> Texto-base, quando houver (citação).
+
+Enunciado.
+
+- (A) ...
+- (B) ...
+- (C) ...
+- (D) ...
+- (E) ...
+
+## Gabarito comentado
+- **1. C.** Justificativa curta, com a regra ou o dispositivo.
+```
+
+- Uma seção `##` numerada por tema, dizendo entre parênteses o item do edital coberto. Subtemas em `###`.
+- **Questões:** no formato da prova do concurso. No MS, 5 alternativas, de (A) a (E). São 8 a 12 por aula, distribuídas entre os itens, e textos-base originais e curtos. Varie a letra correta. Evite que a correta seja sempre a mais longa: na geração das questões do MS, esse viés chegou a 71%.
+- O **gabarito comentado** fica no fim, todo junto, para não entregar a resposta durante a leitura.
+- Marcação que o app entende:
+  - `#`, `##` e `###`;
+  - listas com `-` (subitens com dois espaços) e numeradas (`1.`);
+  - citação com `>` (uma linha `>` vazia separa parágrafos);
+  - separador `---`;
+  - `**negrito**`, `*itálico*` e `` `código` ``.
+- Nada de tabelas, links ou imagens: o app mostra tudo isso como texto cru. Em vez de tabela, use lista com o termo em negrito.
+- Use *itálico* para citar palavras e expressões como exemplo ("a palavra *onde* indica lugar"). Não termine um negrito com itálico (`**ver *casa***`): o app não entende.
+- Resumo (`resumo.md`) é opcional na aula em texto.
+
 ## Depois do roteiro (no Claude Code)
 
-Tudo neste repositório (`aulas-conteudo`):
+Tudo neste repositório (`aulas-conteudo`). Na aula em texto, sem áudio, pule o passo 1 e rode `npm run catalogo` no lugar do passo 3.
 
 1. Rode `npm run gerar-audios -- <concurso>/[ITEM]` para gerar o `audio.mp3` (fica fora do git). Leva cerca de 10 minutos por aula.
 2. Escreva o resumo, conforme a seção anterior.
