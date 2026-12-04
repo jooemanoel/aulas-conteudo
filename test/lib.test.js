@@ -140,6 +140,32 @@ test("aula em texto formatado, sem áudio, agrupando itens", () => {
   }
 });
 
+test("aula de revisão: id próprio, seção no fim do módulo e itens relacionados", () => {
+  assert.deepEqual(lerId("1.r2"), { item: "Revisão 2", parte: null, modulo: "1", revisao: 2 });
+  assert.equal(lerId("1.r"), null);
+  const pasta = criarConcurso({
+    "conteudo.md": "# 1 BÁSICOS\n## 1.1 ESTADO\n### 1.1.1 Estado.\n# 2 COMPLEMENTARES\n## 2.1 GOVERNANÇA\n### 2.1.1 Governança.",
+    "aulas/1.1.1/aula.md": "# 1.1.1 Estado\n\nCorpo.",
+    "aulas/2.1.1/aula.md": "# 2.1.1 Governança\n\nCorpo.",
+    "aulas/1.r1/aula.md": "# Revisão 1 · Casos\n\nCorpo.",
+    "aulas/1.r1/aula.json": JSON.stringify({ titulo: "Casos do primeiro ano", itens: ["1.1.1", "1.3.3"] }),
+  });
+  try {
+    const c = gerarCatalogo(pasta);
+    assert.deepEqual(c.aulas.map((a) => a.id), ["1.1.1", "1.r1", "2.1.1"]);
+    const r = c.aulas[1];
+    assert.equal(r.item, "Revisão 1");
+    assert.deepEqual(r.itens, ["Revisão 1"]);
+    assert.equal(r.tipo, "revisao");
+    assert.deepEqual(r.relacionados, ["1.1.1", "1.3.3"]);
+    assert.deepEqual([r.modulo, r.secao, r.titulo], ["1", "1.R", "Casos do primeiro ano"]);
+    assert.equal(c.grupos["1.R"], "Revisão");
+    assert.equal(c.aulas[0].tipo, undefined, "aula comum não ganha campos novos");
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
 test("aula.json precisa começar pelo item da pasta", () => {
   const pasta = criarConcurso({ "aulas/1.1.1/aula.md": "# x", "aulas/1.1.1/aula.json": JSON.stringify({ itens: ["1.1.2"] }) });
   try {

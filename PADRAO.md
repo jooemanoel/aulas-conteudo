@@ -176,6 +176,20 @@ Enunciado.
 - Use *itálico* para citar palavras e expressões como exemplo ("a palavra *onde* indica lugar"). Não termine um negrito com itálico (`**ver *casa***`): o app não entende.
 - Resumo (`resumo.md`) é opcional na aula em texto.
 
+## Aula de revisão
+
+Aula menos teórica, para quem já estudou os itens: uma história com personagens e situações hipotéticas, e a teoria entra para explicar cada situação e as suas consequências. O modelo é `concursos/cgu-2026/aulas/1.r1/aula.md`.
+
+- **Vínculo:** não segue um item do edital, e sim um módulo (`1` básicos, `2` complementares, `3` específicos). Pode misturar itens do módulo, e é bom que misture: a revisão mostra como os temas se ligam. Pode citar de passagem um item de outro módulo quando a história pedir.
+- **Pasta e id:** `aulas/<módulo>.r<n>/`, por exemplo `aulas/1.r1/` (revisão 1 dos conhecimentos básicos). O app mostra "Revisão 1" numa seção "Revisão" no fim do módulo. O id não muda depois de publicado.
+- **aula.json:** `{ "titulo": "...", "itens": ["1.1.1", "1.3.3", ...] }`. O título é o da história; `itens` lista os itens do edital que a aula retoma, na ordem do edital (vão para `relacionados` no catálogo).
+- **Formato:** `aula.md`, com as regras da seção anterior (marcação, questões no formato da banca, gabarito comentado no fim). Valem "Escopo" (base normativa, ressalva única quando houver dúvida) e "Estilo e concisão", com duas exceções: aqui a narrativa e os exemplos são o centro da aula, e os personagens têm nome.
+- **Estrutura:** `# Revisão N · Título`, abertura de até três frases, uma seção `##` numerada por cena da história (com os itens entre parênteses), teoria em `###` dentro da cena, depois `## Questões` e `## Gabarito comentado`. As questões partem das situações da história.
+- **Personagens e órgãos inventados:** a história é fictícia, e a abertura diz isso. Não atribua conduta da história a pessoa, empresa ou órgão real.
+- **Casos reais:** quando houver um que ilustre o tema (escândalo de corrupção, decisão de tribunal, operação de controle), inclua-o numa citação `>` que começa com `**Caso real: ...**`, seguida de um parágrafo `**Leitura teórica:**` que liga o caso à teoria. Prefira os mais recentes. Fique nos fatos públicos e diga em que fase o caso está: investigação, indiciamento, denúncia ou condenação, sem tratar suspeito como condenado.
+- **Tamanho:** 4.000 a 7.000 palavras, com 12 a 20 questões.
+- Sem resumo e sem áudio, a menos que o usuário peça.
+
 ## Depois do roteiro (no Claude Code)
 
 Tudo neste repositório (`aulas-conteudo`). Na aula em texto, sem áudio, pule o passo 1 e rode `npm run catalogo` no lugar do passo 3.

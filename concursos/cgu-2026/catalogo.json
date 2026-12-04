@@ -1,6 +1,6 @@
 {
   "concurso": "cgu-2026",
-  "versao": "2026-12-02T23:55:11.429Z",
+  "versao": "2026-12-04T20:47:55.321Z",
   "audios": "https://github.com/jooemanoel/aulas-conteudo/releases/download/aulas-cgu-2026/",
   "grupos": {
     "1": "Conhecimentos básicos",
@@ -10,6 +10,7 @@
     "1.2": "Sociedade brasileira, desigualdades, diversidade e desenvolvimento",
     "1.3": "Ética pública e responsabilidade profissional",
     "1.4": "Administração pública e fundamentos de políticas públicas",
+    "1.R": "Revisão",
     "2.1": "Fundamentos de governança, riscos e integridade pública e privada",
     "2.2": "Fundamentos de transparência, ouvidoria e participação social",
     "2.3": "Fundamentos de direito público aplicado, controle e responsabilização",
@@ -520,6 +521,49 @@
       "mp3": "1.4.5.mp3",
       "mp3Bytes": 16584768,
       "mp3Hash": "29f6f4f78451"
+    },
+    {
+      "id": "1.r1",
+      "item": "Revisão 1",
+      "parte": null,
+      "titulo": "Um ano no Programa Semente Viva",
+      "itens": [
+        "Revisão 1"
+      ],
+      "tipo": "revisao",
+      "relacionados": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3",
+        "1.1.4",
+        "1.1.5",
+        "1.1.6",
+        "1.1.7",
+        "1.1.8",
+        "1.1.9",
+        "1.2.2",
+        "1.2.4",
+        "1.3.2",
+        "1.3.3",
+        "1.3.4",
+        "1.3.5",
+        "1.4.1",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "1.4.5"
+      ],
+      "modulo": "1",
+      "secao": "1.R",
+      "texto": "aulas/1.r1/aula.md",
+      "textoHash": "4d8f5279834e",
+      "roteiro": null,
+      "roteiroHash": null,
+      "resumo": null,
+      "resumoHash": null,
+      "mp3": null,
+      "mp3Bytes": 0,
+      "mp3Hash": null
     },
     {
       "id": "2.1.1",

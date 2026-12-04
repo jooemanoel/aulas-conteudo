@@ -13,6 +13,10 @@
 // O id da aula é o primeiro item do edital que ela cobre, com "-p<N>" quando a aula tem
 // partes: "1.1.1", "1.4.1-p2". Uma aula pode agrupar itens parecidos (aula.json "itens").
 // Nem toda aula tem áudio: o MP3 só existe para quem tem roteiro.txt.
+//
+// Aulas de revisão têm id "<módulo>.r<n>" ("1.r1": revisão 1 dos conhecimentos básicos). Não seguem
+// um item do edital: ficam numa seção "<módulo>.R" no fim do módulo, e o aula.json "itens" lista os
+// itens que a aula retoma (vão para "relacionados" no catálogo).
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -27,6 +31,7 @@ export const tagDoConcurso = (concurso) => `aulas-${concurso}`;
 export const urlAudios = (concurso) => `https://github.com/${REPOSITORIO}/releases/download/${tagDoConcurso(concurso)}/`;
 
 export const ID_AULA = /^(\d+\.\d+\.\d+)(?:-p(\d+))?$/;
+export const ID_REVISAO = /^(\d+)\.r(\d+)$/;
 
 // Siglas que continuam em maiúsculas quando um título todo em maiúsculas é convertido.
 const SIGLAS = ["CGU", "TCU", "SFC", "AFFC", "SQL", "LGPD", "SUS"];
@@ -65,16 +70,24 @@ export function tituloDoRoteiro(texto) {
   return m ? frase(m[1].replace(/\.\s*PARTE .*$/i, "")) : null;
 }
 
-/** "1.4.1-p2" → { item: "1.4.1", parte: 2 }; null se não for um id de aula. */
+/**
+ * "1.4.1-p2" → { item: "1.4.1", parte: 2 }; "1.r1" → { item: "Revisão 1", parte: null, modulo: "1", revisao: 1 };
+ * null se não for um id de aula.
+ */
 export function lerId(id) {
   const m = ID_AULA.exec(id);
-  return m ? { item: m[1], parte: m[2] ? Number(m[2]) : null } : null;
+  if (m) return { item: m[1], parte: m[2] ? Number(m[2]) : null };
+  const r = ID_REVISAO.exec(id);
+  return r ? { item: `Revisão ${Number(r[2])}`, parte: null, modulo: r[1], revisao: Number(r[2]) } : null;
 }
 
-/** Ordena "1.10.2" depois de "1.9.1" e as partes em sequência. */
+/** Chave de ordem [módulo, seção, item]; a revisão vai para o fim do módulo. */
+const chave = (a) => (a.revisao ? [Number(a.modulo), Infinity, a.revisao] : a.item.split(".").map(Number));
+
+/** Ordena "1.10.2" depois de "1.9.1", as partes em sequência e as revisões no fim do módulo. */
 export function comparar(a, b) {
-  const pa = a.item.split(".").map(Number);
-  const pb = b.item.split(".").map(Number);
+  const pa = chave(a);
+  const pb = chave(b);
   for (let i = 0; i < 3; i++) if (pa[i] !== pb[i]) return pa[i] - pb[i];
   return (a.parte ?? 0) - (b.parte ?? 0);
 }
@@ -119,11 +132,15 @@ export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
     const temTexto = existsSync(texto);
     if (!info || (!temRoteiro && !temTexto)) continue;
     const meta = lerJSON(join(pastaAulas, id, "aula.json"), {});
-    const itens = Array.isArray(meta.itens) && meta.itens.length ? meta.itens.map(String) : [info.item];
+    const listados = Array.isArray(meta.itens) && meta.itens.length ? meta.itens.map(String) : null;
+    // Na revisão, os itens do aula.json são os que ela retoma; o rótulo no app é "Revisão N".
+    const itens = info.revisao ? [info.item] : (listados ?? [info.item]);
     if (itens[0] !== info.item) throw new Error(`${concurso}/${id}: o primeiro item de aula.json precisa ser ${info.item}`);
     const resumo = join(pastaAulas, id, "resumo.md");
     const mp3 = join(pastaAulas, id, "audio.mp3");
-    const [modulo, secao] = [info.item.split(".")[0], info.item.split(".").slice(0, 2).join(".")];
+    const [modulo, secao] = info.revisao
+      ? [info.modulo, `${info.modulo}.R`]
+      : [info.item.split(".")[0], info.item.split(".").slice(0, 2).join(".")];
 
     let audio = { mp3: null, mp3Bytes: 0, mp3Hash: null };
     if (temRoteiro && existsSync(mp3)) audio = { mp3: `${id}.mp3`, mp3Bytes: statSync(mp3).size, mp3Hash: hashCurto(mp3) };
@@ -140,6 +157,7 @@ export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
         (temRoteiro ? tituloDoRoteiro(readFileSync(roteiro, "utf8")) : null) ??
         `Item ${info.item}`,
       itens,
+      ...(info.revisao ? { tipo: "revisao", relacionados: listados ?? [] } : {}),
       modulo,
       secao,
       texto: temTexto ? `aulas/${id}/aula.md` : null,
@@ -155,7 +173,7 @@ export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
   const usados = new Set(aulas.flatMap((a) => [a.modulo, a.secao]));
   // "1" < "1.1" < "1.2" < "1.10" < "2"
   const ordenar = (a, b) => a.localeCompare(b, "en", { numeric: true });
-  const grupos = Object.fromEntries([...usados].sort(ordenar).map((k) => [k, titulos[k] ?? `Item ${k}`]));
+  const grupos = Object.fromEntries([...usados].sort(ordenar).map((k) => [k, titulos[k] ?? (k.endsWith(".R") ? "Revisão" : `Item ${k}`)]));
 
   const catalogo = { concurso, versao: agora.toISOString(), audios: urlAudios(concurso), grupos, aulas };
   // A versão só muda quando o conteúdo muda: o app compara versões para saber se há novidade.
