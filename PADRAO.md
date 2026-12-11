@@ -190,6 +190,21 @@ Aula menos teórica, para quem já estudou os itens: uma história com personage
 - **Tamanho:** 4.000 a 7.000 palavras, com 12 a 20 questões.
 - Sem resumo e sem áudio, a menos que o usuário peça.
 
+## Treino de discursiva
+
+Aula de treinamento com uma questão discursiva demonstrativa, no formato da prova discursiva do concurso. Na CGU (edital, item 9): no módulo `2`, questão de conhecimentos complementares em até **30 linhas** (30 pontos); no módulo `3`, situação-problema de conhecimentos específicos em até **60 linhas** (70 pontos). Avaliam-se o conteúdo e o domínio da língua escrita.
+
+- **Pasta e id:** `aulas/<módulo>.d<n>/` (`3.d2` é a discursiva 2 dos específicos). O app mostra "Discursiva N" numa seção "Treino de discursiva", no fim do módulo e antes da revisão. O id não muda depois de publicado.
+- **aula.json:** `{ "titulo": "...", "itens": [...] }`, com o tema no título e, em `itens`, os itens do edital que a questão cobra (vão para `relacionados`).
+- **Formato:** `aula.md`, com a marcação da seção "Aula em texto formatado". Sem resumo, sem áudio e sem itens C/E.
+- **Estrutura:**
+  - `# Discursiva N · Título` e abertura de até três frases;
+  - `## 1. Enunciado`: situação (em citação `>`, e código em bloco quando houver), comando no estilo da banca ("Redija um texto dissertativo… Em seu texto, aborde os seguintes aspectos: 1 …; 2 …") e o limite de linhas e pontos;
+  - `## 2. Plano de resolução`: como ler o comando, o esqueleto com um parágrafo por aspecto e linhas previstas, os conceitos e dispositivos que não podem faltar e os erros que tiram ponto;
+  - `## 3. Resposta`: texto dissertativo corrido, em registro formal, sem tópicos nem títulos, que caiba no limite: cerca de 10 palavras por linha manuscrita, ou seja, até ~300 palavras em 30 linhas e ~600 em 60;
+  - `## 4. Padrão de correção`: os pontos de cada aspecto, no estilo do espelho da banca.
+- Personagens e órgãos da situação são fictícios. Valem "Escopo" e "Estilo e concisão".
+
 ## Depois do roteiro (no Claude Code)
 
 Tudo neste repositório (`aulas-conteudo`). Na aula em texto, sem áudio, pule o passo 1 e rode `npm run catalogo` no lugar do passo 3.

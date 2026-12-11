@@ -166,6 +166,35 @@ test("aula de revisão: id próprio, seção no fim do módulo e itens relaciona
   }
 });
 
+test("treino de discursiva: id próprio, seção antes da revisão e itens relacionados", () => {
+  assert.deepEqual(lerId("2.d3"), { item: "Discursiva 3", parte: null, modulo: "2", discursiva: 3 });
+  assert.equal(lerId("2.d"), null);
+  const pasta = criarConcurso({
+    "conteudo.md": "# 2 COMPLEMENTARES\n## 2.1 GOVERNANÇA\n### 2.1.1 Governança.\n# 3 ESPECÍFICOS\n## 3.1 SOFTWARE\n### 3.1.1 Requisitos.",
+    "aulas/2.1.1/aula.md": "# 2.1.1 Governança\n\nCorpo.",
+    "aulas/3.1.1/aula.md": "# 3.1.1 Requisitos\n\nCorpo.",
+    "aulas/2.r1/aula.md": "# Revisão 1 · Casos\n\nCorpo.",
+    "aulas/2.d2/aula.md": "# Discursiva 2 · Outra\n\nCorpo.",
+    "aulas/2.d1/aula.md": "# Discursiva 1 · Integridade\n\nCorpo.",
+    "aulas/2.d1/aula.json": JSON.stringify({ titulo: "Programa de integridade", itens: ["2.1.3", "2.1.4"] }),
+  });
+  try {
+    const c = gerarCatalogo(pasta);
+    assert.deepEqual(c.aulas.map((a) => a.id), ["2.1.1", "2.d1", "2.d2", "2.r1", "3.1.1"]);
+    const d = c.aulas[1];
+    assert.equal(d.item, "Discursiva 1");
+    assert.deepEqual(d.itens, ["Discursiva 1"]);
+    assert.equal(d.tipo, "discursiva");
+    assert.deepEqual(d.relacionados, ["2.1.3", "2.1.4"]);
+    assert.deepEqual([d.modulo, d.secao, d.titulo], ["2", "2.D", "Programa de integridade"]);
+    assert.equal(c.aulas[2].titulo, "Discursiva 2 · Outra");
+    assert.deepEqual(c.aulas[2].relacionados, []);
+    assert.equal(c.grupos["2.D"], "Treino de discursiva");
+  } finally {
+    rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
 test("aula.json precisa começar pelo item da pasta", () => {
   const pasta = criarConcurso({ "aulas/1.1.1/aula.md": "# x", "aulas/1.1.1/aula.json": JSON.stringify({ itens: ["1.1.2"] }) });
   try {
