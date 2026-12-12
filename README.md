@@ -63,6 +63,29 @@ npm test
 
 Depois do `publicar`, faça commit e push: o Pages publica roteiros, resumos e catálogos. Detalhes em `PADRAO.md`.
 
+## Cursos que não são concursos
+
+A mesma estrutura serve para cursos gerais (conhecimentos) e escolares: uma pasta em `concursos/<id>/`, com o `conteudo.md` em três níveis (`# 1` macrotema, `## 1.1` disciplina, `### 1.1.1` aula). Os apps mostram a barra curso → disciplina → aula. Campos do `concurso.json`:
+
+- `id` e `nome`: obrigatórios. Os demais campos de concurso (`orgao`, `edital`, `cargo`, `banca`) são opcionais.
+- `sigla`: nome curto, para a barra do app ("CGU", "1º ano"). Sem ela, vale o começo do nome, até o " · ".
+- `categoria`: grupo na lista de cursos ("Conhecimentos", "Escola"). Sem ela, "Concursos".
+- `numeracao: "simples"`: as aulas aparecem como "Aula 1", "Aula 2"... em cada disciplina, na ordem dos itens, no lugar de "1.1.1".
+
+```json
+{ "id": "ensino-fundamental-1", "nome": "1º ano do ensino fundamental", "sigla": "1º ano", "categoria": "Escola", "numeracao": "simples" }
+```
+
+```
+# 1 1º ANO
+## 1.1 LÍNGUA PORTUGUESA
+### 1.1.1 As vogais
+## 1.2 MATEMÁTICA
+### 1.2.1 Contar até dez
+```
+
+Com um macrotema só, o título dele não aparece no app. O repositório é público: não ponha nome nem dados pessoais de alunos.
+
 ## Novo concurso
 
 1. Crie `concursos/<id>/concurso.json` (use o mesmo id do Questões) e `conteudo.md`.

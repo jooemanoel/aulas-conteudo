@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -192,6 +192,26 @@ test("treino de discursiva: id próprio, seção antes da revisão e itens relac
     assert.equal(c.grupos["2.D"], "Treino de discursiva");
   } finally {
     rmSync(pasta, { recursive: true, force: true });
+  }
+});
+
+test("numeração simples vai para o catálogo; sem ela, o catálogo não muda", () => {
+  const aula = { "aulas/1.1.1/aula.md": "# 1.1.1 As vogais\n\nCorpo." };
+  const comum = criarConcurso(aula);
+  const simples = criarConcurso(aula);
+  const invalida = criarConcurso(aula);
+  const mudar = (pasta, numeracao) => {
+    const arquivo = join(pasta, "concurso.json");
+    writeFileSync(arquivo, JSON.stringify({ ...JSON.parse(readFileSync(arquivo, "utf8")), numeracao }));
+  };
+  try {
+    mudar(simples, "simples");
+    mudar(invalida, "romana");
+    assert.equal("numeracao" in gerarCatalogo(comum), false);
+    assert.equal(gerarCatalogo(simples).numeracao, "simples");
+    assert.throws(() => gerarCatalogo(invalida), /numeracao/);
+  } finally {
+    for (const pasta of [comum, simples, invalida]) rmSync(pasta, { recursive: true, force: true });
   }
 });
 

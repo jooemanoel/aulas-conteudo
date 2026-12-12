@@ -190,7 +190,10 @@ export function gerarCatalogo(pastaConcurso, { agora = new Date() } = {}) {
   const ordenar = (a, b) => a.localeCompare(b, "en", { numeric: true });
   const grupos = Object.fromEntries([...usados].sort(ordenar).map((k) => [k, titulos[k] ?? (k.endsWith(".R") ? "Revisão" : k.endsWith(".D") ? "Treino de discursiva" : `Item ${k}`)]));
 
-  const catalogo = { concurso, versao: agora.toISOString(), audios: urlAudios(concurso), grupos, aulas };
+  // Cursos sem edital (conhecimentos gerais, escola): os apps mostram "Aula 1", "Aula 2"... em cada disciplina.
+  if (dados.numeracao && dados.numeracao !== "simples") throw new Error(`${concurso}/concurso.json: numeracao só aceita "simples"`);
+  const numeracao = dados.numeracao ? { numeracao: dados.numeracao } : {};
+  const catalogo = { concurso, versao: agora.toISOString(), audios: urlAudios(concurso), ...numeracao, grupos, aulas };
   // A versão só muda quando o conteúdo muda: o app compara versões para saber se há novidade.
   const antigo = lerJSON(join(pastaConcurso, "catalogo.json"), null);
   if (antigo && JSON.stringify({ ...antigo, versao: "" }) === JSON.stringify({ ...catalogo, versao: "" })) catalogo.versao = antigo.versao;
